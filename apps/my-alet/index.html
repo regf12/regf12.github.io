@@ -1,441 +1,447 @@
 <!DOCTYPE html>
 <html lang="es" data-theme="light">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Alet - Conversor de Divisas para Venezuela | BCV y USDT</title>
-    
+
     <!-- Metadata SEO -->
-    <meta name="description" content="La mejor aplicación para consultar la tasa del BCV y USDT en tiempo real. Calculadora integrada, historial de precios y noticias económicas de Venezuela.">
-    <meta name="keywords" content="BCV, Dolar, Venezuela, USDT, Calculadora, Tasa de cambio, Divisas, Finanzas, Economía">
+    <meta name="description"
+        content="La mejor aplicación para consultar la tasa del BCV y USDT en tiempo real. Calculadora integrada, historial de precios y noticias económicas de Venezuela.">
+    <meta name="keywords"
+        content="BCV, Dolar, Venezuela, USDT, Calculadora, Tasa de cambio, Divisas, Finanzas, Economía">
     <meta name="author" content="My Alet Team">
     <meta name="theme-color" content="#2563EB">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://regf12.github.io/rafael-emilio-guzman/apps/my-alet/">
+    <meta property="og:url" content="https://regf12.github.io/apps/my-alet/">
     <meta property="og:title" content="My Alet - Tu Aliado Financiero en Venezuela">
-    <meta property="og:description" content="Consulta tasas oficiales y paralelas al instante. Simple, rápida y precisa.">
-    <meta property="og:image" content="https://regf12.github.io/rafael-emilio-guzman/apps/my-alet/img/screen1.jpg">
+    <meta property="og:description"
+        content="Consulta tasas oficiales y paralelas al instante. Simple, rápida y precisa.">
+    <meta property="og:image" content="https://regf12.github.io/apps/my-alet/img/screen1.jpg">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:title" content="My Alet - Conversor de Divisas">
     <meta property="twitter:description" content="Monitorea el dólar y euro en Venezuela fácilmente.">
-    <meta property="twitter:image" content="https://regf12.github.io/rafael-emilio-guzman/apps/my-alet/img/screen1.jpg">
+    <meta property="twitter:image" content="https://regf12.github.io/apps/my-alet/img/screen1.jpg">
 
     <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
     <!-- CSS -->
     <style>
-/* 
+        /* 
  * My Alet - Promotional Landing Page Styles
  * Optimized for performance and premium aesthetics.
  */
 
-:root {
-    /* Color Palette - Light Mode (Default) */
-    --primary-color: #2f95dc;
-    /* App Tint */
-    --primary-hover: #2076b3;
-    /* Darker Tint */
-    --secondary-color: #4CAF50;
-    /* Dollar Green */
-    --bg-color: #F8FAFC;
-    /* Slate 50 */
-    --surface-color: #FFFFFF;
-    --text-primary: #1E293B;
-    /* Slate 800 */
-    --text-secondary: #64748B;
-    /* Slate 500 */
-    --border-color: #E2E8F0;
-    /* Slate 200 */
-    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
-    --radius: 1rem;
-    --transition: 0.3s ease;
-}
+        :root {
+            /* Color Palette - Light Mode (Default) */
+            --primary-color: #2f95dc;
+            /* App Tint */
+            --primary-hover: #2076b3;
+            /* Darker Tint */
+            --secondary-color: #4CAF50;
+            /* Dollar Green */
+            --bg-color: #F8FAFC;
+            /* Slate 50 */
+            --surface-color: #FFFFFF;
+            --text-primary: #1E293B;
+            /* Slate 800 */
+            --text-secondary: #64748B;
+            /* Slate 500 */
+            --border-color: #E2E8F0;
+            /* Slate 200 */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            --radius: 1rem;
+            --transition: 0.3s ease;
+        }
 
-/* Dark Mode Variables */
-[data-theme="dark"] {
-    --primary-color: #5aa9e6;
-    /* Lighter Tint for Dark Mode */
-    --primary-hover: #2f95dc;
-    --bg-color: #000000;
-    /* App Background */
-    --surface-color: #121212;
-    /* Dark Surface */
-    --text-primary: #F1F5F9;
-    /* Slate 100 */
-    --text-secondary: #94A3B8;
-    /* Slate 400 */
-    --border-color: #333333;
-    /* Slate 700 */
-    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
-    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.3);
-    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.3);
-}
+        /* Dark Mode Variables */
+        [data-theme="dark"] {
+            --primary-color: #5aa9e6;
+            /* Lighter Tint for Dark Mode */
+            --primary-hover: #2f95dc;
+            --bg-color: #000000;
+            /* App Background */
+            --surface-color: #121212;
+            /* Dark Surface */
+            --text-primary: #F1F5F9;
+            /* Slate 100 */
+            --text-secondary: #94A3B8;
+            /* Slate 400 */
+            --border-color: #333333;
+            /* Slate 700 */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.3);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.3);
+        }
 
-/* Reset & Base */
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
+        /* Reset & Base */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-html {
-    scroll-behavior: smooth;
-    font-size: 16px;
-}
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
 
-body {
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
-    background-color: var(--bg-color);
-    color: var(--text-primary);
-    line-height: 1.6;
-    transition: background-color var(--transition), color var(--transition);
-    overflow-x: hidden;
-}
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            transition: background-color var(--transition), color var(--transition);
+            overflow-x: hidden;
+        }
 
-a {
-    text-decoration: none;
-    color: inherit;
-    transition: color var(--transition);
-}
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color var(--transition);
+        }
 
-img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-}
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
 
-/* Utilities */
-.container {
-    width: 100%;
-    max-width: 1280px;
-    margin: 0 auto;
-    padding: 0 1.5rem;
-}
+        /* Utilities */
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
 
-.section-padding {
-    padding: 5rem 0;
-}
+        .section-padding {
+            padding: 5rem 0;
+        }
 
-.text-center {
-    text-align: center;
-}
+        .text-center {
+            text-align: center;
+        }
 
-.text-gradient {
-    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-}
+        .text-gradient {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
 
-/* Header */
-header {
-    background-color: rgba(var(--surface-color), 0.8);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    border-bottom: 1px solid var(--border-color);
-    transition: border-color var(--transition), background-color var(--transition);
-}
+        /* Header */
+        header {
+            background-color: rgba(var(--surface-color), 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            border-bottom: 1px solid var(--border-color);
+            transition: border-color var(--transition), background-color var(--transition);
+        }
 
-.navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    height: 4.5rem;
-}
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 4.5rem;
+        }
 
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    font-weight: 700;
-    font-size: 1.25rem;
-}
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            font-size: 1.25rem;
+        }
 
-.logo img {
-    height: 2.5rem;
-    width: 2.5rem;
-    border-radius: 0.5rem;
-}
+        .logo img {
+            height: 2.5rem;
+            width: 2.5rem;
+            border-radius: 0.5rem;
+        }
 
-.nav-links {
-    display: flex;
-    gap: 2rem;
-    align-items: center;
-}
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
 
-.nav-link {
-    font-weight: 500;
-    color: var(--text-secondary);
-}
+        .nav-link {
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
 
-.nav-link:hover {
-    color: var(--primary-color);
-}
+        .nav-link:hover {
+            color: var(--primary-color);
+        }
 
-.btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0.75rem 1.5rem;
-    border-radius: 9999px;
-    font-weight: 600;
-    transition: all var(--transition);
-    cursor: pointer;
-    border: none;
-    font-size: 1rem;
-}
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            transition: all var(--transition);
+            cursor: pointer;
+            border: none;
+            font-size: 1rem;
+        }
 
-.btn-primary {
-    background-color: var(--primary-color);
-    color: white;
-}
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
 
-.btn-primary:hover {
-    background-color: var(--primary-hover);
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-lg);
-}
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
 
-.theme-toggle {
-    background: none;
-    border: none;
-    cursor: pointer;
-    color: var(--text-secondary);
-    padding: 0.5rem;
-    border-radius: 50%;
-    transition: background-color var(--transition);
-}
+        .theme-toggle {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--text-secondary);
+            padding: 0.5rem;
+            border-radius: 50%;
+            transition: background-color var(--transition);
+        }
 
-.theme-toggle:hover {
-    background-color: var(--border-color);
-    color: var(--text-primary);
-}
+        .theme-toggle:hover {
+            background-color: var(--border-color);
+            color: var(--text-primary);
+        }
 
-/* Hero Section */
-.hero {
-    padding: 6rem 0 4rem;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
-}
+        /* Hero Section */
+        .hero {
+            padding: 6rem 0 4rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
 
-.hero p {
-    font-size: 1.25rem;
-    color: var(--text-secondary);
-    max-width: 600px;
-    margin: 1.5rem auto 2.5rem;
-}
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 1.5rem auto 2.5rem;
+        }
 
-.hero h1 {
-    font-size: 3rem;
-    line-height: 1.2;
-    font-weight: 800;
-    margin-bottom: 1rem;
-    letter-spacing: -0.025em;
-}
+        .hero h1 {
+            font-size: 3rem;
+            line-height: 1.2;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            letter-spacing: -0.025em;
+        }
 
-.hero-visual {
-    margin-top: 4rem;
-    position: relative;
-    display: flex;
-    justify-content: center;
-    perspective: 1000px;
-}
+        .hero-visual {
+            margin-top: 4rem;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            perspective: 1000px;
+        }
 
-.phone-mockup {
-    background-color: #111;
-    border-radius: 3rem;
-    padding: 1rem;
-    width: 300px;
-    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
-    border: 8px solid #333;
-    transform: rotateY(-5deg) rotateX(5deg);
-    transition: transform 0.5s ease;
-    animation: float 6s ease-in-out infinite;
-}
+        .phone-mockup {
+            background-color: #111;
+            border-radius: 3rem;
+            padding: 1rem;
+            width: 300px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            border: 8px solid #333;
+            transform: rotateY(-5deg) rotateX(5deg);
+            transition: transform 0.5s ease;
+            animation: float 6s ease-in-out infinite;
+        }
 
-.phone-mockup:hover {
-    transform: rotateY(0) rotateX(0);
-}
+        .phone-mockup:hover {
+            transform: rotateY(0) rotateX(0);
+        }
 
-.phone-mockup img {
-    border-radius: 2rem;
-    width: 100%;
-}
+        .phone-mockup img {
+            border-radius: 2rem;
+            width: 100%;
+        }
 
-/* Features Grid */
-.features-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
-    margin-top: 3rem;
-}
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
 
-.feature-card {
-    background-color: var(--surface-color);
-    padding: 2rem;
-    border-radius: var(--radius);
-    border: 1px solid var(--border-color);
-    transition: transform var(--transition), box-shadow var(--transition);
-}
+        .feature-card {
+            background-color: var(--surface-color);
+            padding: 2rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+            transition: transform var(--transition), box-shadow var(--transition);
+        }
 
-.feature-card:hover {
-    transform: translateY(-5px);
-    box-shadow: var(--shadow-lg);
-    border-color: var(--primary-color);
-}
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--primary-color);
+        }
 
-.feature-icon {
-    height: 3rem;
-    width: 3rem;
-    background-color: rgba(37, 99, 235, 0.1);
-    color: var(--primary-color);
-    border-radius: 0.75rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 1.5rem;
-}
+        .feature-icon {
+            height: 3rem;
+            width: 3rem;
+            background-color: rgba(37, 99, 235, 0.1);
+            color: var(--primary-color);
+            border-radius: 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
 
-.feature-card h3 {
-    font-size: 1.5rem;
-    margin-bottom: 0.75rem;
-    font-weight: 700;
-}
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.75rem;
+            font-weight: 700;
+        }
 
-.feature-card p {
-    color: var(--text-secondary);
-}
+        .feature-card p {
+            color: var(--text-secondary);
+        }
 
-/* Gallery */
-.gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 1.5rem;
-    margin: 3rem 0;
-}
+        /* Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
 
-.gallery-item {
-    border-radius: var(--radius);
-    overflow: hidden;
-    box-shadow: var(--shadow-md);
-    transition: transform var(--transition);
-}
+        .gallery-item {
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: transform var(--transition);
+        }
 
-.gallery-item:hover {
-    transform: scale(1.02);
-}
+        .gallery-item:hover {
+            transform: scale(1.02);
+        }
 
-/* Footer */
-footer {
-    background-color: var(--surface-color);
-    border-top: 1px solid var(--border-color);
-    padding: 3rem 0;
-    margin-top: 4rem;
-}
+        /* Footer */
+        footer {
+            background-color: var(--surface-color);
+            border-top: 1px solid var(--border-color);
+            padding: 3rem 0;
+            margin-top: 4rem;
+        }
 
-.footer-content {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 2rem;
-}
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
 
-.footer-links a {
-    color: var(--text-secondary);
-    margin-left: 1.5rem;
-    font-size: 0.875rem;
-}
+        .footer-links a {
+            color: var(--text-secondary);
+            margin-left: 1.5rem;
+            font-size: 0.875rem;
+        }
 
-.footer-links a:hover {
-    color: var(--primary-color);
-}
+        .footer-links a:hover {
+            color: var(--primary-color);
+        }
 
-/* Animations */
-@keyframes float {
-    0% {
-        transform: translateY(0px) rotateY(-5deg);
-    }
+        /* Animations */
+        @keyframes float {
+            0% {
+                transform: translateY(0px) rotateY(-5deg);
+            }
 
-    50% {
-        transform: translateY(-20px) rotateY(-5deg);
-    }
+            50% {
+                transform: translateY(-20px) rotateY(-5deg);
+            }
 
-    100% {
-        transform: translateY(0px) rotateY(-5deg);
-    }
-}
+            100% {
+                transform: translateY(0px) rotateY(-5deg);
+            }
+        }
 
-.fade-in {
-    opacity: 0;
-    transform: translateY(20px);
-    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-}
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
 
-.fade-in.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
 
-/* Mobile Responsive */
-@media (max-width: 768px) {
-    .hero h1 {
-        font-size: 2.25rem;
-    }
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.25rem;
+            }
 
-    .nav-links {
-        display: none;
-    }
+            .nav-links {
+                display: none;
+            }
 
-    .hidden-mobile {
-        display: none !important;
-    }
+            .hidden-mobile {
+                display: none !important;
+            }
 
-    .navbar {
-        height: 3.5rem;
-        /* Compact header */
-    }
+            .navbar {
+                height: 3.5rem;
+                /* Compact header */
+            }
 
-    .logo img {
-        height: 2rem;
-        width: 2rem;
-    }
+            .logo img {
+                height: 2rem;
+                width: 2rem;
+            }
 
-    .logo span {
-        font-size: 1.1rem;
-    }
+            .logo span {
+                font-size: 1.1rem;
+            }
 
-    .mobile-menu-btn {
-        display: block;
-        background: none;
-        border: none;
-        color: var(--text-primary);
-        cursor: pointer;
-        padding: 0.5rem;
-    }
-}
+            .mobile-menu-btn {
+                display: block;
+                background: none;
+                border: none;
+                color: var(--text-primary);
+                cursor: pointer;
+                padding: 0.5rem;
+            }
+        }
 
-@media (min-width: 769px) {
-    .mobile-menu-btn {
-        display: none;
-    }
-}
+        @media (min-width: 769px) {
+            .mobile-menu-btn {
+                display: none;
+            }
+        }
     </style>
 </head>
+
 <body>
 
     <!-- Header -->
@@ -445,25 +451,48 @@ footer {
                 <img src="img/logo.png" alt="My Alet Logo">
                 <span>My Alet</span>
             </a>
-            
+
             <nav class="nav-links">
                 <a href="#inicio" class="nav-link">Inicio</a>
                 <a href="#funciones" class="nav-link">Funciones</a>
                 <a href="#galeria" class="nav-link">Galería</a>
+                <a href="terms-and-conditions.html" class="nav-link">Términos</a>
                 <a href="privacy-policy.html" class="nav-link">Privacidad</a>
             </nav>
 
             <div style="display: flex; gap: 1rem; align-items: center;">
                 <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
                     <!-- Sun Icon -->
-                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
                     <!-- Moon Icon -->
-                    <svg id="moon-icon" style="display: none;" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    <svg id="moon-icon" style="display: none;" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
                 </button>
                 <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Menu">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
                 </button>
-                <a href="https://play.google.com/store/apps/details?id=com.regf12.myalet" target="_blank" class="btn btn-primary hidden-mobile">Descargar App</a>
+                <a href="https://play.google.com/store/apps/details?id=com.regf12.myalet" target="_blank"
+                    class="btn btn-primary hidden-mobile">Descargar App</a>
             </div>
         </div>
     </header>
@@ -472,10 +501,13 @@ footer {
     <section id="inicio" class="hero fade-in">
         <div class="container">
             <h1 class="text-gradient">El control de tus divisas<br>en tu bolsillo.</h1>
-            <p>Consulta la tasa oficial del BCV y monitores en tiempo real. Realiza conversiones precisas al instante con My Alet.</p>
+            <p>Consulta la tasa oficial del BCV y monitores en tiempo real. Realiza conversiones precisas al instante
+                con My Alet.</p>
             <div style="display: flex; gap: 1rem; justify-content: center;">
-                <a href="https://play.google.com/store/apps/details?id=com.regf12.myalet" target="_blank" class="btn btn-primary">Descargar Ahora</a>
-                <a href="#funciones" class="btn" style="background: var(--surface-color); border: 1px solid var(--border-color);">Ver más</a>
+                <a href="https://play.google.com/store/apps/details?id=com.regf12.myalet" target="_blank"
+                    class="btn btn-primary">Descargar Ahora</a>
+                <a href="#funciones" class="btn"
+                    style="background: var(--surface-color); border: 1px solid var(--border-color);">Ver más</a>
             </div>
 
             <div class="hero-visual">
@@ -491,30 +523,65 @@ footer {
         <div class="container">
             <div class="text-center mb-12">
                 <h2 style="font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem;">Todo lo que necesitas</h2>
-                <p style="color: var(--text-secondary); max-width: 500px; margin: 0 auto;">Diseñada para brindarte la información más precisa y rápida del mercado venezolano.</p>
+                <p style="color: var(--text-secondary); max-width: 500px; margin: 0 auto;">Diseñada para brindarte la
+                    información más precisa y rápida del mercado venezolano.</p>
             </div>
 
             <div class="features-grid">
                 <div class="feature-card">
                     <div class="feature-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                        </svg>
                     </div>
                     <h3>Tasas en Tiempo Real</h3>
-                    <p>Actualización constante de la tasa oficial del Banco Central de Venezuela y promedio de monitores.</p>
+                    <p>Actualización constante de la tasa oficial del Banco Central de Venezuela y promedio de USDT en
+                        Binance P2P.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2" ry="2" transform="rotate(180 12 12)"/><line x1="12" y1="18" x2="12" y2="18.01"/><line x1="8" y1="18" x2="8" y2="18.01"/><line x1="16" y1="18" x2="16" y2="18.01"/><line x1="12" y1="14" x2="12" y2="14.01"/><line x1="8" y1="14" x2="8" y2="14.01"/><line x1="16" y1="14" x2="16" y2="14.01"/><path d="M16 10H8"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="4" y="2" width="16" height="20" rx="2" ry="2" transform="rotate(180 12 12)" />
+                            <line x1="12" y1="18" x2="12" y2="18.01" />
+                            <line x1="8" y1="18" x2="8" y2="18.01" />
+                            <line x1="16" y1="18" x2="16" y2="18.01" />
+                            <line x1="12" y1="14" x2="12" y2="14.01" />
+                            <line x1="8" y1="14" x2="8" y2="14.01" />
+                            <line x1="16" y1="14" x2="16" y2="14.01" />
+                            <path d="M16 10H8" />
+                        </svg>
                     </div>
                     <h3>Calculadora Integrada</h3>
-                    <p>Convierte entre Bolívares, Dólares y Euros rápidamente sin salir de la aplicación.</p>
+                    <p>Convierte entre Bolívares, Dólares y Euros rápidamente con teclado matemático y personalización
+                        de decimales.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
                     </div>
-                    <h3>Historial de Precios</h3>
-                    <p>Consulta el histórico de tasas y su variación para tomar las mejores decisiones financieras.</p>
+                    <h3>Historial y Gráficas</h3>
+                    <p>Consulta el histórico oficial con selector de fechas, visualización en gráficas interactivas y
+                        cálculo retrospectivo.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="3" y="3" width="7" height="7" />
+                            <rect x="14" y="3" width="7" height="7" />
+                            <rect x="14" y="14" width="7" height="7" />
+                            <rect x="3" y="14" width="7" height="7" />
+                        </svg>
+                    </div>
+                    <h3>Widgets y Desbloqueo Premium</h3>
+                    <p>Coloca widgets en tu pantalla de inicio con tasas en vivo, calendarios y gráficas. Desbloquéalos
+                        viendo anuncios o mediante un pago único seguro con Google Play.</p>
                 </div>
             </div>
         </div>
@@ -529,7 +596,8 @@ footer {
             <div class="gallery-grid">
                 <div class="gallery-item"><img src="img/screen2.jpg" alt="Pantalla de Historia" loading="lazy"></div>
                 <div class="gallery-item"><img src="img/screen3.jpg" alt="Pantalla de Calculadora" loading="lazy"></div>
-                <div class="gallery-item"><img src="img/screen4.jpg" alt="Pantalla de Configuración" loading="lazy"></div>
+                <div class="gallery-item"><img src="img/screen4.jpg" alt="Pantalla de Configuración" loading="lazy">
+                </div>
             </div>
         </div>
     </section>
@@ -537,11 +605,19 @@ footer {
     <!-- Download CTA -->
     <section id="descargar" class="section-padding text-center fade-in">
         <div class="container">
-            <div style="background: var(--surface-color); padding: 4rem 2rem; border-radius: 2rem; border: 1px solid var(--border-color); box-shadow: var(--shadow-xl);">
-                <h2 class="text-gradient" style="font-size: 2.5rem; font-weight: 800; margin-bottom: 1.5rem;">Descarga My Alet hoy</h2>
-                <p style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 1.125rem;">Disponible para dispositivos Android. Mantente al día con la economía.</p>
-                <a href="https://play.google.com/store/apps/details?id=com.regf12.myalet" target="_blank" class="btn btn-primary" style="font-size: 1.25rem; padding: 1rem 2.5rem; text-decoration: none; display: inline-flex;">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" style="margin-right: 0.5rem;"><path d="M3 3v18h18V3H3zm13.79 13.91l-4.22-5.46-2.5 3.33-4.57-6.09 11.29 8.22z"/></svg>
+            <div
+                style="background: var(--surface-color); padding: 4rem 2rem; border-radius: 2rem; border: 1px solid var(--border-color); box-shadow: var(--shadow-xl);">
+                <h2 class="text-gradient" style="font-size: 2.5rem; font-weight: 800; margin-bottom: 1.5rem;">Descarga
+                    My Alet hoy</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 1.125rem;">Disponible para
+                    dispositivos Android. Mantente al día con la economía.</p>
+                <a href="https://play.google.com/store/apps/details?id=com.regf12.myalet" target="_blank"
+                    class="btn btn-primary"
+                    style="font-size: 1.25rem; padding: 1rem 2.5rem; text-decoration: none; display: inline-flex;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                        viewBox="0 0 24 24" style="margin-right: 0.5rem;">
+                        <path d="M3 3v18h18V3H3zm13.79 13.91l-4.22-5.46-2.5 3.33-4.57-6.09 11.29 8.22z" />
+                    </svg>
                     Descargar en Google Play
                 </a>
             </div>
@@ -567,101 +643,102 @@ footer {
             </div>
         </div>
         <div class="text-center" style="margin-top: 3rem; color: var(--text-secondary); font-size: 0.875rem;">
-            &copy; 2025 My Alet. Todos los derechos reservados.
+            &copy; 2026 My Alet. Todos los derechos reservados.
         </div>
     </footer>
 
     <!-- Scripts -->
     <script>
-/* My Alet Landing Page Interactivity */
+        /* My Alet Landing Page Interactivity */
 
-document.addEventListener('DOMContentLoaded', () => {
-    
-    // --- Dark Mode Toggle ---
-    const themeToggleBtn = document.getElementById('theme-toggle');
-    const htmlElement = document.documentElement;
-    const sunIcon = document.getElementById('sun-icon');
-    const moonIcon = document.getElementById('moon-icon');
+        document.addEventListener('DOMContentLoaded', () => {
 
-    // Check preference
-    const savedTheme = localStorage.getItem('theme');
-    const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            // --- Dark Mode Toggle ---
+            const themeToggleBtn = document.getElementById('theme-toggle');
+            const htmlElement = document.documentElement;
+            const sunIcon = document.getElementById('sun-icon');
+            const moonIcon = document.getElementById('moon-icon');
 
-    if (savedTheme === 'dark' || (!savedTheme && systemDark)) {
-        enableDark();
-    } else {
-        enableLight();
-    }
+            // Check preference
+            const savedTheme = localStorage.getItem('theme');
+            const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
 
-    function enableDark() {
-        htmlElement.setAttribute('data-theme', 'dark');
-        htmlElement.classList.add('dark');
-        if(sunIcon) sunIcon.style.display = 'none';
-        if(moonIcon) moonIcon.style.display = 'block';
-        localStorage.setItem('theme', 'dark');
-    }
-
-    function enableLight() {
-        htmlElement.setAttribute('data-theme', 'light');
-        htmlElement.classList.remove('dark');
-        if(sunIcon) sunIcon.style.display = 'block';
-        if(moonIcon) moonIcon.style.display = 'none';
-        localStorage.setItem('theme', 'light');
-    }
-
-    if (themeToggleBtn) {
-        themeToggleBtn.addEventListener('click', () => {
-            if (htmlElement.getAttribute('data-theme') === 'dark') {
-                enableLight();
-            } else {
+            if (savedTheme === 'dark' || (!savedTheme && systemDark)) {
                 enableDark();
-            }
-        });
-    }
-
-    // --- Scroll Animations ---
-    const observerOptions = {
-        threshold: 0.1,
-        rootMargin: "0px 0px -50px 0px"
-    };
-
-    const observer = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-                observer.unobserve(entry.target); // Only animate once
-            }
-        });
-    }, observerOptions);
-
-    const fadeElements = document.querySelectorAll('.fade-in');
-    fadeElements.forEach(el => observer.observe(el));
-
-
-    // --- Mobile Menu ---
-    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-    const navLinks = document.querySelector('.nav-links');
-
-    if (mobileMenuBtn) {
-        mobileMenuBtn.addEventListener('click', () => {
-            const isFlex = navLinks.style.display === 'flex';
-            
-            if (isFlex) {
-                navLinks.style.display = 'none';
             } else {
-                navLinks.style.display = 'flex';
-                navLinks.style.flexDirection = 'column';
-                navLinks.style.position = 'absolute';
-                navLinks.style.top = '100%';
-                navLinks.style.left = '0';
-                navLinks.style.right = '0';
-                navLinks.style.background = 'var(--surface-color)';
-                navLinks.style.padding = '1rem';
-                navLinks.style.boxShadow = 'var(--shadow-md)';
+                enableLight();
+            }
+
+            function enableDark() {
+                htmlElement.setAttribute('data-theme', 'dark');
+                htmlElement.classList.add('dark');
+                if (sunIcon) sunIcon.style.display = 'none';
+                if (moonIcon) moonIcon.style.display = 'block';
+                localStorage.setItem('theme', 'dark');
+            }
+
+            function enableLight() {
+                htmlElement.setAttribute('data-theme', 'light');
+                htmlElement.classList.remove('dark');
+                if (sunIcon) sunIcon.style.display = 'block';
+                if (moonIcon) moonIcon.style.display = 'none';
+                localStorage.setItem('theme', 'light');
+            }
+
+            if (themeToggleBtn) {
+                themeToggleBtn.addEventListener('click', () => {
+                    if (htmlElement.getAttribute('data-theme') === 'dark') {
+                        enableLight();
+                    } else {
+                        enableDark();
+                    }
+                });
+            }
+
+            // --- Scroll Animations ---
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target); // Only animate once
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(el => observer.observe(el));
+
+
+            // --- Mobile Menu ---
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const navLinks = document.querySelector('.nav-links');
+
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    const isFlex = navLinks.style.display === 'flex';
+
+                    if (isFlex) {
+                        navLinks.style.display = 'none';
+                    } else {
+                        navLinks.style.display = 'flex';
+                        navLinks.style.flexDirection = 'column';
+                        navLinks.style.position = 'absolute';
+                        navLinks.style.top = '100%';
+                        navLinks.style.left = '0';
+                        navLinks.style.right = '0';
+                        navLinks.style.background = 'var(--surface-color)';
+                        navLinks.style.padding = '1rem';
+                        navLinks.style.boxShadow = 'var(--shadow-md)';
+                    }
+                });
             }
         });
-    }
-});
     </script>
 </body>
+
 </html>
