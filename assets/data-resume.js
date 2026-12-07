@@ -2258,7 +2258,8 @@ window.resumeData = {
       "description": [
         "Built personal projects including a Telegram lead-management bot, a fitness landing page, an e-commerce front end and a web game, shipped to production.",
         "Applied QA automation with Playwright, Cypress, Jest and Pytest to personal projects and REST/GraphQL APIs.",
-        "Maintained a personal portfolio and a local ATS CV generator while practicing TypeScript, React, Next.js, NestJS, PHP/Laravel and PostgreSQL."
+        "Maintained a personal portfolio and a local ATS CV generator while practicing TypeScript, React, Next.js, NestJS, PHP/Laravel and PostgreSQL.",
+        "Built a complete bingo platform end to end: app, API, cron jobs, automated draws and server management."
       ],
       "date_start": null,
       "date_end": null,
@@ -2275,7 +2276,9 @@ window.resumeData = {
         "Jest",
         "Pytest",
         "QA Automation",
-        "API Testing"
+        "API Testing",
+        "REST API",
+        "Cron"
       ]
     },
     {
