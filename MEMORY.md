@@ -106,6 +106,7 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | 025-navegacion-lateral | COMPLETADO | Se quitaron los CTA del hero, los enlaces del footer y el back-to-top; la unica navegacion es el panel lateral. Los iconos de contacto del About se mantienen. Auditoria sin errores ni overflow |
 | 026-experiencia-independiente | COMPLETADO | Experiencia "Independiente / Autodidacta" en "Proyectos propios", sin fechas, con proyectos personales y skills reales. Sitio y CV bilingues: English "Independent / Self-taught" + "Personal projects"; Espanol "Independiente / Autodidacta" + "Proyectos propios" |
 | 027-bingo-autodidacta | COMPLETADO | Bullet de plataforma completa de bingo (app, API, cron, sorteos automatizados y gestion de servidor) en Autodidacta, en es/en, con skills REST API y Cron. Sitio: 4 bullets; CV: 2 bullets sin errores |
+| 028-auditoria-robustez | COMPLETADO | Mapa `experiences` completo con `independiente` en 16 skills; blandas mapeadas a las 13 experiencias; relleno de `min_skills` prioriza skills respaldadas; guard de locale. Datos 0/0, CV 22/22, sitemap OK |
 
 ## Decisiones
 | Decision | Motivo | Fecha | Reversible |
@@ -135,6 +136,7 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | Navegacion solo por el panel lateral | El humano rechazo los CTA del hero; se quitaron tambien los enlaces del footer y el back-to-top para no duplicar navegacion | 2026-12-07 | Si |
 | Experiencia independiente en el perfil | El humano pidio reflejar proyectos y habilidades autodidactas; se agrego una entrada sin inventar empresas ni fechas | 2026-12-07 | Si |
 | Plataforma de bingo en Autodidacta | El humano declaro una plataforma completa de bingo con app, API, cron, sorteos automatizados y servidor; se agrego como bullet y skills REST API/Cron | 2026-12-07 | Si |
+| Auditoria de robustez | El humano pidio revisar fallos; se completo el mapa skill-experiencia, se ajusto el relleno de skills y se protegio el locale | 2026-12-07 | Si |
 | Cadena canonica en ingles "Full-spectrum software developer" | Confirmada por humano el 2026-11-20 (Q1) | 2026-11-20 | Si |
 | Cargos historicos de experiencia quedan fuera de alcance | Humano confirmo mantener RF-09 sin ampliacion (Q2) | 2026-11-20 | No |
 | Verificacion en vivo sin servidor, abriendo HTML directamente | Humano indico "es html no necesita servidor" (Q3); RTA de RH-01 | 2026-11-20 | Si |

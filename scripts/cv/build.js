@@ -200,9 +200,14 @@ const candidatas = areasIncluidas.length
     : todasLasSkills);
 const skillsRelevantesBase = candidatas.filter(s => s.score > 0);
 const minimoSkills = Number(cfg.min_skills) > 0 ? Number(cfg.min_skills) : 12;
+const expSeleccionadas = new Set(experienciasIncluidas || []);
 const relleno = candidatas
   .filter(s => s.score === 0)
-  .sort((a, b) => a.indice - b.indice)
+  .sort((a, b) => {
+    const aMatch = (a.experiences || []).some(id => expSeleccionadas.has(id)) ? 0 : 1;
+    const bMatch = (b.experiences || []).some(id => expSeleccionadas.has(id)) ? 0 : 1;
+    return aMatch - bMatch || a.indice - b.indice;
+  })
   .slice(0, Math.max(0, minimoSkills - skillsRelevantesBase.length));
 const skillsRelevantes = skillsRelevantesBase
   .concat(relleno)

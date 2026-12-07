@@ -48,7 +48,7 @@ function getLang() {
 }
 
 function actualizarTextos(json, elementos) {
-  if (!elementos) {
+  if (!json || !elementos) {
     return;
   }
 

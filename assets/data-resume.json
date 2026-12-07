@@ -124,7 +124,8 @@
       "experiences": [
         "kelmia",
         "nearbycrm",
-        "cesticom"
+        "cesticom",
+        "independiente"
       ]
     },
     {
@@ -140,7 +141,8 @@
         "nearbycrm",
         "acristo",
         "cesticom",
-        "saecosof"
+        "saecosof",
+        "independiente"
       ]
     },
     {
@@ -218,7 +220,8 @@
         "deep-sea-developments",
         "cesticom",
         "full-sites",
-        "saecosof"
+        "saecosof",
+        "independiente"
       ]
     },
     {
@@ -409,7 +412,8 @@
         "pherchu",
         "deep-sea-developments",
         "sim-venezuela",
-        "cesticom"
+        "cesticom",
+        "independiente"
       ]
     },
     {
@@ -639,7 +643,8 @@
         "xiomex",
         "workana",
         "pherchu",
-        "cesticom"
+        "cesticom",
+        "independiente"
       ]
     },
     {
@@ -657,7 +662,8 @@
         "xiomex",
         "workana",
         "pherchu",
-        "cesticom"
+        "cesticom",
+        "independiente"
       ]
     },
     {
@@ -757,7 +763,8 @@
         "nearbycrm",
         "acristo",
         "cesticom",
-        "saecosof"
+        "saecosof",
+        "independiente"
       ]
     },
     {
@@ -828,7 +835,8 @@
         "xiomex",
         "acristo",
         "deep-sea-developments",
-        "cesticom"
+        "cesticom",
+        "independiente"
       ]
     },
     {
@@ -871,7 +879,8 @@
         "xiomex",
         "cesticom",
         "sim-venezuela",
-        "workana"
+        "workana",
+        "independiente"
       ]
     },
     {
@@ -1439,7 +1448,8 @@
       ],
       "experiences": [
         "xiomex",
-        "saecosof"
+        "saecosof",
+        "independiente"
       ]
     },
     {
@@ -1491,6 +1501,7 @@
         "blandas"
       ],
       "experiences": [
+        "independiente",
         "kelmia",
         "nearbycrm",
         "xiomex",
@@ -1515,6 +1526,7 @@
         "blandas"
       ],
       "experiences": [
+        "independiente",
         "kelmia",
         "nearbycrm",
         "xiomex",
@@ -1539,6 +1551,7 @@
         "blandas"
       ],
       "experiences": [
+        "independiente",
         "kelmia",
         "nearbycrm",
         "xiomex",
@@ -1563,6 +1576,7 @@
         "blandas"
       ],
       "experiences": [
+        "independiente",
         "kelmia",
         "nearbycrm",
         "xiomex",
@@ -1587,6 +1601,7 @@
         "blandas"
       ],
       "experiences": [
+        "independiente",
         "kelmia",
         "nearbycrm",
         "xiomex",
@@ -1611,6 +1626,7 @@
         "blandas"
       ],
       "experiences": [
+        "independiente",
         "kelmia",
         "nearbycrm",
         "xiomex",
@@ -1830,6 +1846,7 @@
         "blandas"
       ],
       "experiences": [
+        "independiente",
         "kelmia",
         "nearbycrm",
         "xiomex",
@@ -1854,6 +1871,7 @@
         "blandas"
       ],
       "experiences": [
+        "independiente",
         "kelmia",
         "nearbycrm",
         "xiomex",
@@ -2023,7 +2041,8 @@
       "experiences": [
         "pherchu",
         "full-sites",
-        "workana"
+        "workana",
+        "independiente"
       ]
     },
     {
@@ -2038,7 +2057,8 @@
       "experiences": [
         "pherchu",
         "full-sites",
-        "workana"
+        "workana",
+        "independiente"
       ]
     },
     {
@@ -2053,7 +2073,8 @@
       "experiences": [
         "pherchu",
         "full-sites",
-        "workana"
+        "workana",
+        "independiente"
       ]
     },
     {
@@ -2083,7 +2104,8 @@
       "experiences": [
         "pherchu",
         "full-sites",
-        "workana"
+        "workana",
+        "independiente"
       ]
     },
     {
@@ -2098,7 +2120,8 @@
       "experiences": [
         "pherchu",
         "full-sites",
-        "workana"
+        "workana",
+        "independiente"
       ]
     },
     {
@@ -2114,7 +2137,8 @@
       "experiences": [
         "pherchu",
         "full-sites",
-        "workana"
+        "workana",
+        "independiente"
       ]
     }
   ],
