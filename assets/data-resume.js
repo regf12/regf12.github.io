@@ -2015,7 +2015,7 @@ window.resumeData = {
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "fa-flask",
+      "icon": "fa-check-square-o",
       "area": [
         "qa"
       ],

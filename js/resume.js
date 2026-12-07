@@ -147,6 +147,7 @@ function renderSkills(skills) {
   const containersByType = {
     FRONTEND_CLIENT: document.getElementById('skills-frontend'),
     BACKEND_AI: document.getElementById('skills-backend'),
+    QA: document.getElementById('skills-qa'),
     AUTOMATION_AI: document.getElementById('skills-automation-ai'),
     DATABASES: document.getElementById('skills-data'),
     DEVOPS_SERVER: document.getElementById('skills-devops'),
@@ -159,6 +160,7 @@ function renderSkills(skills) {
   const htmlByType = {
     FRONTEND_CLIENT: '',
     BACKEND_AI: '',
+    QA: '',
     AUTOMATION_AI: '',
     DATABASES: '',
     DEVOPS_SERVER: '',
@@ -168,6 +170,7 @@ function renderSkills(skills) {
   const delayByType = {
     FRONTEND_CLIENT: 0,
     BACKEND_AI: 0,
+    QA: 0,
     AUTOMATION_AI: 0,
     DATABASES: 0,
     DEVOPS_SERVER: 0,
@@ -180,7 +183,9 @@ function renderSkills(skills) {
     // Un type fuera del esquema cerrado se ignora; un skill puede tener varios.
     const tipos = (Array.isArray(skill.type) ? skill.type : [skill.type])
       .filter(type => Object.prototype.hasOwnProperty.call(htmlByType, type));
-    if (!tipos.length) {
+    const areas = Array.isArray(skill.area) ? skill.area : [skill.area];
+    const esQa = areas.includes('qa');
+    if (!tipos.length && !esQa) {
       return;
     }
 
@@ -210,6 +215,20 @@ function renderSkills(skills) {
           <i class="fa ${skill.icon} fa-3x text-secondary" aria-hidden="true"></i>
         </div>
       `;
+    }
+
+    if (esQa) {
+      const delay = delayByType.QA;
+      const delayAttr = delay > 0 ? ` data-aos-delay="${delay}"` : '';
+      htmlByType.QA += `
+        <li class="col-3 col-sm-2 col-md-2 col-lg-1 list-inline-item skill-item flex justify-content-end" data-aos="zoom-in"${delayAttr}>
+          ${imgOrIcon}
+          <div class="skill-name" title="${skill.title}">${skill.title}</div>
+        </li>
+      `;
+      delayByType.QA += 50;
+      if (delayByType.QA > 300) delayByType.QA = 0;
+      return;
     }
 
     tipos.forEach(type => {

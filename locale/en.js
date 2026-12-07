@@ -108,6 +108,7 @@ window.locale.en = {
   "skills.title": "SKILLS",
   "skills.frontend.title": "FRONTEND AND CLIENT",
   "skills.backend.title": "BACKEND",
+  "skills.qa.title": "QA AND TESTING",
   "skills.data.title": "DATABASES",
   "skills.devops.title": "DEVOPS AND SERVER",
   "skills.design.title": "DESIGN",
