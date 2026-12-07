@@ -107,6 +107,9 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | 026-experiencia-independiente | COMPLETADO | Experiencia "Independiente / Autodidacta" en "Proyectos propios", sin fechas, con proyectos personales y skills reales. Sitio y CV bilingues: English "Independent / Self-taught" + "Personal projects"; Espanol "Independiente / Autodidacta" + "Proyectos propios" |
 | 027-bingo-autodidacta | COMPLETADO | Bullet de plataforma completa de bingo (app, API, cron, sorteos automatizados y gestion de servidor) en Autodidacta, en es/en, con skills REST API y Cron. Sitio: 4 bullets; CV: 2 bullets sin errores |
 | 028-auditoria-robustez | COMPLETADO | Mapa `experiences` completo con `independiente` en 16 skills; blandas mapeadas a las 13 experiencias; relleno de `min_skills` prioriza skills respaldadas; guard de locale. Datos 0/0, CV 22/22, sitemap OK |
+| 029-scroll-panel | COMPLETADO | Scroll del panel lateral sin retardo: se quitaron `scroll-behavior: smooth`, jQuery easing y animate; rAF 450 ms, destino con `offsetTop`, offset movil 72 y secciones `fade-in`. Antes 2.300 ms con 900 ms de bloqueo; ahora ~500 ms y destino estable |
+| 030-icono-wordpress | COMPLETADO | WordPress usa el icono de devicon indicado por el humano; `data-resume.js` sincronizado. El sitio lo renderiza como imagen en Frontend y Backend; URL SVG valida |
+| 031-iconos-cdn | COMPLETADO | 20 habilidades usan iconos SVG de Iconify por CDN (sin assets locales): Ajax, Marketing, Landing, AI Agents, testing/QA/API, backups, DNS, SSL, hosting, VoIP, electronica, electrodomesticos, camaras, smart devices, ofimatica, gestion, redes y facturacion. Sitio: 22 imagenes cargadas, 0 rotas |
 
 ## Decisiones
 | Decision | Motivo | Fecha | Reversible |
@@ -138,6 +141,9 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | Experiencia independiente en el perfil | El humano pidio reflejar proyectos y habilidades autodidactas; se agrego una entrada sin inventar empresas ni fechas | 2026-12-07 | Si |
 | Plataforma de bingo en Autodidacta | El humano declaro una plataforma completa de bingo con app, API, cron, sorteos automatizados y servidor; se agrego como bullet y skills REST API/Cron | 2026-12-07 | Si |
 | Auditoria de robustez | El humano pidio revisar fallos; se completo el mapa skill-experiencia, se ajusto el relleno de skills y se protegio el locale | 2026-12-07 | Si |
+| Scroll del panel lateral sin retardo | El humano reporto retardo de segundos; causa: CSS smooth + jQuery animate + AOS fade-up moviendo el destino; se reemplazo por rAF y offsetTop | 2026-12-07 | Si |
+| Icono de WordPress desde devicon | El humano indico la URL exacta; se reemplazo el icono local `devicons-wordpress` por la imagen de devicon | 2026-12-07 | Si |
+| Iconos genericos por CDN | El humano pidio iconos para 20 habilidades sin almacenarlos en la landing; se uso Iconify MDI por CDN | 2026-12-07 | Si |
 | Cadena canonica en ingles "Full-stack software developer" | Confirmada por humano el 2026-11-20 (Q1) | 2026-11-20 | Si |
 | Cargos historicos de experiencia quedan fuera de alcance | Humano confirmo mantener RF-09 sin ampliacion (Q2) | 2026-11-20 | No |
 | Verificacion en vivo sin servidor, abriendo HTML directamente | Humano indico "es html no necesita servidor" (Q3); RTA de RH-01 | 2026-11-20 | Si |

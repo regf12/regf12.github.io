@@ -99,7 +99,8 @@
 
     .skill-icon {
       width: 100%;
-      height: auto;
+      height: 56px;
+      object-fit: contain;
       margin: 10px 0;
       transition: transform .3s;
       filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .1))
@@ -219,10 +220,6 @@
         transition-duration: .01ms !important;
         scroll-behavior: auto !important
       }
-    }
-
-    html {
-      scroll-behavior: smooth
     }
 
     .hero-facts {
@@ -411,7 +408,7 @@
     </section>
 
     <!-- Experiencia -->
-    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience" data-aos="fade-up"
+    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience" data-aos="fade-in"
       aria-labelledby="experience-heading">
       <div class="my-auto">
         <h2 id="experience-heading" class="mb-5" data-key="experience.title" data-aos="fade-right">EXPERIENCE</h2>
@@ -421,7 +418,7 @@
     </section>
 
     <!-- Habilidades -->
-    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="skills" data-aos="fade-up">
+    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="skills" data-aos="fade-in">
       <div class="my-auto">
         <h2 class="mb-5" data-key="skills.title" data-aos="fade-right">SKILLS</h2>
 
@@ -474,7 +471,7 @@
     </section>
 
     <!-- Visual Portfolio -->
-    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="awards" data-aos="fade-up"
+    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="awards" data-aos="fade-in"
       aria-labelledby="portfolio-heading">
       <div class="my-auto">
         <h2 id="portfolio-heading" class="mb-5" data-key="home.portfolio" data-aos="fade-right">PORTFOLIO</h2>
@@ -484,7 +481,7 @@
     </section>
 
     <!-- Educación -->
-    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="education" data-aos="fade-up"
+    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="education" data-aos="fade-in"
       aria-labelledby="education-heading">
       <div class="my-auto">
         <h2 id="education-heading" class="mb-5" data-key="education.title">EDUCATION</h2>
@@ -519,8 +516,6 @@
     <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
 
     <!-- Plugin JavaScript -->
-    <script src="../vendor/jquery-easing/jquery.easing.min.js" defer></script>
-
     <!-- Custom scripts for this template -->
     <!-- <script type="module" src="js/resume.js"></script> -->
     <script src="../locale/es.js" defer></script>

@@ -9,18 +9,46 @@ let locale = {
 (function ($) {
   "use strict"; // Start of use strict
 
-  // Smooth scrolling using jQuery easing
-  $('a.js-scroll-trigger[href*="#"]:not([href="#"])').click(function () {
-    if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
-      var target = $(this.hash);
-      target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
-      if (target.length) {
-        $('html, body').animate({
-          scrollTop: (target.offset().top)
-        }, 1000, "easeInOutExpo");
-        return false;
-      }
+  // Smooth scrolling using requestAnimationFrame (sin conflicto con CSS)
+  let scrollFrame = null;
+  const absoluteTop = element => {
+    let top = 0;
+    let node = element;
+    while (node) {
+      top += node.offsetTop || 0;
+      node = node.offsetParent;
     }
+    return top;
+  };
+  $('a.js-scroll-trigger[href*="#"]:not([href="#"])').click(function (event) {
+    const hash = this.hash;
+    if (!hash || hash === '#') return;
+    const target = document.querySelector(hash);
+    if (!target) return;
+    event.preventDefault();
+
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const offset = window.innerWidth < 992 ? 72 : 0;
+    const top = Math.max(0, absoluteTop(target) - offset);
+
+    if (scrollFrame) cancelAnimationFrame(scrollFrame);
+    if (reduce) {
+      window.scrollTo(0, top);
+    } else {
+      const start = window.scrollY;
+      const distance = top - start;
+      const duration = 450;
+      const startTime = performance.now();
+      const ease = t => 1 - Math.pow(1 - t, 3);
+      const step = now => {
+        const progress = Math.min(1, (now - startTime) / duration);
+        window.scrollTo(0, start + distance * ease(progress));
+        scrollFrame = progress < 1 ? requestAnimationFrame(step) : null;
+      };
+      scrollFrame = requestAnimationFrame(step);
+    }
+
+    if (history.pushState) history.pushState(null, '', hash);
   });
 
   // Closes responsive menu when a scroll trigger link is clicked

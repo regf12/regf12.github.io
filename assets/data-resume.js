@@ -652,7 +652,7 @@ window.resumeData = {
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "fa-flask",
+      "icon": "https://api.iconify.design/mdi/test-tube.svg?color=%236c757d",
       "area": [
         "desarrollo",
         "qa"
@@ -966,7 +966,7 @@ window.resumeData = {
         "AUTOMATION_AI",
         "BACKEND_AI"
       ],
-      "icon": "fa-cogs",
+      "icon": "https://api.iconify.design/mdi/robot.svg?color=%236c757d",
       "area": [
         "automatizacion"
       ],
@@ -1673,7 +1673,7 @@ window.resumeData = {
         "FRONTEND_CLIENT",
         "BACKEND_AI"
       ],
-      "icon": "devicons-wordpress",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1687,7 +1687,7 @@ window.resumeData = {
         "FRONTEND_CLIENT",
         "BACKEND_AI"
       ],
-      "icon": "fa-check",
+      "icon": "https://api.iconify.design/mdi/swap-horizontal.svg?color=%236c757d",
       "area": [
         "desarrollo"
       ],
@@ -1738,7 +1738,7 @@ window.resumeData = {
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "fa-check",
+      "icon": "https://api.iconify.design/mdi/dns.svg?color=%236c757d",
       "area": [
         "desarrollo"
       ],
@@ -1753,7 +1753,7 @@ window.resumeData = {
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "fa-lock",
+      "icon": "https://api.iconify.design/mdi/shield-lock.svg?color=%236c757d",
       "area": [
         "desarrollo"
       ],
@@ -1767,7 +1767,7 @@ window.resumeData = {
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "fa-server",
+      "icon": "https://api.iconify.design/mdi/server.svg?color=%236c757d",
       "title_es": "Gestión de hosting",
       "area": [
         "desarrollo"
@@ -1783,7 +1783,7 @@ window.resumeData = {
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "fa-phone",
+      "icon": "https://api.iconify.design/mdi/phone-voip.svg?color=%236c757d",
       "area": [
         "desarrollo"
       ],
@@ -1796,7 +1796,7 @@ window.resumeData = {
       "type": [
         "DATABASES"
       ],
-      "icon": "fa-database",
+      "icon": "https://api.iconify.design/mdi/database-arrow-down.svg?color=%236c757d",
       "title_es": "Respaldos de bases de datos",
       "area": [
         "datos"
@@ -1813,7 +1813,7 @@ window.resumeData = {
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "fa-check",
+      "icon": "https://api.iconify.design/mdi/bullhorn.svg?color=%236c757d",
       "title_es": "Campañas de marketing",
       "area": [
         "desarrollo"
@@ -1827,7 +1827,7 @@ window.resumeData = {
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "fa-check",
+      "icon": "https://api.iconify.design/mdi/web.svg?color=%236c757d",
       "title_es": "Páginas de aterrizaje",
       "area": [
         "desarrollo"
@@ -1891,7 +1891,7 @@ window.resumeData = {
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "fa-plug",
+      "icon": "https://api.iconify.design/mdi/television.svg?color=%236c757d",
       "title_es": "Conocimiento y manejo de productos electrónicos",
       "area": [
         "soporte"
@@ -1906,7 +1906,7 @@ window.resumeData = {
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "fa-wrench",
+      "icon": "https://api.iconify.design/mdi/washing-machine.svg?color=%236c757d",
       "title_es": "Configuración de electrónicos y electrodomésticos",
       "area": [
         "soporte"
@@ -1920,7 +1920,7 @@ window.resumeData = {
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "fa-video-camera",
+      "icon": "https://api.iconify.design/mdi/cctv.svg?color=%236c757d",
       "title_es": "Configuración de cámaras",
       "area": [
         "soporte"
@@ -1934,7 +1934,7 @@ window.resumeData = {
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "fa-mobile",
+      "icon": "https://api.iconify.design/mdi/home-automation.svg?color=%236c757d",
       "title_es": "Configuración de dispositivos inteligentes",
       "area": [
         "soporte"
@@ -1948,7 +1948,7 @@ window.resumeData = {
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "fa-file-excel-o",
+      "icon": "https://api.iconify.design/mdi/file-document-multiple.svg?color=%236c757d",
       "title_es": "Manejo de herramientas ofimáticas",
       "area": [
         "soporte"
@@ -1973,7 +1973,7 @@ window.resumeData = {
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "fa-sitemap",
+      "icon": "https://api.iconify.design/mdi/view-dashboard.svg?color=%236c757d",
       "title_es": "Manejo de sistemas de gestión",
       "area": [
         "soporte",
@@ -1999,7 +1999,7 @@ window.resumeData = {
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "fa-wifi",
+      "icon": "https://api.iconify.design/mdi/lan.svg?color=%236c757d",
       "title_es": "Gestión, configuración y conexión de redes",
       "area": [
         "soporte",
@@ -2014,7 +2014,7 @@ window.resumeData = {
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "fa-calculator",
+      "icon": "https://api.iconify.design/mdi/receipt-text.svg?color=%236c757d",
       "title_es": "Manejo de aplicaciones y software de facturación",
       "area": [
         "soporte"
@@ -2033,7 +2033,7 @@ window.resumeData = {
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "fa-check-square-o",
+      "icon": "https://api.iconify.design/mdi/clipboard-check.svg?color=%236c757d",
       "area": [
         "qa"
       ],
@@ -2129,7 +2129,7 @@ window.resumeData = {
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "fa-exchange",
+      "icon": "https://api.iconify.design/mdi/api.svg?color=%236c757d",
       "area": [
         "qa"
       ],
