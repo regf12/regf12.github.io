@@ -73,8 +73,8 @@ function switchLang(newLang) {
 
   let prefix = window.assetPrefix || '';
   let docName = `Rafael Guzman Developer (${lang || 'en'}).pdf`;
-  $('#link-cv').attr('href', `${prefix}docs/${docName}`);
-  $('#link-cv').attr('download', docName);
+  $('.js-cv-link').attr('href', `${prefix}docs/${docName}`);
+  $('.js-cv-link').attr('download', docName);
 
   if (locale[lang]) {
     getLang();
@@ -197,7 +197,7 @@ function renderSkills(skills) {
 
     let imgOrIcon = '';
     if (skill.icon.startsWith('http')) {
-      imgOrIcon = `<img src="${skill.icon}" class="skill-icon" alt="${skill.title}" loading="lazy" width="56" height="56" />`;
+      imgOrIcon = `<img src="${skill.icon}" class="skill-icon" alt="${skill.title}" loading="lazy" decoding="async" width="56" height="56" />`;
     } else if (skill.icon.startsWith('devicons-')) {
       imgOrIcon = `
         <div class="skill-icon d-flex align-items-center justify-content-center" style="height: 56px; margin: 10px 0;">
@@ -218,7 +218,7 @@ function renderSkills(skills) {
       htmlByType[type] += `
         <li class="col-3 col-sm-2 col-md-2 col-lg-1 list-inline-item skill-item flex justify-content-end" data-aos="zoom-in"${delayAttr}>
           ${imgOrIcon}
-          <div class="skill-name">${skill.title}</div>
+          <div class="skill-name" title="${skill.title}">${skill.title}</div>
         </li>
       `;
       delayByType[type] += 50;
@@ -251,7 +251,7 @@ function renderPortfolio(awards) {
       <div class="col-md-6 col-lg-4 mb-4" data-aos="zoom-in"${delayAttr} role="listitem">
         <article class="card h-100 shadow-sm border-0 project-card bg-light">
           <img src="${project.image}" class="card-img-top" alt="Screenshot of ${project.title}"
-            loading="lazy" width="300" height="200">
+            loading="lazy" decoding="async" width="300" height="200">
           <div class="card-body d-flex flex-column justify-content-between">
             <div class="">
               <h3 class="card-title font-weight-bold h5" data-key="portfolio.${project.id}.title">${project.title}</h3>
@@ -374,6 +374,13 @@ function renderResume(data) {
 /* ------------------------------------------------------------------------ */
 
 $(document).ready(function () {
+  const backToTop = document.getElementById('back-to-top');
+  if (backToTop) {
+    const toggleBackToTop = () => backToTop.classList.toggle('is-visible', window.scrollY > 600);
+    window.addEventListener('scroll', toggleBackToTop, { passive: true });
+    toggleBackToTop();
+  }
+
   try {
     let savedLang = localStorage.getItem('selectedLanguage');
     if (savedLang && ['es', 'en'].includes(savedLang)) {
@@ -410,6 +417,8 @@ $(document).ready(function () {
         mirror: false,
         disable: window.matchMedia('(prefers-reduced-motion: reduce)').matches
       });
+    } else {
+      document.body.classList.add('no-aos');
     }
   }
 

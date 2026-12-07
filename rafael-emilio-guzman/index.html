@@ -6,38 +6,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="description"
-    content="Portfolio of Rafael Emilio Guzmán, full-stack developer with experience in JavaScript, React, Node.js and TypeScript." />
-  <meta name="author" content="Rafael Emilio Guzman" />
+    content="Portfolio of Rafael Emilio Guzmán, full-spectrum software developer with 8+ years of experience in web, AI and QA automation. TypeScript, React, Next.js, NestJS, PHP/Laravel and PostgreSQL." />
+  <meta name="author" content="Rafael Emilio Guzmán" />
   <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0c4889" />
   <meta name="keywords"
-    content="developer, desarrollador, programador, freelance, Web development, desarrollo web, full-stack, JavaScript, React, Vue, PHP, Laravel, Node.js, TypeScript, rafael, emilio, guzman, flores" />
+    content="Rafael Emilio Guzmán, full-stack developer, desarrollador de software, AI engineer, QA automation, TypeScript, React, Next.js, NestJS, PHP, Laravel, PostgreSQL, Playwright, portfolio" />
+  <link rel="canonical" href="https://regf12.github.io/rafael-emilio-guzman/" />
+  <link rel="preload" as="image" href="../img/profile.webp" fetchpriority="high" />
 
+  <meta property="og:site_name" content="Rafael Emilio Guzmán" />
   <meta property="og:url" content="https://regf12.github.io/rafael-emilio-guzman/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Portfolio of Rafael Emilio Guzmán" />
+  <meta property="og:title" content="Rafael Emilio Guzmán | Full-Stack, AI & QA Automation" />
   <meta property="og:description"
-    content="Portfolio of Rafael Emilio Guzmán, full-stack developer with experience in JavaScript, React, Node.js and TypeScript." />
-  <meta property="og:image" content="https://regf12.github.io/rafael-emilio-guzman/img/favicon.ico" />
+    content="Full-spectrum software developer with 8+ years of experience in web, AI and QA automation. TypeScript, React, Next.js, NestJS, PHP/Laravel and PostgreSQL." />
+  <meta property="og:image" content="https://regf12.github.io/img/profile.jpg" />
+  <meta property="og:image:alt" content="Rafael Emilio Guzmán, full-stack software developer" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_ES" />
 
-  <meta property="telegram:title" content="Portfolio of Rafael Emilio Guzmán" />
-  <meta property="telegram:description"
-    content="Portfolio of Rafael Emilio Guzmán, full-stack developer with experience in JavaScript, React, Node.js and TypeScript." />
-  <meta property="telegram:image" content="https://regf12.github.io/rafael-emilio-guzman/img/favicon.ico" />
-  <meta property="telegram:url" content="https://regf12.github.io/rafael-emilio-guzman/" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Portfolio of Rafael Emilio Guzmán" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Rafael Emilio Guzmán | Full-Stack, AI & QA Automation" />
   <meta name="twitter:description"
-    content="Portfolio of Rafael Emilio Guzmán, full-stack developer with experience in JavaScript, React, Node.js and TypeScript." />
-  <meta name="twitter:image" content="https://regf12.github.io/rafael-emilio-guzman/img/favicon.ico" />
+    content="Full-spectrum software developer with 8+ years of experience in web, AI and QA automation." />
+  <meta name="twitter:image" content="https://regf12.github.io/img/profile.jpg" />
 
-  <meta name="whatsapp:title" content="Portfolio of Rafael Emilio Guzmán" />
-  <meta name="whatsapp:description"
-    content="Portfolio of Rafael Emilio Guzmán, full-stack developer with experience in JavaScript, React, Node.js and TypeScript." />
-  <meta name="whatsapp:image" content="https://regf12.github.io/rafael-emilio-guzman/img/favicon.ico" />
-  <meta name="whatsapp:url" content="https://regf12.github.io/rafael-emilio-guzman/" />
-
-  <title>Portfolio - Rafael Emilio Guzmán</title>
+  <title>Rafael Emilio Guzmán | Full-Stack, AI & QA Automation</title>
   <script>
     window.assetPrefix = '../';
   </script>
@@ -47,13 +42,11 @@
   <link rel="dns-prefetch" href="https://fonts.googleapis.com">
   <link rel="dns-prefetch" href="https://fonts.gstatic.com">
   <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
-  <link rel="dns-prefetch" href="https://unpkg.com">
 
   <!-- Preconnect to external domains -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
-  <link rel="preconnect" href="https://unpkg.com" crossorigin>
 
   <!-- Bootstrap core CSS -->
   <link rel="stylesheet" href="../vendor/bootstrap/css/bootstrap.min.css" />
@@ -69,8 +62,8 @@
   <!-- Devicons (local) -->
   <link rel="stylesheet" href="../vendor/devicons/css/devicons.min.css" />
 
-  <!-- AOS (Animate On Scroll) -->
-  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <!-- AOS (Animate On Scroll, local) -->
+  <link rel="stylesheet" href="../vendor/aos/aos.css" />
 
   <!-- Custom styles for this template -->
   <link rel="stylesheet" href="../css/resume.min.css" />
@@ -227,11 +220,123 @@
         scroll-behavior: auto !important
       }
     }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    .hero-facts {
+      list-style: none;
+      padding: 0;
+      margin: 1.25rem 0 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem
+    }
+
+    .hero-facts li {
+      background: #eef2f7;
+      color: #0c4889;
+      border-radius: 999px;
+      padding: .35rem .8rem;
+      font-size: .8rem;
+      font-weight: 600;
+      letter-spacing: .01em
+    }
+
+    .hero-actions .btn {
+      border-radius: 999px;
+      padding: .7rem 1.4rem;
+      font-weight: 600
+    }
+
+    .hero-actions .btn-outline-primary {
+      border-width: 2px
+    }
+
+    .site-footer {
+      border-top: 1px solid #dee2e6;
+      background: #f8f9fa;
+      color: #495057;
+      padding: 1.5rem 1rem;
+      text-align: center
+    }
+
+    .site-footer a {
+      color: #0c4889;
+      font-weight: 600
+    }
+
+    .back-to-top {
+      position: fixed;
+      right: 1rem;
+      bottom: 1rem;
+      width: 2.75rem;
+      height: 2.75rem;
+      border-radius: 50%;
+      background: #0c4889;
+      color: #fff;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      z-index: 1030;
+      text-decoration: none;
+      box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .2)
+    }
+
+    .back-to-top.is-visible {
+      display: flex
+    }
+
+    .back-to-top:hover,
+    .back-to-top:focus {
+      color: #fff;
+      background: #093568
+    }
+
+    @media (min-width:992px) {
+      .back-to-top {
+        right: 1.5rem
+      }
+    }
+
+    @media (max-width:991.98px) {
+      section[id] {
+        scroll-margin-top: 4.5rem
+      }
+    }
+
+    .no-aos [data-aos] {
+      opacity: 1 !important;
+      transform: none !important
+    }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rafael Emilio Guzmán",
+    "url": "https://regf12.github.io/rafael-emilio-guzman/",
+    "image": "https://regf12.github.io/img/profile.jpg",
+    "jobTitle": "Full-spectrum software developer",
+    "description": "Full-stack developer with 8+ years of experience in web, AI and QA automation.",
+    "sameAs": [
+      "https://www.linkedin.com/in/regf12",
+      "https://github.com/regf12",
+      "https://gitlab.com/regf12",
+      "https://www.workana.com/freelancer/0be0b6836eb7ace0f5545adc26229f65"
+    ],
+    "knowsAbout": [
+      "TypeScript", "React", "Next.js", "NestJS", "PHP", "Laravel",
+      "PostgreSQL", "Playwright", "QA Automation", "Artificial Intelligence"
+    ]
+  }
+  </script>
 </head>
 
 <body id="page-top">
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#main-content" class="skip-link">Saltar al contenido principal / Skip to main content</a>
 
   <!-- menu lateral -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav" role="navigation"
@@ -254,6 +359,10 @@
             aria-label="Go to About me section">About me</a>
         </li>
         <li class="nav-item my-1 my-md-0">
+          <a class="nav-link js-scroll-trigger" href="#experience" data-key="home.experience"
+            aria-label="Go to Experience section">Experience</a>
+        </li>
+        <li class="nav-item my-1 my-md-0">
           <a class="nav-link js-scroll-trigger" href="#skills" data-key="home.skills"
             aria-label="Go to Skills section">Skills</a>
         </li>
@@ -262,15 +371,11 @@
             aria-label="Go to Portfolio section">Portfolio</a>
         </li>
         <li class="nav-item my-1 my-md-0">
-          <a class="nav-link js-scroll-trigger" href="#experience" data-key="home.experience"
-            aria-label="Go to Experience section">Experience</a>
-        </li>
-        <li class="nav-item my-1 my-md-0">
           <a class="nav-link js-scroll-trigger" href="#education" data-key="home.education"
             aria-label="Go to Education section">Education</a>
         </li>
         <li class="nav-item my-1 my-md-0">
-          <a id="link-cv" class="nav-link js-scroll-trigger" href="../docs/Rafael Guzman Developer (en).pdf"
+          <a id="link-cv" class="nav-link js-scroll-trigger js-cv-link" href="../docs/Rafael Guzman Developer (en).pdf"
             download="Rafael Guzman Developer (en).pdf" data-key="home.downloadcv" aria-label="Download CV in PDF">
             Download CV
           </a>
@@ -278,6 +383,7 @@
         <li class="nav-item my-1 my-md-0 d-lg-none">
           <div class="w-100 d-flex justify-content-start mt-lg-5 mb-3">
             <select id="select-lang-mobile" class="select-lang form-control-sm bg-transparent text-white text-center"
+              aria-label="Select language"
               style="width: auto; max-width: 120px; font-weight: 600; opacity: 0.85; cursor: pointer; border-radius: 4px; padding: 2px 6px; outline: none; border: 1px solid rgba(255, 255, 255, 0.4);">
               <option value="es" class="text-dark">Español</option>
               <option value="en" class="text-dark">English</option>
@@ -288,6 +394,7 @@
     </div>
     <div class="w-100 d-none d-lg-flex justify-content-center mt-lg-5 mb-3">
       <select id="select-lang-desktop" class="select-lang form-control-sm bg-transparent text-white text-center"
+        aria-label="Select language"
         style="width: auto; max-width: 120px; font-weight: 600; opacity: 0.85; cursor: pointer; border-radius: 4px; padding: 2px 6px; outline: none; border: 1px solid rgba(255, 255, 255, 0.4);">
         <option value="es" class="text-dark">Español</option>
         <option value="en" class="text-dark">English</option>
@@ -297,6 +404,18 @@
 
   <!-- body -->
   <main id="main-content" class="container-fluid p-0" role="main">
+
+    <noscript>
+      <section class="resume-section p-3 p-lg-5">
+        <div class="my-auto">
+          <h2>Rafael Emilio Guzmán</h2>
+          <p>Full-stack software developer with 8+ years of experience in web, AI and QA automation.</p>
+          <p><a href="mailto:regf.12@gmail.com">Email</a> ·
+            <a href="https://www.linkedin.com/in/regf12">LinkedIn</a> ·
+            <a href="../docs/Rafael Guzman Developer (en).pdf">Download CV</a></p>
+        </div>
+      </section>
+    </noscript>
 
     <!-- Acerca de mi -->
     <section class="resume-section p-3 p-lg-5 d-flex d-column" id="about" data-aos="fade-in">
@@ -313,6 +432,12 @@
           <div class="" data-key="home.role.integral">Full-spectrum software developer</div>
         </div>
 
+        <ul class="hero-facts" aria-label="Highlights">
+          <li data-key="home.fact.years">8+ years of experience</li>
+          <li data-key="home.fact.stack">Full-stack + AI</li>
+          <li data-key="home.fact.qa">QA Automation</li>
+        </ul>
+
         <p class="mb-5">
           <span data-key="home.text1">Software developer with more than 8 years of experience in
             developing web and mobile applications. With experience in
@@ -326,11 +451,31 @@
             me.</span>
         </p>
 
+        <div class="hero-actions d-flex flex-wrap mb-4">
+          <a class="btn btn-primary btn-lg mr-2 mb-2 js-scroll-trigger" href="#awards"
+            data-key="home.cta.projects">View projects</a>
+          <a class="btn btn-outline-primary btn-lg mr-2 mb-2 js-cv-link" id="link-cv-hero"
+            href="../docs/Rafael Guzman Developer (en).pdf" download="Rafael Guzman Developer (en).pdf"
+            data-key="home.downloadcv">Download CV</a>
+          <a class="btn btn-outline-secondary btn-lg mb-2" href="mailto:regf.12@gmail.com"
+            data-key="home.cta.contact">Contact</a>
+        </div>
+
         <!-- links redes y contacto -->
         <nav aria-label="Social media and contact">
           <ul id="about-contacts" class="list-inline list-social-icons mb-0">
           </ul>
         </nav>
+      </div>
+    </section>
+
+    <!-- Experiencia -->
+    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience" data-aos="fade-up"
+      aria-labelledby="experience-heading">
+      <div class="my-auto">
+        <h2 id="experience-heading" class="mb-5" data-key="experience.title" data-aos="fade-right">EXPERIENCE</h2>
+        <div id="experience-list">
+        </div>
       </div>
     </section>
 
@@ -391,16 +536,6 @@
       </div>
     </section>
 
-    <!-- Experiencia -->
-    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience" data-aos="fade-up"
-      aria-labelledby="experience-heading">
-      <div class="my-auto">
-        <h2 id="experience-heading" class="mb-5" data-key="experience.title" data-aos="fade-right">EXPERIENCE</h2>
-        <div id="experience-list">
-        </div>
-      </div>
-    </section>
-
     <!-- Educación -->
     <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="education" data-aos="fade-up"
       aria-labelledby="education-heading">
@@ -426,6 +561,21 @@
 
     </main>
 
+    <footer class="site-footer" role="contentinfo">
+      <div class="container">
+        <p class="mb-1">
+          <a href="mailto:regf.12@gmail.com">regf.12@gmail.com</a> ·
+          <a href="https://www.linkedin.com/in/regf12" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+          <a href="https://github.com/regf12" target="_blank" rel="noopener noreferrer">GitHub</a> ·
+          <a class="js-cv-link" href="../docs/Rafael Guzman Developer (en).pdf"
+            download="Rafael Guzman Developer (en).pdf" data-key="home.downloadcv">Download CV</a>
+        </p>
+        <p class="mb-0 small">© 2026 Rafael Emilio Guzmán</p>
+      </div>
+    </footer>
+
+    <a href="#page-top" id="back-to-top" class="back-to-top" aria-label="Back to top">↑</a>
+
     <!-- Bootstrap core JavaScript -->
     <script src="../vendor/jquery/jquery.min.js" defer></script>
     <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
@@ -438,21 +588,10 @@
     <script src="../locale/es.js" defer></script>
     <script src="../locale/en.js" defer></script>
     <script src="../assets/data-resume.js" defer></script>
-    <script src="../js/resume.js" defer></script>
 
-    <!-- AOS (Animate On Scroll) -->
-    <script src="https://unpkg.com/aos@next/dist/aos.js" defer></script>
-    <script>
-      document.addEventListener('DOMContentLoaded', function () {
-        AOS.init({
-          duration: 400,
-          easing: 'ease-in-out',
-          once: true,
-          mirror: false,
-          disable: window.matchMedia('(prefers-reduced-motion: reduce)').matches
-        });
-      });
-    </script>
+    <!-- AOS (Animate On Scroll, local) -->
+    <script src="../vendor/aos/aos.js" defer></script>
+    <script src="../js/resume.js" defer></script>
 </body>
 
 </html>

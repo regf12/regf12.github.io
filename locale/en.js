@@ -9,6 +9,11 @@ window.locale.en = {
   "home.skills": "Skills",
   "home.portfolio": "Portfolio",
   "home.downloadcv": "Download CV",
+  "home.cta.projects": "View projects",
+  "home.cta.contact": "Contact",
+  "home.fact.years": "8+ years of experience",
+  "home.fact.stack": "Full-stack + AI",
+  "home.fact.qa": "QA Automation",
 
   "home.name": "Rafael Emilio",
   "home.lastname": "Guzmán",
