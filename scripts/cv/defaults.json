@@ -1,0 +1,98 @@
+{
+  "_nota": "Valores por defecto del generador de CV ATS. Cualquier campo presente en jobs/<slug>/meta.json sobreescribe aqui el valor.",
+  "max_skills": 35,
+  "min_skills": 12,
+  "incluir_soft_skills": true,
+  "max_soft_skills": 8,
+  "max_bullets_por_rol": 2,
+  "max_educacion": 4,
+  "experiencias_incluidas": [
+    "kelmia",
+    "nearbycrm",
+    "saecosof",
+    "cesticom",
+    "acristo",
+    "full-sites",
+    "workana"
+  ],
+  "contacto_lineas": [
+    ["Email", "Phone", "Telegram"],
+    ["LinkedIn", "Workana"],
+    ["GitHub", "GitLab", "Portfolio"]
+  ],
+  "resumen_base": "Full-stack web development professional with more than 8 years of experience building web applications, internal tools, e-commerce platforms and client sites. Strong PHP and Laravel, JavaScript, HTML5, CSS3, Bootstrap, jQuery and Ajax, with REST APIs, MySQL, SQL Server and PostgreSQL databases, database performance, server deployments and backups. Experienced with WordPress, landing pages, marketing campaigns, cPanel, DNS, SSL, hosting, VoIP and collaboration with Commercial, Marketing and Customer Service teams. Computer Science degree; Fluent Spanish (native).",
+  "bullets_concisos": {
+    "kelmia": [
+      {
+        "source_index": 0,
+        "text": "Built Vue.js frontends for internal and client-facing corporate projects, optimizing core component flows.",
+        "reason": "Texto reducido para CV de una pagina; conserva Vue.js."
+      },
+      {
+        "source_index": 2,
+        "text": "Led an AI multi-agent orchestration MVP that automated corporate certification document generation.",
+        "reason": "Texto reducido; conserva el logro y AI Agents."
+      }
+    ],
+    "nearbycrm": [
+      {
+        "source_index": 0,
+        "text": "Built Laravel back-end modules and Angular front-end features for a real estate platform, integrating REST API services.",
+        "reason": "Version corta con Laravel, Angular y REST API."
+      },
+      {
+        "source_index": 1,
+        "text": "Optimized relational queries and API performance for improved reliability and efficiency.",
+        "reason": "Version corta enfocada en bases de datos y API."
+      }
+    ],
+    "saecosof": [
+      {
+        "source_index": 1,
+        "text": "Developed Laravel and PHP transaction modules with payment gateway and electronic invoicing integrations.",
+        "reason": "Version corta con Laravel, PHP e integraciones."
+      },
+      {
+        "source_index": 0,
+        "text": "Managed local servers and Git repositories, ensuring codebase and environment integrity.",
+        "reason": "Conserva servidores y Git."
+      }
+    ],
+    "cesticom": [
+      {
+        "source_index": 1,
+        "text": "Built PHP and Laravel web portals plus REST API services, ensuring data flow integrity.",
+        "reason": "Version corta con PHP, Laravel y REST API."
+      },
+      {
+        "source_index": 0,
+        "text": "Optimized React.js components and Bootstrap/Sass layouts for full mobile responsiveness.",
+        "reason": "Conserva Bootstrap y front-end."
+      }
+    ],
+    "acristo": [
+      {
+        "source_index": 0,
+        "text": "Contributed to a Laravel and PHP budget and construction materials platform for US firms.",
+        "reason": "Version corta con Laravel y PHP."
+      },
+      {
+        "source_index": 1,
+        "text": "Implemented automatic calculations, an AI assistant and customized analytical dashboards.",
+        "reason": "Version corta con logros."
+      }
+    ],
+    "full-sites": [
+      {
+        "source_index": 0,
+        "text": "Built custom e-commerce sites with optimized UX/UI, increasing conversion rates by 20%.",
+        "reason": "Version corta con logro."
+      },
+      {
+        "source_index": 1,
+        "text": "Managed MySQL databases and technical SEO, improving page speed scores by 30%.",
+        "reason": "Version corta con MySQL y logro."
+      }
+    ]
+  }
+}

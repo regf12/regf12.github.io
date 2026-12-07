@@ -1,22 +1,87 @@
-# Estado del Agente - Portfolio Rafael Emilio Guzmán
+# AGENTS.md - Portfolio Rafael Emilio Guzman
 
-## Sesión Actual: 2026-07-07
+## Nombre del proyecto
+Portfolio personal de Rafael Emilio Guzman (repo regf12.github.io).
 
-### Agente
-- **Nombre**: Antigravity
-- **Modelo**: Gemini 3.5 Flash (Medium)
+## Raiz absoluta
+- Ruta: E:\Development\Personal\regf12.github.io
+- Fuente persistente: MEMORY.md (raiz, arbol, estado, decisiones y reglas de versionado).
 
-### Estado del Proyecto
-- Estamos en proceso de convertir el contenido del portfolio HTML (`rafael-emilio-guzman/index.html`) al formato JSON unificado (`data-resume.json`).
-- Este JSON servirá como fuente única de verdad para el currículum de Rafael Emilio Guzmán.
-- Se han establecido las reglas de usuario sobre el idioma español para todas las comunicaciones y registros.
+## Descripcion
+Sitio estatico de curriculum. Vistas en index.html y rafael-emilio-guzman/index.html; datos en assets/data-resume.json, declarado por decision humana como fuente unica de verdad del CV; estilos en css/ y scss/; scripts vanilla JS en js/; textos en locale/es.json y locale/en.json; imagenes en img/; apps de ejemplo en apps/; dos PDF de CV en docs/.
 
-### Tareas en Ejecución
-1. Verificación de la estructura y formato tras la migración al formato JSON unificado.
+## Stack
+- Verificado en package.json: JavaScript vanilla, Bootstrap 4 beta, jQuery 3, Popper.js 1, devicons y simple-line-icons. Sin framework JS.
+- Herramientas: gulp 3, browser-sync 2.18.13 y script serve (npx serve static -p 2000).
 
-### Tareas Completadas (Sesión Actual: 2026-07-07)
-- Remoción del formulario de contacto interactivo en [index.html](file:///e:/Development/Personal/regf12.github.io/apps/lancall/index.html) de LANcall, adaptando y centrando la información de soporte restante.
-- Reemplazo de los logotipos de la aplicación SVG por la imagen local `img/logo.png` en el header y footer del mismo archivo.
-- Eliminación del código JS, CSS e interactivos asociados al formulario de simulación y notificaciones Toast que ya no se utilizan.
+## Restricciones
+- Comunicaciones y registros en espanol, sin excepciones.
+- Markdown ASCII puro en artefactos del framework (sin acentos ni enye).
+- assets/data-resume.json es la fuente unica de verdad de los datos del CV.
+- Alcance actual: optimizacion de la interfaz y generador local de CV ATS por vacante. El generador usa oferta pegada, modelo de la sesion de OpenCode y playwright-core con Edge local; sin claves ni red.
+- Solo coordinator cierra tareas, escribe MEMORY.md y FINDINGS.md, y promueve invariantes.
+- spec.md es la verdad funcional; el codigo se adapta a la spec.
 
+## Preguntas abiertas
+- Agrupacion de skills por area (front, back, design, BD, server, etc.): el humano pidio investigar la mejor opcion con pocos grupos. Sin decidir.
+- Posicionamiento: usar "desarrollador de software integral" en lugar de "Full-stack developer" o "Forward Deployment AI Engineer". Pendiente de aplicar.
+- Convenciones de Git (ramas, commits, tags y rama base): DESCONOCIDO - requiere confirmacion humana.
+- Sincronizacion entre assets/data-resume.json y assets/data-resume.js: DESCONOCIDO - requiere confirmacion.
 
+## Metodo SDD+ y ubicacion real
+- Skill obligatoria sdd+, verificada en E:\Development\Personal\.opencode\skills\sdd+. Cada agente la invoca antes de actuar en cada turno.
+- Comandos confirmados en la skill: /sdd-init, /sdd-spec, /sdd-plan, /sdd-implement, /sdd-validate, /sdd-status, /sdd-migrate, /sdd-version.
+- No se inventan rutas, comandos, skills ni agentes.
+
+## Mapa de artefactos
+| Artefacto | Propietario | Uso |
+|---|---|---|
+| AGENTS.md | coordinator | Mapa operativo cargado en cada turno |
+| MEMORY.md | coordinator | Raiz, arbol, estado, decisiones y reglas de Git |
+| FINDINGS.md | coordinator | Recurrencias e invariantes promovidos |
+| docs/constitution.md | coordinator | Invariantes vigentes |
+| specs/README.md | coordinator | Convencion de specs y propiedad de archivos |
+| scripts/cv/ | coordinator | Pipeline local de CV ATS: build, render, check |
+| .opencode/agents/cv-ats.md | coordinator | Agente que orquesta el flujo de CV ATS |
+| .opencode/commands/cv-ats.md | coordinator | Comando /cv-ats |
+| specs/NNN-slug/spec.md | planner | Verdad funcional en formato EARS |
+| specs/NNN-slug/plan.md | planner | Plan tecnico y contratos |
+| specs/NNN-slug/tasks.md | planner | Grafo de tareas |
+| specs/NNN-slug/tasks/Tn/* | planner, implementer, coordinator | Plan, microtareas y cambios por tarea |
+
+## Responsabilidades
+| Agente | Responsabilidad |
+|---|---|
+| coordinator | Orquesta, controla estados, registra hallazgos y autoriza transiciones |
+| planner | Define requisitos EARS, contratos, tareas y criterios de aceptacion |
+| implementer | Implementa una tarea dentro del alcance aprobado y registra cambios |
+| reviewer | Revision estatica de contratos, alcance y calidad de tests |
+| qa | Ejecuta el proyecto en dev y verifica comportamiento observable |
+| supervisor | Comprueba integridad de artefactos y coordina auditorias |
+| version-control | Gestiona ramas, commits y tags via Git local o GitHub segun configuracion (DESCONOCIDO); nunca publica ramas ni crea PR sin permiso humano |
+| improvement | Monitorea fallos del marco SDD+ y produce informes de mejora |
+| initializer | Ejecuta el bootstrap una sola vez |
+
+## Reglas globales
+- La raiz y el estado vigente estan en MEMORY.md; su lectura precede a cualquier otra exploracion.
+- reviewer verifica estaticamente; qa verifica dinamicamente. reviewer va antes que qa.
+- Depende de: declara aristas entre tareas dentro de la misma spec.
+- Las versiones de dependencias tecnicas viven en manifiestos y configuracion, no en listas por tarea.
+- DESCONOCIDO no equivale a aprobado y bloquea.
+- Cada agente respeta su allowlist y la propiedad de escritura de cada artefacto.
+- Ningun agente modifica una spec para justificar su implementacion.
+
+## Politica de skills
+- Antes de cada tarea, evaluar si hay skills relevantes y cargar sus instrucciones completas con el mecanismo que ofrezca OpenCode.
+- Tener una skill instalada no significa que sus instrucciones esten cargadas; no afirmar que se uso sin evidencia.
+- No cargar skills irrelevantes. Si una skill necesaria no puede descubrirse o leerse, informar de la limitacion.
+- Una skill complementa al agente: no anula permisos, allowlist ni reglas SDD+.
+- La skill sdd+ es obligatoria en todos los turnos. Su disponibilidad para cada agente depende de permisos; no se asume.
+
+## Navegacion documental y Codebase Memory MCP
+- Empezar por AGENTS.md y MEMORY.md; en tareas SDD+, seguir de spec.md a plan.md, tasks.md y registros de tarea.
+- Leer el contenido de los documentos antes de decidir; conocer una ruta no equivale a conocer su contenido.
+- No leer todos los Markdown indiscriminadamente; seguir referencias utiles.
+- Para arquitectura, simbolos, llamadas o impacto, comprobar si Codebase Memory MCP esta disponible (en esta sesion: DESCONOCIDO), identificar el proyecto correcto y contrastar el grafo con el codigo fuente.
+- No asumir que Markdown, specs o skills estan indexados. Si el indice falla, usar la fuente directa y reportar la limitacion.
+- Conservar referencias de archivo, simbolo y linea; reutilizar hallazgos vigentes cuando sean verificables.

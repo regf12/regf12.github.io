@@ -16,6 +16,7 @@ window.locale.en = {
   "home.role": "Forward Deployment AI Engineer | Full-Stack Developer",
   "home.role.fullstack": "Full-Stack Developer",
   "home.role.ai": "Forward Deployment AI Engineer",
+  "home.role.integral": "Full-spectrum software developer",
   "home.text1": "Software Engineer and Applied AI Engineer with more than 8 years of experience developing web, mobile, and AI-integrated architectures. Specialist in building autonomous AI agents, RAG (Retrieval-Augmented Generation) workflows, and process automation utilizing LLMs.",
   "home.text2": "Passionate about the convergence of classic Full-Stack development and AI engineering. Architect of agile, production-ready cloud solutions (AWS/Docker/Vercel) focused on rapid delivery of technical value.",
 
@@ -40,33 +41,34 @@ window.locale.en = {
 
   "experience.acristo.text1": "Contributed to the development of the budget and construction materials management platform for US construction firms.",
   "experience.acristo.text2": "Implemented features such as automatic calculations, an interactive AI assistant, customized report generation, and analytical dashboards.",
+  "experience.workana.role": "Freelance WordPress developer",
+  "experience.workana.text1": "Managed WordPress sites and built landing pages for marketing campaigns.",
+  "experience.workana.text2": "Collaborated with commercial, marketing and customer service teams.",
 
   "experience.pherchu.text1": "Designed and programmed integration APIs and the back-office administration panel for the Foodmash video game, enabling dynamic management of game parameters.",
   "experience.pherchu.text2": "Optimized database administration and backend server responses, reducing configuration lag and ensuring production game stability.",
 
-  "experience.work1.text1": "Designed and implemented REST APIs and scalable business logic using Laravel coupled with interactive Angular frontends.",
-  "experience.work1.text2": "Led cloud server management and deployments on AWS utilizing containers and automating the release process through CI/CD pipelines.",
 
-  "experience.work2.text1": "Developed and maintained web and mobile applications connected to embedded hardware (such as ESP32 microcontrollers) for smart toy and device control.",
-  "experience.work2.text2": "Designed enhancements and optimizations for the electric vehicle charging station management platform in Colombia.",
+  "experience.deep-sea-developments.text1": "Developed and maintained web and mobile applications connected to embedded hardware (such as ESP32 microcontrollers) for smart toy and device control.",
+  "experience.deep-sea-developments.text2": "Designed enhancements and optimizations for the electric vehicle charging station management platform in Colombia.",
 
-  "experience.work3.text1": "Designed and developed custom websites and platforms for corporate clients and proprietary company products.",
-  "experience.work3.text2": "Led reactive frontend engineering applying modern practices and frameworks such as Vue.js and React.",
+  "experience.sim-venezuela.text1": "Designed and developed custom websites and platforms for corporate clients and proprietary company products.",
+  "experience.sim-venezuela.text2": "Led reactive frontend engineering applying modern practices and frameworks such as Vue.js and React.",
 
-  "experience.work4.text1": "Designed and developed interactive web portals and robust APIs using PHP with Laravel, ensuring authentication security and data flow integrity.",
-  "experience.work4.text2": "Optimized dynamic interactive components in React.js and styling with Bootstrap/Sass, guaranteeing 100% responsiveness on mobile devices.",
-  "experience.work4.text3": "Collaborated under agile frameworks (Scrum), achieving 100% on-time sprint deliveries with high software quality.",
+  "experience.cesticom.text1": "Designed and developed interactive web portals and robust APIs using PHP with Laravel, ensuring authentication security and data flow integrity.",
+  "experience.cesticom.text2": "Optimized dynamic interactive components in React.js and styling with Bootstrap/Sass, guaranteeing 100% responsiveness on mobile devices.",
+  "experience.cesticom.text3": "Collaborated under agile frameworks (Scrum), achieving 100% on-time sprint deliveries with high software quality.",
 
-  "experience.work5.text1": "Designed and built multiple custom e-commerce platforms, achieving an average 20% conversion rate increase through optimized UX/UI design.",
-  "experience.work5.text2": "Led relational database administration and optimized integrated technical SEO, improving page speed scores by 30%.",
+  "experience.full-sites.text1": "Designed and built multiple custom e-commerce platforms, achieving an average 20% conversion rate increase through optimized UX/UI design.",
+  "experience.full-sites.text2": "Led relational database administration and optimized integrated technical SEO, improving page speed scores by 30%.",
 
-  "experience.work6.text1": "Managed local servers and development team Git repositories, ensuring codebase environment integrity.",
-  "experience.work6.text2": "Developed and supported transaction processing modules in Laravel and PHP, integrating payment gateways and electronic invoicing.",
-  "experience.work6.text3": "Implemented real-time communication and push notifications using Socket.io inside the system's administration console.",
-  "experience.work6.text4": "Designed and implemented customizable report generation processes, bulk data import pipelines, and analytical dashboards.",
+  "experience.saecosof.text1": "Managed local servers and development team Git repositories, ensuring codebase environment integrity.",
+  "experience.saecosof.text2": "Developed and supported transaction processing modules in Laravel and PHP, integrating payment gateways and electronic invoicing.",
+  "experience.saecosof.text3": "Implemented real-time communication and push notifications using Socket.io inside the system's administration console.",
+  "experience.saecosof.text4": "Designed and implemented customizable report generation processes, bulk data import pipelines, and analytical dashboards.",
 
-  "experience.work7.text1": "Developed reactive and interactive user interfaces utilizing modern JavaScript and Vue.js, aligned with the provided UI/UX designs.",
-  "experience.work7.text2": "Coded accessible and responsive layouts in HTML5 and CSS3/Sass following modern W3C standards.",
+  "experience.servicios-veca.text1": "Developed reactive and interactive user interfaces utilizing modern JavaScript and Vue.js, aligned with the provided UI/UX designs.",
+  "experience.servicios-veca.text2": "Coded accessible and responsive layouts in HTML5 and CSS3/Sass following modern W3C standards.",
 
   "month.january": "January",
   "month.february": "February",
@@ -99,6 +101,12 @@ window.locale.en = {
   "education.career4.title": "A2 English for Developers",
 
   "skills.title": "SKILLS",
+  "skills.frontend.title": "FRONTEND AND CLIENT",
+  "skills.backend.title": "BACKEND",
+  "skills.data.title": "DATABASES",
+  "skills.devops.title": "DEVOPS AND SERVER",
+  "skills.design.title": "DESIGN",
+  "skills.transversal.title": "TRANSVERSAL",
   "skills.ai.title": "APPLIED AI & AGENTS",
   "skills.tools.title": "TOOLS",
   "skills.subtitle": "PROGRAMMING LANGUAGES AND TOOLS",
@@ -109,6 +117,8 @@ window.locale.en = {
   "skills.softskills4": "Systems thinking design and creative problem-solving",
   "skills.softskills5": "Time management, adaptability, and resilience",
   "skills.softskills6": "Perseverance and detail-oriented focus",
+  "skills.softskills7": "Collaboration with Commercial, Marketing and Customer Service Teams",
+  "skills.softskills8": "Spanish (Native)",
 
   "portfolio.title": "PORTFOLIO",
 

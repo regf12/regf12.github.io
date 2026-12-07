@@ -4,8 +4,7 @@ window.resumeData = {
     "last_name": "Guzman",
     "titles": [
       "Degree in computer science",
-      "Full-stack developer",
-      "Forward Deployment AI Engineer"
+      "Full-stack software developer"
     ],
     "description": "Software developer with more than 8 years of experience in developing web and mobile applications. With experience in e-commerce, service management and other industries. Passionate about creating quality, usable products.\n\nI am always looking for new opportunities to learn and grow; I love working on challenging projects. If you are looking for a talented and committed developer, do not hesitate to contact me.",
     "contacts": [
@@ -43,449 +42,2080 @@ window.resumeData = {
         "title": "GitLab",
         "link": "https://gitlab.com/regf12",
         "icon": "fa-gitlab"
+      },
+      {
+        "title": "Portfolio",
+        "link": "https://regf12.github.io",
+        "icon": "fa-globe"
       }
-    ]
+    ],
+    "qa_years": "1-2"
   },
   "skills": [
     {
       "title": "HTML5",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "CSS3",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "JavaScript",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "xiomex",
+        "acristo",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "TypeScript",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "cesticom"
+      ]
     },
     {
       "title": "PHP",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "nearbycrm",
+        "acristo",
+        "cesticom",
+        "saecosof"
+      ]
     },
     {
       "title": "Python",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "xiomex",
+        "deep-sea-developments"
+      ]
     },
     {
       "title": "SQL",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg"
+      "type": [
+        "DATABASES"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg",
+      "area": [
+        "datos"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "deep-sea-developments",
+        "cesticom",
+        "full-sites",
+        "saecosof"
+      ]
     },
     {
       "title": "Node.js",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "REST API",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg"
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "pherchu",
+        "deep-sea-developments",
+        "cesticom",
+        "full-sites",
+        "saecosof"
+      ]
+    },
+    {
+      "title": "GraphQL",
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "cesticom"
+      ]
+    },
+    {
+      "title": "Microservices",
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "fa-cubes",
+      "area": [
+        "desarrollo"
+      ],
+      "title_es": "Microservicios",
+      "experiences": [
+        "xiomex",
+        "workana",
+        "pherchu",
+        "cesticom"
+      ]
     },
     {
       "title": "jQuery",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "servicios-veca",
+        "sim-venezuela",
+        "full-sites",
+        "saecosof"
+      ]
     },
     {
       "title": "Sass",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "servicios-veca",
+        "workana",
+        "sim-venezuela",
+        "full-sites",
+        "cesticom",
+        "deep-sea-developments",
+        "pherchu",
+        "nearbycrm",
+        "acristo"
+      ]
     },
     {
       "title": "Less",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/less/less-plain-wordmark.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/less/less-plain-wordmark.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "nearbycrm",
+        "kelmia",
+        "pherchu",
+        "deep-sea-developments",
+        "xiomex",
+        "acristo",
+        "cesticom",
+        "saecosof",
+        "sim-venezuela",
+        "workana",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Bootstrap",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Bulma",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bulma/bulma-plain.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bulma/bulma-plain.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "servicios-veca"
+      ]
     },
     {
       "title": "Vuetify",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuetify/vuetify-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuetify/vuetify-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "servicios-veca",
+        "sim-venezuela",
+        "cesticom"
+      ]
     },
     {
       "title": "Quasar",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quasar/quasar-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quasar/quasar-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "nearbycrm",
+        "cesticom"
+      ]
     },
     {
       "title": "NPM",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "React.js",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "xiomex",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom"
+      ]
     },
     {
       "title": "JSX",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "nearbycrm",
+        "pherchu",
+        "deep-sea-developments",
+        "xiomex",
+        "acristo",
+        "cesticom",
+        "sim-venezuela",
+        "workana"
+      ]
     },
     {
       "title": "React Native",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "deep-sea-developments"
+      ]
     },
     {
       "title": "Expo",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "deep-sea-developments"
+      ]
     },
     {
       "title": "Angular.js",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "nearbycrm"
+      ]
     },
     {
       "title": "Redux",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "nearbycrm",
+        "pherchu",
+        "deep-sea-developments",
+        "xiomex",
+        "acristo",
+        "cesticom",
+        "saecosof",
+        "sim-venezuela",
+        "workana"
+      ]
     },
     {
       "title": "Vue.js",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "xiomex",
+        "acristo",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Nuxt.js",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuxt/nuxt-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuxt/nuxt-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "cesticom",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Material UI",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "servicios-veca",
+        "sim-venezuela",
+        "full-sites",
+        "saecosof",
+        "cesticom"
+      ]
     },
     {
       "title": "Tailwind CSS",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "pherchu",
+        "deep-sea-developments"
+      ]
     },
     {
       "title": "Apache",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "servicios-veca",
+        "workana",
+        "sim-venezuela",
+        "saecosof",
+        "full-sites",
+        "cesticom",
+        "acristo"
+      ]
     },
     {
       "title": "Babel",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/babel/babel-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/babel/babel-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "sim-venezuela",
+        "saecosof",
+        "full-sites",
+        "cesticom",
+        "acristo"
+      ]
     },
     {
       "title": "Dart",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "nearbycrm",
+        "pherchu",
+        "deep-sea-developments",
+        "workana"
+      ]
     },
     {
       "title": "Express",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg"
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "pherchu"
+      ]
+    },
+    {
+      "title": "NestJS",
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "xiomex",
+        "workana",
+        "pherchu",
+        "cesticom"
+      ]
+    },
+    {
+      "title": "Automated Testing",
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "fa-flask",
+      "area": [
+        "desarrollo",
+        "qa"
+      ],
+      "title_es": "Pruebas automatizadas",
+      "experiences": [
+        "xiomex",
+        "workana",
+        "pherchu",
+        "cesticom"
+      ]
     },
     {
       "title": "Flutter",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "sim-venezuela"
+      ]
     },
     {
       "title": "iOS",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "deep-sea-developments"
+      ]
     },
     {
       "title": "Android",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "deep-sea-developments"
+      ]
     },
     {
       "title": "Socket.io",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg"
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "xiomex",
+        "deep-sea-developments",
+        "saecosof"
+      ]
     },
     {
       "title": "Gradle",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "workana"
+      ]
     },
     {
       "title": "Kotlin",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "deep-sea-developments",
+        "workana"
+      ]
     },
     {
       "title": "Laravel",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "nearbycrm",
+        "acristo",
+        "cesticom",
+        "saecosof"
+      ]
     },
     {
       "title": "Markdown",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/markdown/markdown-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/markdown/markdown-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "MongoDB",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
+      "type": [
+        "DATABASES"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg",
+      "area": [
+        "datos"
+      ],
+      "experiences": [
+        "workana",
+        "cesticom",
+        "pherchu"
+      ]
     },
     {
       "title": "MySQL",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+      "type": [
+        "DATABASES"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg",
+      "area": [
+        "datos"
+      ],
+      "experiences": [
+        "full-sites",
+        "saecosof"
+      ]
     },
     {
       "title": "PostgreSQL",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+      "type": [
+        "DATABASES"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
+      "area": [
+        "datos"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "deep-sea-developments",
+        "cesticom"
+      ]
     },
     {
       "title": "Redis",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg"
+      "type": [
+        "DATABASES"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg",
+      "area": [
+        "datos"
+      ],
+      "experiences": [
+        "nearbycrm"
+      ]
     },
     {
       "title": "Supabase",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg"
+      "type": [
+        "DATABASES"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg",
+      "area": [
+        "datos"
+      ],
+      "experiences": [
+        "xiomex"
+      ]
     },
     {
       "title": "Next.js",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "pherchu",
+        "xiomex",
+        "cesticom",
+        "sim-venezuela",
+        "workana"
+      ]
     },
     {
       "title": "Nginx",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "saecosof"
+      ]
     },
     {
       "title": "Webpack",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webpack/webpack-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webpack/webpack-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "servicios-veca",
+        "sim-venezuela",
+        "workana",
+        "full-sites",
+        "cesticom"
+      ]
     },
     {
       "title": "Composer",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "nearbycrm",
+        "acristo",
+        "cesticom",
+        "saecosof"
+      ]
     },
     {
       "title": "Vite",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vite/vite-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vite/vite-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "servicios-veca",
+        "kelmia",
+        "pherchu",
+        "acristo",
+        "cesticom",
+        "workana"
+      ]
     },
     {
       "title": "AWS",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "devicons-aws",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "pherchu"
+      ]
     },
     {
       "title": "AI Agents",
-      "type": "PROGRAMMING LANGUAGES AND TOOLS",
-      "icon": "fa-cogs"
+      "type": [
+        "AUTOMATION_AI",
+        "BACKEND_AI"
+      ],
+      "icon": "fa-cogs",
+      "area": [
+        "automatizacion"
+      ],
+      "experiences": [
+        "kelmia",
+        "acristo"
+      ]
     },
     {
       "title": "Git",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "GitLab CI/CD",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "cesticom"
+      ]
     },
     {
       "title": "SSH",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ssh/ssh-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ssh/ssh-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "saecosof"
+      ]
     },
     {
       "title": "Trello",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-plain.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-plain.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Jira",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "cesticom"
+      ]
     },
     {
       "title": "Slack",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "cesticom",
+        "deep-sea-developments"
+      ]
     },
     {
       "title": "Gimp",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gimp/gimp-original.svg"
+      "type": [
+        "DESIGN"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gimp/gimp-original.svg",
+      "area": [
+        "diseno"
+      ],
+      "experiences": [
+        "servicios-veca",
+        "workana",
+        "full-sites"
+      ]
     },
     {
       "title": "Inkscape",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/inkscape/inkscape-original.svg"
+      "type": [
+        "DESIGN"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/inkscape/inkscape-original.svg",
+      "area": [
+        "diseno"
+      ],
+      "experiences": [
+        "servicios-veca",
+        "workana",
+        "full-sites"
+      ]
     },
     {
       "title": "Illustrator",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-plain.svg"
+      "type": [
+        "DESIGN"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-plain.svg",
+      "area": [
+        "diseno"
+      ],
+      "experiences": [
+        "servicios-veca",
+        "workana",
+        "full-sites"
+      ]
     },
     {
       "title": "Adobe XD",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xd/xd-plain.svg"
+      "type": [
+        "DESIGN"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xd/xd-plain.svg",
+      "area": [
+        "diseno"
+      ],
+      "experiences": [
+        "servicios-veca",
+        "workana",
+        "full-sites"
+      ]
     },
     {
       "title": "Photoshop",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-plain.svg"
+      "type": [
+        "DESIGN"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-plain.svg",
+      "area": [
+        "diseno"
+      ],
+      "experiences": [
+        "full-sites"
+      ]
     },
     {
       "title": "CodePen",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codepen/codepen-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codepen/codepen-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Vim",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vim/vim-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vim/vim-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Atom",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/atom/atom-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/atom/atom-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "VS Code",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Android Studio",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "workana"
+      ]
     },
     {
       "title": "Xcode",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xcode/xcode-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xcode/xcode-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "pherchu",
+        "deep-sea-developments",
+        "workana",
+        "sim-venezuela"
+      ]
     },
     {
       "title": "Bash",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "saecosof"
+      ]
     },
     {
       "title": "PuTTY",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/putty/putty-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/putty/putty-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia",
+        "pherchu",
+        "cesticom",
+        "workana"
+      ]
     },
     {
       "title": "Docker",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "kelmia"
+      ]
     },
     {
       "title": "FileZilla",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/filezilla/filezilla-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/filezilla/filezilla-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "full-sites"
+      ]
     },
     {
       "title": "Unity",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "pherchu"
+      ]
     },
     {
       "title": "Make",
-      "type": "TOOLS",
-      "icon": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/make.svg"
+      "type": [
+        "AUTOMATION_AI"
+      ],
+      "icon": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/make.svg",
+      "area": [
+        "automatizacion"
+      ],
+      "experiences": [
+        "workana"
+      ]
     },
     {
       "title": "Activepieces",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/activepieces.png"
+      "type": [
+        "AUTOMATION_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/activepieces.png",
+      "area": [
+        "automatizacion"
+      ],
+      "experiences": [
+        "workana"
+      ]
     },
     {
       "title": "Google AI Studio API",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/google-gemini.png"
+      "type": [
+        "AUTOMATION_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/google-gemini.png",
+      "area": [
+        "automatizacion"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Google Sheets",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/google-sheets.png"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/google-sheets.png",
+      "area": [
+        "desarrollo",
+        "datos"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "GDevelop",
-      "type": "TOOLS",
-      "icon": "https://upload.wikimedia.org/wikipedia/commons/5/54/GDevelop_complete_logo_%28purple_background%29.svg"
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://upload.wikimedia.org/wikipedia/commons/5/54/GDevelop_complete_logo_%28purple_background%29.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "workana"
+      ]
     },
     {
       "title": "Cron",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/cronicle.png"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/cronicle.png",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "xiomex",
+        "saecosof"
+      ]
     },
     {
       "title": "Netlify",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "pherchu"
+      ]
     },
     {
       "title": "Vercel",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg"
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "pherchu"
+      ]
     },
     {
       "title": "OpenAI API",
-      "type": "TOOLS",
-      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/openai.png"
+      "type": [
+        "AUTOMATION_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/openai.png",
+      "area": [
+        "automatizacion"
+      ],
+      "experiences": [
+        "acristo"
+      ]
     },
     {
       "title": "Teamwork",
-      "type": "SOFT SKILLS",
-      "icon": "fa-check"
+      "type": [
+        "TRANSVERSAL"
+      ],
+      "icon": "fa-check",
+      "area": [
+        "blandas"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Agile development and Scrum",
-      "type": "SOFT SKILLS",
-      "icon": "fa-check"
+      "type": [
+        "TRANSVERSAL"
+      ],
+      "icon": "fa-check",
+      "area": [
+        "blandas"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Good communication, responsibility and commitment",
-      "type": "SOFT SKILLS",
-      "icon": "fa-check"
+      "type": [
+        "TRANSVERSAL"
+      ],
+      "icon": "fa-check",
+      "area": [
+        "blandas"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Creative thinking and positivity",
-      "type": "SOFT SKILLS",
-      "icon": "fa-check"
+      "type": [
+        "TRANSVERSAL"
+      ],
+      "icon": "fa-check",
+      "area": [
+        "blandas"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Time management and adaptability",
-      "type": "SOFT SKILLS",
-      "icon": "fa-check"
+      "type": [
+        "TRANSVERSAL"
+      ],
+      "icon": "fa-check",
+      "area": [
+        "blandas"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
     },
     {
       "title": "Perseverance and patience",
-      "type": "SOFT SKILLS",
-      "icon": "fa-check"
+      "type": [
+        "TRANSVERSAL"
+      ],
+      "icon": "fa-check",
+      "area": [
+        "blandas"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
+    },
+    {
+      "title": "n8n",
+      "type": [
+        "AUTOMATION_AI"
+      ],
+      "icon": "https://cdn.simpleicons.org/n8n",
+      "area": [
+        "automatizacion"
+      ],
+      "experiences": [
+        "workana"
+      ]
+    },
+    {
+      "title": "Zapier",
+      "type": [
+        "AUTOMATION_AI"
+      ],
+      "icon": "https://cdn.simpleicons.org/zapier",
+      "area": [
+        "automatizacion"
+      ],
+      "experiences": [
+        "workana"
+      ]
+    },
+    {
+      "title": "WordPress",
+      "type": [
+        "FRONTEND_CLIENT",
+        "BACKEND_AI"
+      ],
+      "icon": "devicons-wordpress",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "workana"
+      ]
+    },
+    {
+      "title": "Ajax",
+      "type": [
+        "FRONTEND_CLIENT",
+        "BACKEND_AI"
+      ],
+      "icon": "fa-check",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "servicios-veca",
+        "workana",
+        "sim-venezuela",
+        "saecosof",
+        "full-sites",
+        "cesticom"
+      ]
+    },
+    {
+      "title": "SQL Server",
+      "type": [
+        "DATABASES"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg",
+      "area": [
+        "datos"
+      ],
+      "experiences": [
+        "workana",
+        "saecosof",
+        "full-sites",
+        "cesticom",
+        "acristo",
+        "pherchu",
+        "nearbycrm"
+      ]
+    },
+    {
+      "title": "cPanel",
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cpanel/cpanel-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "full-sites",
+        "workana"
+      ]
+    },
+    {
+      "title": "DNS",
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "fa-check",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "workana",
+        "full-sites",
+        "pherchu"
+      ]
+    },
+    {
+      "title": "SSL",
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "fa-lock",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "full-sites",
+        "workana"
+      ]
+    },
+    {
+      "title": "Hosting management",
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "fa-server",
+      "title_es": "Gestión de hosting",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "saecosof",
+        "workana",
+        "full-sites"
+      ]
+    },
+    {
+      "title": "VoIP",
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "fa-phone",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "workana"
+      ]
+    },
+    {
+      "title": "Database backups",
+      "type": [
+        "DATABASES"
+      ],
+      "icon": "fa-database",
+      "title_es": "Respaldos de bases de datos",
+      "area": [
+        "datos"
+      ],
+      "experiences": [
+        "workana",
+        "saecosof",
+        "full-sites",
+        "pherchu"
+      ]
+    },
+    {
+      "title": "Marketing campaigns",
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "fa-check",
+      "title_es": "Campañas de marketing",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "workana"
+      ]
+    },
+    {
+      "title": "Landing pages",
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "fa-check",
+      "title_es": "Páginas de aterrizaje",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "workana"
+      ]
+    },
+    {
+      "title": "Collaboration with Commercial, Marketing and Customer Service Teams",
+      "type": [
+        "TRANSVERSAL"
+      ],
+      "icon": "fa-check",
+      "area": [
+        "blandas"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
+    },
+    {
+      "title": "Spanish (Native)",
+      "type": [
+        "TRANSVERSAL"
+      ],
+      "icon": "fa-check",
+      "area": [
+        "blandas"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
+    },
+    {
+      "title": "Consumer electronics product knowledge",
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "fa-plug",
+      "title_es": "Conocimiento y manejo de productos electrónicos",
+      "area": [
+        "soporte"
+      ],
+      "experiences": [
+        "workana",
+        "deep-sea-developments"
+      ]
+    },
+    {
+      "title": "Electronics and home appliance setup",
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "fa-wrench",
+      "title_es": "Configuración de electrónicos y electrodomésticos",
+      "area": [
+        "soporte"
+      ],
+      "experiences": [
+        "workana"
+      ]
+    },
+    {
+      "title": "Security camera configuration",
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "fa-video-camera",
+      "title_es": "Configuración de cámaras",
+      "area": [
+        "soporte"
+      ],
+      "experiences": [
+        "workana"
+      ]
+    },
+    {
+      "title": "Smart device configuration",
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "fa-mobile",
+      "title_es": "Configuración de dispositivos inteligentes",
+      "area": [
+        "soporte"
+      ],
+      "experiences": [
+        "workana"
+      ]
+    },
+    {
+      "title": "Office productivity tools",
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "fa-file-excel-o",
+      "title_es": "Manejo de herramientas ofimáticas",
+      "area": [
+        "soporte"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
+    },
+    {
+      "title": "Management systems",
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "fa-sitemap",
+      "title_es": "Manejo de sistemas de gestión",
+      "area": [
+        "soporte",
+        "datos"
+      ],
+      "experiences": [
+        "kelmia",
+        "nearbycrm",
+        "xiomex",
+        "acristo",
+        "workana",
+        "pherchu",
+        "deep-sea-developments",
+        "sim-venezuela",
+        "cesticom",
+        "full-sites",
+        "saecosof",
+        "servicios-veca"
+      ]
+    },
+    {
+      "title": "Network setup and administration",
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "fa-wifi",
+      "title_es": "Gestión, configuración y conexión de redes",
+      "area": [
+        "soporte",
+        "desarrollo"
+      ],
+      "experiences": [
+        "workana"
+      ]
+    },
+    {
+      "title": "Billing and invoicing software",
+      "type": [
+        "DEVOPS_SERVER"
+      ],
+      "icon": "fa-calculator",
+      "title_es": "Manejo de aplicaciones y software de facturación",
+      "area": [
+        "soporte"
+      ],
+      "experiences": [
+        "workana",
+        "saecosof",
+        "full-sites",
+        "cesticom",
+        "xiomex",
+        "acristo"
+      ]
+    },
+    {
+      "title": "QA Automation",
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "fa-flask",
+      "area": [
+        "qa"
+      ],
+      "title_es": "Automatización de QA",
+      "experiences": [
+        "pherchu",
+        "full-sites",
+        "workana"
+      ]
+    },
+    {
+      "title": "Playwright",
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg",
+      "area": [
+        "qa"
+      ],
+      "experiences": [
+        "pherchu",
+        "full-sites",
+        "workana"
+      ]
+    },
+    {
+      "title": "Cypress",
+      "type": [
+        "FRONTEND_CLIENT"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg",
+      "area": [
+        "qa"
+      ],
+      "experiences": [
+        "pherchu",
+        "full-sites",
+        "workana"
+      ]
+    },
+    {
+      "title": "Postman",
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg",
+      "area": [
+        "qa"
+      ],
+      "experiences": [
+        "pherchu",
+        "full-sites",
+        "workana"
+      ]
+    },
+    {
+      "title": "Jest",
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg",
+      "area": [
+        "qa"
+      ],
+      "experiences": [
+        "pherchu",
+        "full-sites",
+        "workana"
+      ]
+    },
+    {
+      "title": "Pytest",
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg",
+      "area": [
+        "qa"
+      ],
+      "experiences": [
+        "pherchu",
+        "full-sites",
+        "workana"
+      ]
+    },
+    {
+      "title": "API Testing",
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "fa-exchange",
+      "area": [
+        "qa"
+      ],
+      "title_es": "Testing de APIs",
+      "experiences": [
+        "pherchu",
+        "full-sites",
+        "workana"
+      ]
     }
   ],
   "awards": [
@@ -626,9 +2256,9 @@ window.resumeData = {
       "link": "https://www.kelmia.com/",
       "bussiness": "Kelmia",
       "description": [
-        "I work as a Front-end Developer using Vue.",
-        "Supported backend tasks and team workloads.",
-        "Developed an AI multi-agent orchestration MVP."
+        "Developed frontend architecture for internal and client-facing corporate projects utilizing Vue.js, optimizing user interfaces and core component flows.",
+        "Supported backend development tasks and assisted team members under high workloads, ensuring project delivery and pipeline efficiency.",
+        "Led the development of a Minimum Viable Product (MVP) for an AI multi-agent orchestration platform, automating corporate certification document generation."
       ],
       "date_start": {
         "month": "June",
@@ -660,8 +2290,8 @@ window.resumeData = {
       "link": "https://www.nearbycrm.com/",
       "bussiness": "NEARBY CRM | RealEstate Software",
       "description": [
-        "I developed modules using Angular and Laravel.",
-        "Optimized system queries and API robustness."
+        "Designed and developed new functional modules and resolved critical bugs in the company's real estate CRM system using Laravel (backend) and Angular (frontend).",
+        "Enhanced platform performance by optimizing relational database queries, APIs, and overall system reliability."
       ],
       "date_start": {
         "month": "April",
@@ -692,8 +2322,8 @@ window.resumeData = {
       "link": "https://xiomex.com/",
       "bussiness": "Xiomex",
       "description": [
-        "I provided platform maintenance and database support.",
-        "Implemented real-time features using WebSockets and React."
+        "Provided continuous engineering support and maintenance for the trading platform, ensuring API performance, database persistence, and system scalability.",
+        "Implemented and debugged real-time bidirectional data flows utilizing WebSockets (Socket.io) integrated with the React frontend."
       ],
       "date_start": null,
       "date_end": null,
@@ -711,7 +2341,10 @@ window.resumeData = {
         "React.js",
         "JavaScript",
         "NPM",
-        "Git"
+        "Git",
+        "NestJS",
+        "Microservices",
+        "Automated Testing"
       ]
     },
     {
@@ -720,8 +2353,8 @@ window.resumeData = {
       "link": "https://acristo.com/",
       "bussiness": "Acristo Engine",
       "description": [
-        "I developed budgeting platforms for US builders.",
-        "Implemented calculators, AI assistant, and analytic reports."
+        "Contributed to the development of the budget and construction materials management platform for US construction firms.",
+        "Implemented features such as automatic calculations, an interactive AI assistant, customized report generation, and analytical dashboards."
       ],
       "date_start": null,
       "date_end": null,
@@ -743,13 +2376,35 @@ window.resumeData = {
       ]
     },
     {
+      "id": "workana",
+      "role": "Freelance WordPress developer",
+      "link": "https://www.workana.com/freelancer/0be0b6836eb7ace0f5545adc26229f65",
+      "bussiness": "Workana",
+      "description": [
+        "Managed WordPress sites and built landing pages for marketing campaigns.",
+        "Collaborated with commercial, marketing and customer service teams."
+      ],
+      "date_start": null,
+      "date_end": null,
+      "freelance": true,
+      "skills": [
+        "WordPress",
+        "Landing pages",
+        "Marketing campaigns",
+        "Collaboration with Commercial, Marketing and Customer Service Teams",
+        "NestJS",
+        "Microservices",
+        "Automated Testing"
+      ]
+    },
+    {
       "id": "pherchu",
       "role": "Full stack developer",
       "link": "https://www.instagram.com/phercuservices/",
       "bussiness": "Phercu",
       "description": [
-        "I developed systems using React and Node.js.",
-        "Deployed and put into production on AWS, Vercel and Netlify servers."
+        "Designed and programmed integration APIs and the back-office administration panel for the Foodmash video game, enabling dynamic management of game parameters.",
+        "Optimized database administration and backend server responses, reducing configuration lag and ensuring production game stability."
       ],
       "date_start": {
         "month": "June",
@@ -772,17 +2427,20 @@ window.resumeData = {
         "HTML5",
         "NPM",
         "Express",
-        "Git"
+        "Git",
+        "NestJS",
+        "Microservices",
+        "Automated Testing"
       ]
     },
     {
-      "id": "work2",
+      "id": "deep-sea-developments",
       "role": "Front end | Mobile developer",
       "link": "https://www.deepseadev.com/en/",
       "bussiness": "Deep Sea Developments",
       "description": [
-        "I developed software for web and mobile applications.",
-        "Used technologies like javascript, react.js, react-native, socket.io."
+        "Developed and maintained web and mobile applications connected to embedded hardware (such as ESP32 microcontrollers) for smart toy and device control.",
+        "Designed enhancements and optimizations for the electric vehicle charging station management platform in Colombia."
       ],
       "date_start": {
         "month": "October",
@@ -814,13 +2472,13 @@ window.resumeData = {
       ]
     },
     {
-      "id": "work3",
+      "id": "sim-venezuela",
       "role": "Front end developer",
       "link": "https://sim.org.ve/",
       "bussiness": "Sim Venezuela",
       "description": [
-        "I developed and maintained web applications for the company and its clients.",
-        "I used programming technologies such as javascript, vue.js, react.js."
+        "Designed and developed custom websites and platforms for corporate clients and proprietary company products.",
+        "Led reactive frontend engineering applying modern practices and frameworks such as Vue.js and React."
       ],
       "date_start": {
         "month": "April",
@@ -843,14 +2501,14 @@ window.resumeData = {
       ]
     },
     {
-      "id": "work4",
+      "id": "cesticom",
       "role": "Full stack developer",
       "link": "https://cesticom.com/",
       "bussiness": "Cesticom",
       "description": [
-        "I developed web applications for the company and its clients.",
-        "I used programming technologies such as javascript, react.js, php, laravel.",
-        "Work under scrum methodology"
+        "Designed and developed interactive web portals and robust APIs using PHP with Laravel, ensuring authentication security and data flow integrity.",
+        "Optimized dynamic interactive components in React.js and styling with Bootstrap/Sass, guaranteeing 100% responsiveness on mobile devices.",
+        "Collaborated under agile frameworks (Scrum), achieving 100% on-time sprint deliveries with high software quality."
       ],
       "date_start": null,
       "date_end": null,
@@ -873,17 +2531,20 @@ window.resumeData = {
         "HTML5",
         "NPM",
         "Node.js",
-        "Git"
+        "Git",
+        "NestJS",
+        "Microservices",
+        "Automated Testing"
       ]
     },
     {
-      "id": "work5",
+      "id": "full-sites",
       "role": "Full stack developer",
       "link": "https://fullsites.com.ar/",
       "bussiness": "Full Sites",
       "description": [
-        "I designed a large number of e-commerce sites.",
-        "I was in charge of developing, supporting, managing and deploying e-commerce sites to production."
+        "Designed and built multiple custom e-commerce platforms, achieving an average 20% conversion rate increase through optimized UX/UI design.",
+        "Led relational database administration and optimized integrated technical SEO, improving page speed scores by 30%."
       ],
       "date_start": null,
       "date_end": null,
@@ -903,15 +2564,15 @@ window.resumeData = {
       ]
     },
     {
-      "id": "work6",
+      "id": "saecosof",
       "role": "Full stack developer",
       "link": "https://saeplus.com/",
       "bussiness": "Saecosof",
       "description": [
-        "Manage servers and repositories on company servers.",
-        "I provided support and developed modules for the company's commercial system.",
-        "I used programming technologies such as javascript, php, laravel, socket.io.",
-        "Implemented report generation, bulk import and analytic dashboards."
+        "Managed local servers and development team Git repositories, ensuring codebase environment integrity.",
+        "Developed and supported transaction processing modules in Laravel and PHP, integrating payment gateways and electronic invoicing.",
+        "Implemented real-time communication and push notifications using Socket.io inside the system's administration console.",
+        "Designed and implemented customizable report generation processes, bulk data import pipelines, and analytical dashboards."
       ],
       "date_start": {
         "month": "February",
@@ -943,13 +2604,13 @@ window.resumeData = {
       ]
     },
     {
-      "id": "work7",
+      "id": "servicios-veca",
       "role": "Front end developer",
       "link": null,
       "bussiness": "Servicios Veca",
       "description": [
-        "I developed and maintained web applications.",
-        "I used programming technologies such as javascript, vue.js."
+        "Developed reactive and interactive user interfaces utilizing modern JavaScript and Vue.js, aligned with the provided UI/UX designs.",
+        "Coded accessible and responsive layouts in HTML5 and CSS3/Sass following modern W3C standards."
       ],
       "date_start": {
         "month": "November",

@@ -16,6 +16,7 @@ window.locale.es = {
   "home.role": "Ingeniero de IA de Despliegue Avanzado | Desarrollador Full-Stack",
   "home.role.fullstack": "Desarrollador Full-Stack",
   "home.role.ai": "Ingeniero de IA de Despliegue Avanzado",
+  "home.role.integral": "Desarrollador de software integral",
   "home.text1": "Ingeniero de Software y Applied AI Engineer con más de 8 años de experiencia desarrollando aplicaciones web, móviles y arquitecturas integradas con Inteligencia Artificial. Especialista en la creación de agentes autónomos de IA, flujos RAG (Generación Aumentada por Recuperación) y automatización de procesos mediante LLMs.",
   "home.text2": "Apasionado por la convergencia del desarrollo Full-Stack clásico y la ingeniería de IA. Diseñador de soluciones ágiles y listas para producción en la nube (AWS/Docker/Vercel) con foco en la entrega rápida de valor técnico.",
 
@@ -41,33 +42,44 @@ window.locale.es = {
 
   "experience.acristo.text1": "Participé en el desarrollo de la plataforma de gestión de presupuestos y materiales dirigida a constructoras en Estados Unidos.",
   "experience.acristo.text2": "Implementé servicios críticos como motores de cálculo automático de materiales, un asistente interactivo integrado con IA, generación automatizada de reportes y dashboards dinámicos.",
+  "experience.workana.role": "Desarrollador WordPress independiente",
+  "experience.nearbycrm.role": "Desarrollador Full-stack",
+  "experience.xiomex.role": "Desarrollador Full-stack",
+  "experience.acristo.role": "Desarrollador Full-stack",
+  "experience.pherchu.role": "Desarrollador Full-stack",
+  "experience.deep-sea-developments.role": "Desarrollador Front-end y Móvil",
+  "experience.sim-venezuela.role": "Desarrollador Front-end",
+  "experience.cesticom.role": "Desarrollador Full-stack",
+  "experience.full-sites.role": "Desarrollador Full-stack",
+  "experience.saecosof.role": "Desarrollador Full-stack",
+  "experience.servicios-veca.role": "Desarrollador Front-end",
+  "experience.workana.text1": "Gestioné sitios WordPress y creé landing pages para campañas de marketing.",
+  "experience.workana.text2": "Colaboré con equipos comerciales, de marketing y de atención al cliente.",
 
   "experience.pherchu.text1": "Diseñé y programé las APIs de integración y el panel de administración back-office para el videojuego Foodmash, permitiendo controlar dinámicamente sus parámetros y configuraciones internas.",
   "experience.pherchu.text2": "Optimicé las respuestas del servidor y la base de datos de administración del juego, asegurando alta disponibilidad.",
 
-  "experience.work1.text1": "Diseñé e implementé APIs REST y lógica de negocio escalable con Laravel combinada con interfaces de usuario interactivas en Angular.",
-  "experience.work1.text2": "Lideré la administración y el despliegue de servidores en AWS utilizando contenedores y automatizando el proceso de despliegue mediante CI/CD.",
 
-  "experience.work2.text1": "Desarrollé y mantuve aplicaciones web y móviles conectadas a hardware embebido (como microcontroladores ESP32) para el control inteligente de juguetes y dispositivos externos.",
-  "experience.work2.text2": "Diseñé mejoras y optimizaciones en la plataforma de administración de estaciones de carga de vehículos eléctricos en Colombia.",
+  "experience.deep-sea-developments.text1": "Desarrollé y mantuve aplicaciones web y móviles conectadas a hardware embebido (como microcontroladores ESP32) para el control inteligente de juguetes y dispositivos externos.",
+  "experience.deep-sea-developments.text2": "Diseñé mejoras y optimizaciones en la plataforma de administración de estaciones de carga de vehículos eléctricos en Colombia.",
 
-  "experience.work3.text1": "Diseñé y programé diversos sitios web y plataformas a medida para clientes corporativos de la empresa, así como productos internos.",
-  "experience.work3.text2": "Lideré el desarrollo frontend reactivo aplicando estándares modernos y tecnologías de vanguardia como Vue.js y React.",
+  "experience.sim-venezuela.text1": "Diseñé y programé diversos sitios web y plataformas a medida para clientes corporativos de la empresa, así como productos internos.",
+  "experience.sim-venezuela.text2": "Lideré el desarrollo frontend reactivo aplicando estándares modernos y tecnologías de vanguardia como Vue.js y React.",
 
-  "experience.work4.text1": "Diseñé y programé portales web interactivos y APIs robustas utilizando PHP con Laravel, garantizando la seguridad en la autenticación e integridad en los flujos de datos.",
-  "experience.work4.text2": "Optimicé componentes interactivos dinámicos en React.js y maquetación con Bootstrap/Sass, garantizando adaptabilidad completa del 100% en dispositivos móviles.",
-  "experience.work4.text3": "Colaboré bajo marcos ágiles de trabajo (Scrum), logrando entregas de sprint iterativas del 100% a tiempo y con alta calidad de software.",
+  "experience.cesticom.text1": "Diseñé y programé portales web interactivos y APIs robustas utilizando PHP con Laravel, garantizando la seguridad en la autenticación e integridad en los flujos de datos.",
+  "experience.cesticom.text2": "Optimicé componentes interactivos dinámicos en React.js y maquetación con Bootstrap/Sass, garantizando adaptabilidad completa del 100% en dispositivos móviles.",
+  "experience.cesticom.text3": "Colaboré bajo marcos ágiles de trabajo (Scrum), logrando entregas de sprint iterativas del 100% a tiempo y con alta calidad de software.",
 
-  "experience.work5.text1": "Diseñé y desarrollé múltiples plataformas de comercio electrónico personalizadas y optimizadas, logrando un aumento promedio del 20% en las tasas de conversión mediante UX/UI optimizado.",
-  "experience.work5.text2": "Lideré la administración de bases de datos relacionales y optimicé el SEO técnico integrado, aumentando la velocidad de carga de las páginas en un 30%.",
+  "experience.full-sites.text1": "Diseñé y desarrollé múltiples plataformas de comercio electrónico personalizadas y optimizadas, logrando un aumento promedio del 20% en las tasas de conversión mediante UX/UI optimizado.",
+  "experience.full-sites.text2": "Lideré la administración de bases de datos relacionales y optimicé el SEO técnico integrado, aumentando la velocidad de carga de las páginas en un 30%.",
 
-  "experience.work6.text1": "Administré servidores locales y repositorios Git del equipo de desarrollo, garantizando la integridad de los entornos de código.",
-  "experience.work6.text2": "Desarrollé y brindé soporte a módulos de procesamiento transaccional en Laravel y PHP, integrando pasarelas de pago y facturación electrónica.",
-  "experience.work6.text3": "Implementé comunicación y notificaciones en tiempo real utilizando Socket.io en la consola de administración del sistema.",
-  "experience.work6.text4": "Diseñé e implementé procesos de generación avanzada de reportes, flujos de importación masiva de datos en lote y dashboards analíticos interactivos.",
+  "experience.saecosof.text1": "Administré servidores locales y repositorios Git del equipo de desarrollo, garantizando la integridad de los entornos de código.",
+  "experience.saecosof.text2": "Desarrollé y brindé soporte a módulos de procesamiento transaccional en Laravel y PHP, integrando pasarelas de pago y facturación electrónica.",
+  "experience.saecosof.text3": "Implementé comunicación y notificaciones en tiempo real utilizando Socket.io en la consola de administración del sistema.",
+  "experience.saecosof.text4": "Diseñé e implementé procesos de generación avanzada de reportes, flujos de importación masiva de datos en lote y dashboards analíticos interactivos.",
 
-  "experience.work7.text1": "Desarrollé interfaces de usuario reactivas e interactivas utilizando JavaScript moderno y Vue.js, alineadas con los flujos de diseño proporcionados.",
-  "experience.work7.text2": "Maqueté layouts accesibles y adaptivos en HTML5 y CSS3/Sass bajo estándares modernos del W3C.",
+  "experience.servicios-veca.text1": "Desarrollé interfaces de usuario reactivas e interactivas utilizando JavaScript moderno y Vue.js, alineadas con los flujos de diseño proporcionados.",
+  "experience.servicios-veca.text2": "Maqueté layouts accesibles y adaptivos en HTML5 y CSS3/Sass bajo estándares modernos del W3C.",
 
   "month.january": "Enero",
   "month.february": "Febrero",
@@ -100,6 +112,12 @@ window.locale.es = {
   "education.career4.title": "Inglés A2 para Desarrolladores",
 
   "skills.title": "HABILIDADES",
+  "skills.frontend.title": "FRONTEND Y CLIENTE",
+  "skills.backend.title": "BACKEND",
+  "skills.data.title": "BASES DE DATOS",
+  "skills.devops.title": "DEVOPS Y SERVIDOR",
+  "skills.design.title": "DISENO",
+  "skills.transversal.title": "TRANSVERSALES",
   "skills.ai.title": "IA APLICADA Y AGENTES",
   "skills.tools.title": "HERRAMIENTAS",
   "skills.subtitle": "LENGUAJES DE PROGRAMACIÓN Y HERRAMIENTAS",
@@ -110,6 +128,8 @@ window.locale.es = {
   "skills.softskills4": "Pensamiento de diseño sistémico y resolución creativa de problemas",
   "skills.softskills5": "Gestión del tiempo, adaptabilidad y resiliencia",
   "skills.softskills6": "Perseverancia y enfoque orientado al detalle",
+  "skills.softskills7": "Colaboración con equipos comerciales, marketing y atención al cliente",
+  "skills.softskills8": "Español nativo",
 
   "portfolio.title": "PORTAFOLIO",
 

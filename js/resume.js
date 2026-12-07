@@ -63,6 +63,7 @@ function actualizarTextos(json, elementos) {
 
 function switchLang(newLang) {
   lang = newLang;
+  document.documentElement.lang = lang;
   try {
     localStorage.setItem('selectedLanguage', lang);
   } catch (e) { }
@@ -127,25 +128,82 @@ function renderAbout(about) {
   }
 }
 
+/**
+ * Renderiza los skills en los siete contenedores del esquema cerrado de grupos.
+ * Reparte cada entrada segun su campo type usando el mapeo explicito de
+ * skills-dom-v2. Los seis grupos tecnicos conservan la li skill-item, el
+ * retardo por grupo (paso 50 y reinicio sobre 300), el div skill-name y el
+ * icono. El grupo transversal usa fa-check y claves skills.softskillsN
+ * numeradas en orden de aparicion.
+ *
+ * @param {Array<Object>} skills Entrada obligatoria con title, icon y type por
+ *   skill. Si es falsa, la funcion termina sin escribir en el DOM.
+ * @returns {void} Sin valor de retorno; asigna innerHTML a los siete contenedores.
+ * @throws {TypeError} Propaga la excepcion si un skill de grupo tecnico no tiene
+ *   icon como string, igual que el codigo anterior.
+ */
 function renderSkills(skills) {
-  const languagesContainer = document.getElementById('skills-languages');
-  const toolsContainer = document.getElementById('skills-tools');
-  const softContainer = document.getElementById('skills-soft');
+  // Mapeo explicito de los siete type a los ids del DOM.
+  const containersByType = {
+    FRONTEND_CLIENT: document.getElementById('skills-frontend'),
+    BACKEND_AI: document.getElementById('skills-backend'),
+    AUTOMATION_AI: document.getElementById('skills-automation-ai'),
+    DATABASES: document.getElementById('skills-data'),
+    DEVOPS_SERVER: document.getElementById('skills-devops'),
+    DESIGN: document.getElementById('skills-design'),
+    TRANSVERSAL: document.getElementById('skills-transversal'),
+  };
 
   if (!skills) return;
 
-  let languagesHtml = '';
-  let toolsHtml = '';
-  let softHtml = '';
-
-  let langDelay = 0;
-  let toolDelay = 0;
+  const htmlByType = {
+    FRONTEND_CLIENT: '',
+    BACKEND_AI: '',
+    AUTOMATION_AI: '',
+    DATABASES: '',
+    DEVOPS_SERVER: '',
+    DESIGN: '',
+    TRANSVERSAL: '',
+  };
+  const delayByType = {
+    FRONTEND_CLIENT: 0,
+    BACKEND_AI: 0,
+    AUTOMATION_AI: 0,
+    DATABASES: 0,
+    DEVOPS_SERVER: 0,
+    DESIGN: 0,
+    TRANSVERSAL: 0,
+  };
   let softIndex = 1;
 
   skills.forEach(skill => {
+    // Un type fuera del esquema cerrado se ignora; un skill puede tener varios.
+    const tipos = (Array.isArray(skill.type) ? skill.type : [skill.type])
+      .filter(type => Object.prototype.hasOwnProperty.call(htmlByType, type));
+    if (!tipos.length) {
+      return;
+    }
+
+    if (tipos.includes('TRANSVERSAL')) {
+      htmlByType.TRANSVERSAL += `
+        <li>
+          <i class="fa-li fa fa-check"></i>
+          <span data-key="skills.softskills${softIndex}">${skill.title}</span>
+        </li>
+      `;
+      softIndex++;
+      return;
+    }
+
     let imgOrIcon = '';
     if (skill.icon.startsWith('http')) {
-      imgOrIcon = `<img src="${skill.icon}" class="skill-icon" alt="${skill.title} logo" loading="lazy" width="56" height="56" />`;
+      imgOrIcon = `<img src="${skill.icon}" class="skill-icon" alt="${skill.title}" loading="lazy" width="56" height="56" />`;
+    } else if (skill.icon.startsWith('devicons-')) {
+      imgOrIcon = `
+        <div class="skill-icon d-flex align-items-center justify-content-center" style="height: 56px; margin: 10px 0;">
+          <i class="${skill.icon} fa-3x text-secondary" aria-hidden="true"></i>
+        </div>
+      `;
     } else {
       imgOrIcon = `
         <div class="skill-icon d-flex align-items-center justify-content-center" style="height: 56px; margin: 10px 0;">
@@ -154,40 +212,24 @@ function renderSkills(skills) {
       `;
     }
 
-    if (skill.type === 'PROGRAMMING LANGUAGES AND TOOLS') {
-      const delayAttr = langDelay > 0 ? ` data-aos-delay="${langDelay}"` : '';
-      languagesHtml += `
+    tipos.forEach(type => {
+      const delay = delayByType[type];
+      const delayAttr = delay > 0 ? ` data-aos-delay="${delay}"` : '';
+      htmlByType[type] += `
         <li class="col-3 col-sm-2 col-md-2 col-lg-1 list-inline-item skill-item flex justify-content-end" data-aos="zoom-in"${delayAttr}>
           ${imgOrIcon}
           <div class="skill-name">${skill.title}</div>
         </li>
       `;
-      langDelay += 50;
-      if (langDelay > 300) langDelay = 0; // Reset para mantener las animaciones fluidas
-    } else if (skill.type === 'TOOLS') {
-      const delayAttr = toolDelay > 0 ? ` data-aos-delay="${toolDelay}"` : '';
-      toolsHtml += `
-        <li class="col-3 col-sm-2 col-md-2 col-lg-1 list-inline-item skill-item flex justify-content-end" data-aos="zoom-in"${delayAttr}>
-          ${imgOrIcon}
-          <div class="skill-name">${skill.title}</div>
-        </li>
-      `;
-      toolDelay += 50;
-      if (toolDelay > 300) toolDelay = 0; // Reset
-    } else if (skill.type === 'SOFT SKILLS') {
-      softHtml += `
-        <li>
-          <i class="fa-li fa fa-check"></i>
-          <span data-key="skills.softskills${softIndex}">${skill.title}</span>
-        </li>
-      `;
-      softIndex++;
-    }
+      delayByType[type] += 50;
+      if (delayByType[type] > 300) delayByType[type] = 0;
+    });
   });
 
-  if (languagesContainer) languagesContainer.innerHTML = languagesHtml;
-  if (toolsContainer) toolsContainer.innerHTML = toolsHtml;
-  if (softContainer) softContainer.innerHTML = softHtml;
+  Object.keys(htmlByType).forEach(type => {
+    const container = containersByType[type];
+    if (container) container.innerHTML = htmlByType[type];
+  });
 }
 
 function renderPortfolio(awards) {

@@ -4,6 +4,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="description"
     content="Portfolio of Rafael Emilio Guzmán, full-stack developer with experience in JavaScript, React, Node.js and TypeScript." />
   <meta name="author" content="Rafael Emilio Guzman" />
@@ -64,6 +65,9 @@
 
   <!-- Custom fonts and styles -->
   <link rel="stylesheet" href="../vendor/font-awesome/css/font-awesome.min.css" />
+
+  <!-- Devicons (local) -->
+  <link rel="stylesheet" href="../vendor/devicons/css/devicons.min.css" />
 
   <!-- AOS (Animate On Scroll) -->
   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
@@ -132,7 +136,7 @@
 
     .skill-name {
       font-size: .65rem;
-      color: #868e96;
+      color: #495057;
       margin-top: 2px;
       font-weight: 500;
       overflow: hidden;
@@ -169,6 +173,47 @@
       display: flex;
       align-items: center;
       justify-content: center
+    }
+
+    /* Modern Web Guidance: tipografia legible y fluida */
+    h1 {
+      font-size: clamp(3rem, 2rem + 6vw, 6rem);
+      line-height: .95
+    }
+
+    h2 {
+      line-height: 1.1
+    }
+
+    .subheading {
+      color: #495057 !important;
+      line-height: 1.3
+    }
+
+    p,
+    li,
+    .resume-item {
+      overflow-wrap: break-word
+    }
+
+    :focus-visible {
+      outline: 3px solid #0c4889;
+      outline-offset: 2px
+    }
+
+    /* Modern Web Guidance: viewport dinamico sin saltos en movil */
+    @media(min-width:768px) {
+      section.resume-section {
+        min-height: 100vh;
+        min-height: 100dvh
+      }
+    }
+
+    @media(min-width:992px) {
+      #sideNav {
+        height: 100vh;
+        height: 100dvh
+      }
     }
 
     @media(prefers-reduced-motion:reduce) {
@@ -265,10 +310,7 @@
           <div class="" data-key="home.title">Degree in computer science</div>
           <span class="mx-2 d-none d-md-flex"> · </span>
           <hr class="d-flex d-md-none w-100 my-2" />
-          <div class="" data-key="home.role.fullstack">Full-stack developer</div>
-          <span class="mx-2 d-none d-md-flex"> · </span>
-          <hr class="d-flex d-md-none w-100 my-2" />
-          <div class="" data-key="home.role.ai">Forward Deployment AI Engineer</div>
+          <div class="" data-key="home.role.integral">Full-spectrum software developer</div>
         </div>
 
         <p class="mb-5">
@@ -297,20 +339,44 @@
       <div class="my-auto">
         <h2 class="mb-5" data-key="skills.title" data-aos="fade-right">SKILLS</h2>
 
-        <div class="subheading mb-3" data-key="skills.subtitle">PROGRAMMING LANGUAGES AND TOOLS</div>
-        <ul id="skills-languages" class="list-inline list-icons" role="list" aria-label="Programming languages and tools">
+        <div class="subheading mb-3" data-key="skills.frontend.title">FRONTEND AND CLIENT</div>
+        <ul id="skills-frontend" class="list-inline list-icons" role="list" aria-label="Frontend and client skills">
         </ul>
 
         <hr class="w-100 my-4" />
 
-        <div class="subheading mb-3" data-key="skills.tools.title">TOOLS</div>
-        <ul id="skills-tools" class="list-inline list-icons" role="list" aria-label="Development tools">
+        <div class="subheading mb-3" data-key="skills.backend.title">BACKEND AND AI</div>
+        <ul id="skills-backend" class="list-inline list-icons" role="list" aria-label="Backend and AI skills">
         </ul>
 
         <hr class="w-100 my-4" />
 
-        <div class="subheading mb-3" data-key="skills.softskills.title">SOFT SKILLS</div>
-        <ul id="skills-soft" class="fa-ul mb-0">
+        <div class="subheading mb-3" data-key="skills.ai.title">APPLIED AI & AGENTS</div>
+        <ul id="skills-automation-ai" class="list-inline list-icons" role="list" aria-label="Applied AI and automation skills">
+        </ul>
+
+        <hr class="w-100 my-4" />
+
+        <div class="subheading mb-3" data-key="skills.data.title">DATABASES</div>
+        <ul id="skills-data" class="list-inline list-icons" role="list" aria-label="Database skills">
+        </ul>
+
+        <hr class="w-100 my-4" />
+
+        <div class="subheading mb-3" data-key="skills.devops.title">DEVOPS AND SERVER</div>
+        <ul id="skills-devops" class="list-inline list-icons" role="list" aria-label="DevOps and server skills">
+        </ul>
+
+        <hr class="w-100 my-4" />
+
+        <div class="subheading mb-3" data-key="skills.design.title">DESIGN</div>
+        <ul id="skills-design" class="list-inline list-icons" role="list" aria-label="Design skills">
+        </ul>
+
+        <hr class="w-100 my-4" />
+
+        <div class="subheading mb-3" data-key="skills.transversal.title">TRANSVERSAL</div>
+        <ul id="skills-transversal" class="fa-ul mb-0" role="list" aria-label="Transversal skills">
         </ul>
       </div>
     </section>
@@ -358,7 +424,7 @@
       </div>
     </section> -->
 
-    </div>
+    </main>
 
     <!-- Bootstrap core JavaScript -->
     <script src="../vendor/jquery/jquery.min.js" defer></script>
