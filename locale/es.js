@@ -9,8 +9,6 @@ window.locale.es = {
   "home.skills": "Habilidades",
   "home.portfolio": "Portafolio",
   "home.downloadcv": "Descargar CV",
-  "home.cta.projects": "Ver proyectos",
-  "home.cta.contact": "Contacto",
   "home.fact.years": "8+ años de experiencia",
   "home.fact.stack": "Full-stack + IA",
   "home.fact.qa": "QA Automation",

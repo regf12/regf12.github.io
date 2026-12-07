@@ -393,13 +393,6 @@ function renderResume(data) {
 /* ------------------------------------------------------------------------ */
 
 $(document).ready(function () {
-  const backToTop = document.getElementById('back-to-top');
-  if (backToTop) {
-    const toggleBackToTop = () => backToTop.classList.toggle('is-visible', window.scrollY > 600);
-    window.addEventListener('scroll', toggleBackToTop, { passive: true });
-    toggleBackToTop();
-  }
-
   try {
     let savedLang = localStorage.getItem('selectedLanguage');
     if (savedLang && ['es', 'en'].includes(savedLang)) {
