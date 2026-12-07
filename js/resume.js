@@ -324,7 +324,9 @@ function renderExperience(experiences) {
         <div class="resume-content mr-auto">
           <h3 class="mb-0" data-key="experience.${exp.id}.role">${exp.role}</h3>
           <div class="subheading mb-3">
-            ${exp.link ? `<a href="${exp.link}" target="_blank" rel="noopener noreferrer" class="subheading">${exp.bussiness}</a>` : exp.bussiness}
+            ${exp.link
+              ? `<a href="${exp.link}" target="_blank" rel="noopener noreferrer" class="subheading" data-key="experience.${exp.id}.business">${exp.bussiness}</a>`
+              : `<span data-key="experience.${exp.id}.business">${exp.bussiness}</span>`}
           </div>
           <p>${descHtml}</p>
           <div class="experience-skills mt-3">

@@ -31,6 +31,11 @@ window.locale.en = {
   "experience.role.frontendmobile": "Front end and Mobile Developer",
   "experience.role.fullstack": "Full Stack Developer",
 
+  "experience.independiente.business": "Personal projects",
+  "experience.independiente.role": "Independent / Self-taught",
+  "experience.independiente.text1": "Built personal projects including a Telegram lead-management bot, a fitness landing page, an e-commerce front end and a web game, shipped to production.",
+  "experience.independiente.text2": "Applied QA automation with Playwright, Cypress, Jest and Pytest to personal projects and REST/GraphQL APIs.",
+  "experience.independiente.text3": "Maintained a personal portfolio and a local ATS CV generator while practicing TypeScript, React, Next.js, NestJS, PHP/Laravel and PostgreSQL.",
   "experience.kelmia.role": "Forward Deployment AI Engineer | Front-end Developer",
   "experience.kelmia.text1": "Developed frontend architecture for internal and client-facing corporate projects utilizing Vue.js, optimizing user interfaces and core component flows.",
   "experience.kelmia.text2": "Supported backend development tasks and assisted team members under high workloads, ensuring project delivery and pipeline efficiency.",

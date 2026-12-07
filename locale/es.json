@@ -31,6 +31,11 @@
   "experience.role.frontendmobile": "Desarrollador Front-end y Móvil",
   "experience.role.fullstack": "Desarrollador Full-stack",
 
+  "experience.independiente.business": "Proyectos propios",
+  "experience.independiente.role": "Independiente / Autodidacta",
+  "experience.independiente.text1": "Desarrollé proyectos personales como un bot de Telegram para gestionar leads, una landing de fitness, un frontend de e-commerce y un juego web, publicados en producción.",
+  "experience.independiente.text2": "Apliqué QA automation con Playwright, Cypress, Jest y Pytest en proyectos propios y pruebas de APIs REST/GraphQL.",
+  "experience.independiente.text3": "Mantuve un portfolio personal y un generador local de CV ATS mientras practicaba TypeScript, React, Next.js, NestJS, PHP/Laravel y PostgreSQL.",
   "experience.kelmia.role": "Ingeniero de IA de Despliegue Avanzado | Desarrollador Front-end",
   "experience.kelmia.text1": "Desarrollé la arquitectura frontend para proyectos internos y de clientes corporativos utilizando principalmente Vue.js, optimizando componentes de interfaz y flujos de usuario.",
   "experience.kelmia.text2": "Apoyé activamente al equipo en tareas de backend para aliviar la carga de trabajo en periodos de alta demanda, asegurando la continuidad del desarrollo.",

@@ -254,6 +254,8 @@ const experiencia = (data.experience || []).map((job, i) => {
   const jobText = [job.role, job.bussiness, (job.description || []).join(' '), (job.skills || []).join(' ')].join(' ');
   const roleKey = 'experience.' + job.id + '.role';
   const rol = locale[roleKey] || job.role;
+  const businessKey = 'experience.' + job.id + '.business';
+  const empresa = locale[businessKey] || job.bussiness;
   const bullets = (job.description || []).map((original, j) => {
     const textKey = 'experience.' + job.id + '.text' + (j + 1);
     const propuesta = (propuestos[job.id] || []).find(p => Number(p.source_index) === j);
@@ -287,7 +289,8 @@ const experiencia = (data.experience || []).map((job, i) => {
     id: job.id,
     rol,
     rol_source: locale[roleKey] ? 'locale/' + idioma + '.json#' + roleKey : 'assets/data-resume.json#experience[' + i + '].role',
-    empresa: job.bussiness,
+    empresa,
+    empresa_source: locale[businessKey] ? 'locale/' + idioma + '.json#' + businessKey : 'assets/data-resume.json#experience[' + i + '].bussiness',
     desde: formatDateParts(job.date_start, idioma),
     hasta: formatDateParts(job.date_end, idioma),
     bullets,

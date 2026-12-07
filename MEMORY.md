@@ -104,6 +104,7 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | 023-portfolio | COMPLETADO | Landing y SEO: CTA y facts en el hero, orden Experiencia > Skills > Portafolio, footer, back-to-top, metadatos y JSON-LD, OG con profile.jpg, AOS local, robots/sitemap y noindex en el redirect. Auditoria: 0 errores, 0 imagenes rotas, sin overflow movil |
 | 024-sitio-qa | COMPLETADO | Seccion QA y Testing en SKILLS: 8 skills (Automated Testing, QA Automation, Playwright, Cypress, Postman, Jest, Pytest, API Testing) agrupadas por `area: qa` y excluidas de Frontend/Backend; locale es/en; icono propio para QA Automation |
 | 025-navegacion-lateral | COMPLETADO | Se quitaron los CTA del hero, los enlaces del footer y el back-to-top; la unica navegacion es el panel lateral. Los iconos de contacto del About se mantienen. Auditoria sin errores ni overflow |
+| 026-experiencia-independiente | COMPLETADO | Experiencia "Independiente / Autodidacta" en "Proyectos propios", sin fechas, con proyectos personales y skills reales. Sitio y CV bilingues: English "Independent / Self-taught" + "Personal projects"; Espanol "Independiente / Autodidacta" + "Proyectos propios" |
 
 ## Decisiones
 | Decision | Motivo | Fecha | Reversible |
@@ -131,6 +132,7 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | Portfolio: landing, SEO y rendimiento | El humano pidio corregir, optimizar y mejorar la pagina para subir los cambios; se priorizo claridad del hero, orden comercial, metadatos, AOS local y accesibilidad | 2026-12-07 | Si |
 | El sitio muestra QA y Testing | El humano pidio una seccion propia en SKILLS; se agrupa por area qa y se evita duplicar en Frontend/Backend | 2026-12-07 | Si |
 | Navegacion solo por el panel lateral | El humano rechazo los CTA del hero; se quitaron tambien los enlaces del footer y el back-to-top para no duplicar navegacion | 2026-12-07 | Si |
+| Experiencia independiente en el perfil | El humano pidio reflejar proyectos y habilidades autodidactas; se agrego una entrada sin inventar empresas ni fechas | 2026-12-07 | Si |
 | Cadena canonica en ingles "Full-spectrum software developer" | Confirmada por humano el 2026-11-20 (Q1) | 2026-11-20 | Si |
 | Cargos historicos de experiencia quedan fuera de alcance | Humano confirmo mantener RF-09 sin ampliacion (Q2) | 2026-11-20 | No |
 | Verificacion en vivo sin servidor, abriendo HTML directamente | Humano indico "es html no necesita servidor" (Q3); RTA de RH-01 | 2026-11-20 | Si |

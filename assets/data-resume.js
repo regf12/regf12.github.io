@@ -2251,6 +2251,34 @@ window.resumeData = {
   ],
   "experience": [
     {
+      "id": "independiente",
+      "role": "Independiente / Autodidacta",
+      "link": "https://regf12.github.io",
+      "bussiness": "Personal projects",
+      "description": [
+        "Built personal projects including a Telegram lead-management bot, a fitness landing page, an e-commerce front end and a web game, shipped to production.",
+        "Applied QA automation with Playwright, Cypress, Jest and Pytest to personal projects and REST/GraphQL APIs.",
+        "Maintained a personal portfolio and a local ATS CV generator while practicing TypeScript, React, Next.js, NestJS, PHP/Laravel and PostgreSQL."
+      ],
+      "date_start": null,
+      "date_end": null,
+      "skills": [
+        "TypeScript",
+        "React.js",
+        "Next.js",
+        "NestJS",
+        "PHP",
+        "Laravel",
+        "PostgreSQL",
+        "Playwright",
+        "Cypress",
+        "Jest",
+        "Pytest",
+        "QA Automation",
+        "API Testing"
+      ]
+    },
+    {
       "id": "kelmia",
       "role": "Forward Deployment AI Engineer | Front-end Developer",
       "link": "https://www.kelmia.com/",
