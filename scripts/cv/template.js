@@ -23,6 +23,15 @@ const LABELS = {
       DESIGN: 'Design',
       TRANSVERSAL: 'Soft Skills',
     },
+    areas: {
+      desarrollo: 'Development',
+      datos: 'Data',
+      automatizacion: 'Automation',
+      diseno: 'Design',
+      soporte: 'Technical Support and Electronics',
+      qa: 'QA and Testing',
+      blandas: 'Soft Skills',
+    },
     technologies: 'Technologies',
   },
   es: {
@@ -42,11 +51,21 @@ const LABELS = {
       DESIGN: 'Diseño',
       TRANSVERSAL: 'Habilidades Blandas',
     },
+    areas: {
+      desarrollo: 'Desarrollo',
+      datos: 'Datos',
+      automatizacion: 'Automatización',
+      diseno: 'Diseño',
+      soporte: 'Soporte Técnico y Electrónica',
+      qa: 'QA y Testing',
+      blandas: 'Habilidades Blandas',
+    },
     technologies: 'Tecnologías',
   },
 };
 
 const GROUP_ORDER = Object.keys(LABELS.en.groups);
+const AREA_ORDER = ['desarrollo', 'datos', 'automatizacion', 'diseno', 'soporte', 'qa', 'blandas'];
 
 /* Enfoque comercial: el CV no es de desarrollo, asi que el bloque tecnico se
  * presenta como soporte y electronica. */
@@ -62,6 +81,7 @@ function labelsFor(idioma, enfoque) {
   return {
     headings: base.headings,
     groups: Object.assign({}, base.groups, COMERCIAL_GROUPS[lang]),
+    areas: base.areas,
     technologies: base.technologies,
   };
 }
@@ -90,16 +110,21 @@ function buildContact(items, lineas) {
     .join('\n');
 }
 
-function buildSkills(skills, idioma, enfoque) {
-  const labels = groupLabelsFor(idioma, enfoque);
+function buildSkills(skills, idioma, enfoque, areas) {
+  const labels = labelsFor(idioma, enfoque).areas;
+  const base = (Array.isArray(areas) && areas.length ? areas : AREA_ORDER)
+    .filter(area => labels[area]);
+  const order = base.filter(area => area !== 'blandas').concat(['blandas']);
   const groups = new Map();
   for (const skill of skills || []) {
-    if (!groups.has(skill.tipo)) groups.set(skill.tipo, []);
-    groups.get(skill.tipo).push(skill.titulo);
+    const skillAreas = Array.isArray(skill.areas) ? skill.areas : (skill.area ? [skill.area] : []);
+    const area = order.find(a => skillAreas.includes(a)) || skillAreas[0] || 'desarrollo';
+    if (!groups.has(area)) groups.set(area, []);
+    groups.get(area).push(skill.titulo);
   }
-  return GROUP_ORDER.filter(key => groups.has(key)).map(key => {
-    const label = esc(labels[key]);
-    const values = groups.get(key).map(esc).join(', ');
+  return order.filter(area => groups.has(area)).map(area => {
+    const label = esc(labels[area]);
+    const values = groups.get(area).map(esc).join(', ');
     return '<p class="skills-line"><b>' + label + ':</b> ' + values + '</p>';
   }).join('\n');
 }
@@ -156,7 +181,7 @@ function renderHtml(cv) {
     H_EDUCATION: esc(labels.headings.education),
     CONTACT: buildContact(cv.contacto, cv.contacto_lineas),
     SUMMARY: esc(cv.resumen && cv.resumen.texto),
-    SKILLS: buildSkills(cv.habilidades, idioma, enfoque),
+    SKILLS: buildSkills(cv.habilidades, idioma, enfoque, cv.areas_incluidas),
     EXPERIENCE: buildExperience(cv.experiencia, idioma, enfoque),
     EDUCATION: buildEducation(cv.educacion),
     FOOTNOTE: cv.footnote ? '<p class="footnote">' + esc(cv.footnote) + '</p>' : '',

@@ -378,6 +378,7 @@ const cv = {
   generado_en: new Date().toISOString(),
   idioma,
   enfoque,
+  areas_incluidas: areasIncluidas,
   nombre: {
     first: data.about.first_name,
     last: data.about.last_name,

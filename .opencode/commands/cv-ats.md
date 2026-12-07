@@ -72,6 +72,8 @@ cuestionario numerado como respaldo y dilo.
 - QA Automation: `areas_incluidas: ["qa", "desarrollo"]`. Los anos reales de
   QA estan en `about.qa_years` (1-2); si la oferta pide 5 o mas, avisar y no
   inflar la experiencia.
+- Las skills se agrupan por area; el orden de `areas_incluidas` ordena los
+  bloques y las blandas van al final.
 - Cada skill declara `type` y `area` como arrays; el primer valor es el
   primario. `type` agrupa la web y `area` selecciona el CV. Las blandas se
   agregan siempre.

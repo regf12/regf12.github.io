@@ -76,7 +76,7 @@ add('pdf-pages', pageCount === 1, 'Paginas: ' + pageCount + ' (objetivo: 1 pagin
 
 /* Etiquetas visibles: solo las definidas por la plantilla, mas las de contacto. */
 const allowedLabels = new Set([]
-  .concat(Object.values(groupLabelsFor(cv.idioma || meta.idioma, cv.enfoque === 'comercial' ? 'comercial' : 'tecnico')), [labels.technologies],
+  .concat(Object.values(labels.areas || {}), Object.values(groupLabelsFor(cv.idioma || meta.idioma, cv.enfoque === 'comercial' ? 'comercial' : 'tecnico')), [labels.technologies],
     (cv.contacto || []).map(c => c.display || c.label)));
 const visibleLabels = (html.match(/<b>([\s\S]*?)<\/b>/g) || [])
   .map(b => b.replace(/<\/?b>/g, '').replace(/:$/, '').trim());
@@ -109,7 +109,7 @@ add('contacto-lineas', contactoOK,
 const softTitles = (cv.habilidades || [])
   .filter(h => (Array.isArray(h.tipos) ? h.tipos : [h.tipo]).includes('TRANSVERSAL'))
   .map(h => h.titulo);
-const softLabel = labels.groups.TRANSVERSAL;
+const softLabel = (labels.areas && labels.areas.blandas) || labels.groups.TRANSVERSAL;
 const softOK = softTitles.length > 0 && text.includes(softLabel)
   && softTitles.every(titulo => text.includes(titulo));
 add('soft-skills-visibles', softOK,
