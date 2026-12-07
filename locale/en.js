@@ -19,7 +19,7 @@ window.locale.en = {
   "home.role": "Forward Deployment AI Engineer | Full-Stack Developer",
   "home.role.fullstack": "Full-Stack Developer",
   "home.role.ai": "Forward Deployment AI Engineer",
-  "home.role.integral": "Full-spectrum software developer",
+  "home.role.integral": "Full-stack software developer",
   "home.text1": "Software Engineer and Applied AI Engineer with more than 8 years of experience developing web, mobile, and AI-integrated architectures. Specialist in building autonomous AI agents, RAG (Retrieval-Augmented Generation) workflows, and process automation utilizing LLMs.",
   "home.text2": "Passionate about the convergence of classic Full-Stack development and AI engineering. Architect of agile, production-ready cloud solutions (AWS/Docker/Vercel) focused on rapid delivery of technical value.",
 

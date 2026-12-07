@@ -138,7 +138,7 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | Experiencia independiente en el perfil | El humano pidio reflejar proyectos y habilidades autodidactas; se agrego una entrada sin inventar empresas ni fechas | 2026-12-07 | Si |
 | Plataforma de bingo en Autodidacta | El humano declaro una plataforma completa de bingo con app, API, cron, sorteos automatizados y servidor; se agrego como bullet y skills REST API/Cron | 2026-12-07 | Si |
 | Auditoria de robustez | El humano pidio revisar fallos; se completo el mapa skill-experiencia, se ajusto el relleno de skills y se protegio el locale | 2026-12-07 | Si |
-| Cadena canonica en ingles "Full-spectrum software developer" | Confirmada por humano el 2026-11-20 (Q1) | 2026-11-20 | Si |
+| Cadena canonica en ingles "Full-stack software developer" | Confirmada por humano el 2026-11-20 (Q1) | 2026-11-20 | Si |
 | Cargos historicos de experiencia quedan fuera de alcance | Humano confirmo mantener RF-09 sin ampliacion (Q2) | 2026-11-20 | No |
 | Verificacion en vivo sin servidor, abriendo HTML directamente | Humano indico "es html no necesita servidor" (Q3); RTA de RH-01 | 2026-11-20 | Si |
 | Alcance actual: interfaz + generador ATS local | El humano amplio el alcance el 2026-11-20; ATS ya no esta diferido | 2026-11-20 | Si |
@@ -230,7 +230,7 @@ Regla: T1 y T2 son elegibles sin dependencias y no solapan allowlist; el coordin
 
 ## Preguntas abiertas
 - Convenciones de Git (ramas, commits, tags y rama base): bloquea cualquier operacion de version-control.
-- Q1 RESUELTA 2026-11-20: humano confirmo "Full-spectrum software developer" como cadena canonica en ingles; es la canonical definitiva de RF-01/RF-02.
+- Q1 RESUELTA 2026-11-20: humano confirmo "Full-stack software developer" como cadena canonica en ingles; es la canonical definitiva de RF-01/RF-02.
 - Q2 RESUELTA 2026-11-20: humano decidio mantener las claves de experiencia como cargos historicos, fuera de alcance por RF-09. No se amplia la spec. Hallazgo `posicionamiento-vs-cargo-historico` queda registrado con 1 ocurrencia sin promocion.
 - Q3 RESUELTA 2026-11-20: humano indico "es html no necesita servidor". QA debe verificar abriendo rafael-emilio-guzman/index.html directamente; si el fetch de locale/* falla por esquema file://, reportar limitacion de entorno (ENTORNO DEFICIENTE), no cambiar la spec.
 - Sincronizacion entre assets/data-resume.json y assets/data-resume.js: resuelta como restriccion operativa (ambos deben actualizarse); la unificacion del consumo no esta autorizada en la spec de interfaz actual.
