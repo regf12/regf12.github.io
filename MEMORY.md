@@ -113,6 +113,7 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 |---|---|---|---|
 | Comunicaciones y registros en espanol | Regla de usuario vigente, ya presente en el AGENTS.md anterior de 2026-07-07 y confirmada por coordinator | 2026-11-20 | No |
 | assets/data-resume.json es la fuente unica de verdad del CV | Decision humana; el AGENTS.md anterior ya la establecia | 2026-11-20 | No |
+| Git de escritura solo con permiso humano explicito | El humano prohibio commits sin permiso el 2026-12-07 tras commits no autorizados; add/commit/push/tag/branch/reset/revert requieren autorizacion por accion y commit/push son permisos separados | 2026-12-07 | No |
 | Presentarse como "desarrollador de software integral" | El humano quiere reemplazar el posicionamiento actual "Full-stack developer" y "Forward Deployment AI Engineer" | 2026-11-20 | Si |
 | Skills agrupadas por area con pocos grupos | Pedido humano. Planner decidio 6 grupos: FRONTEND_CLIENT 32, BACKEND_AI 11, DATABASES 6, DEVOPS_SERVER 28, DESIGN 5, TRANSVERSAL 6. Suma 88, sin poda ni fusion. Registrado en specs/001-optimizacion-interfaz/spec.md | 2026-11-20 | Si |
 | Generacion programatica de CV optimizado para ATS autorizada | El humano la pidio el 2026-11-20 con oferta pegada, modelo de OpenCode, idioma segun oferta, elementos nuevos veraces, playwright-core y carpetas ignoradas | 2026-11-20 | Si |
@@ -210,6 +211,7 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 Regla: T1 y T2 elegibles sin dependencias y sin solape de allowlist; coordinator invoca una a la vez. Consumos huerfanos 0. 5 MT por tarea, diseno con cadencia de una MT por invocacion (INV-05).
 
 ## Reglas de versionado
+- Permiso: add, commit, push, tag, branch, reset y revert requieren autorizacion humana explicita para esa accion. Commit y push son permisos separados. Solo lectura (status, diff, log) es libre.
 - Nombres de ramas: DESCONOCIDO - requiere confirmacion humana.
 - Formato de mensajes de commit: DESCONOCIDO - requiere confirmacion humana.
 - Formato de tags: DESCONOCIDO - requiere confirmacion humana.

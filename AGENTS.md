@@ -58,11 +58,12 @@ Sitio estatico de curriculum. Vistas en index.html y rafael-emilio-guzman/index.
 | reviewer | Revision estatica de contratos, alcance y calidad de tests |
 | qa | Ejecuta el proyecto en dev y verifica comportamiento observable |
 | supervisor | Comprueba integridad de artefactos y coordina auditorias |
-| version-control | Gestiona ramas, commits y tags via Git local o GitHub segun configuracion (DESCONOCIDO); nunca publica ramas ni crea PR sin permiso humano |
+| version-control | Gestiona ramas, commits y tags via Git local o GitHub segun configuracion (DESCONOCIDO); nunca publica ramas ni crea PR sin permiso humano; tampoco hace add, commit, push, tag, branch, reset ni revert sin permiso humano explicito para esa accion |
 | improvement | Monitorea fallos del marco SDD+ y produce informes de mejora |
 | initializer | Ejecuta el bootstrap una sola vez |
 
 ## Reglas globales
+- Git de escritura prohibido sin permiso humano explicito: add, commit, push, tag, branch, reset y revert requieren autorizacion para esa accion. Commit y push son permisos separados. Solo lectura (status, diff, log) es libre.
 - La raiz y el estado vigente estan en MEMORY.md; su lectura precede a cualquier otra exploracion.
 - reviewer verifica estaticamente; qa verifica dinamicamente. reviewer va antes que qa.
 - Depende de: declara aristas entre tareas dentro de la misma spec.
