@@ -8,7 +8,7 @@
 const { chromium } = require('playwright-core');
 const { pathToFileURL } = require('url');
 const {
-  readJson, writeText, resolveRel, exists, fail, slugify,
+  readJson, writeText, resolveRel, exists, fail, slugify, cvPdfName,
 } = require('./lib');
 const { renderHtml } = require('./template');
 const { camposPropuestosPendientes } = require('./quality');
@@ -31,7 +31,8 @@ if (pendientes.length) {
 
 const html = renderHtml(cv);
 const htmlRel = 'cv-output/' + slug + '/cv.html';
-const pdfRel = 'cv-output/' + slug + '/cv.pdf';
+const pdfName = cvPdfName(cv);
+const pdfRel = 'cv-output/' + slug + '/' + pdfName;
 writeText(htmlRel, html);
 
 async function launch() {
@@ -68,7 +69,7 @@ async function launch() {
     });
     const bytes = require('fs').statSync(resolveRel(pdfRel)).size;
     console.log('RENDER OK slug=' + slug);
-    console.log('PDF=cv-output/' + slug + '/cv.pdf');
+    console.log('PDF=' + pdfRel);
     console.log('HTML=' + htmlRel);
     console.log('BYTES=' + bytes);
   } finally {

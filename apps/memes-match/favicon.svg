@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Memes Match">
+  <rect width="64" height="64" rx="16" fill="#241533"/>
+  <rect x="8" y="8" width="22" height="22" rx="7" fill="#8cc63f"/>
+  <rect x="34" y="8" width="22" height="22" rx="7" fill="#ffd23f"/>
+  <rect x="8" y="34" width="22" height="22" rx="7" fill="#63d6f5"/>
+  <rect x="34" y="34" width="22" height="22" rx="7" fill="#ff5c8a"/>
+  <circle cx="19" cy="18" r="3.4" fill="#241533"/>
+  <circle cx="19" cy="23.5" r="1.5" fill="#241533"/>
+  <path d="M41 16.5h8M41 21h8M41 25.5h5" stroke="#241533" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M13 45l6 6 6-6M13 51h12" stroke="#241533" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M45 40v6m0 0-4-4m4 4 4-4M45 49v3" stroke="#241533" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+</svg>

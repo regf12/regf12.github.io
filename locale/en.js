@@ -20,7 +20,7 @@ window.locale.en = {
   "home.role.fullstack": "Full-Stack Developer",
   "home.role.ai": "Forward Deployment AI Engineer",
   "home.role.integral": "Full-stack software developer",
-  "home.text1": "Software Engineer and Applied AI Engineer with more than 8 years of experience developing web, mobile, and AI-integrated architectures. Specialist in building autonomous AI agents, RAG (Retrieval-Augmented Generation) workflows, and process automation utilizing LLMs.",
+  "home.text1": "I'm Rafael Emilio Guzmán, also known as Rafael Guzmán. Software Engineer and Applied AI Engineer with more than 8 years of experience developing web, mobile, and AI-integrated architectures. Specialist in building autonomous AI agents, RAG (Retrieval-Augmented Generation) workflows, and process automation utilizing LLMs.",
   "home.text2": "Passionate about the convergence of classic Full-Stack development and AI engineering. Architect of agile, production-ready cloud solutions (AWS/Docker/Vercel) focused on rapid delivery of technical value.",
 
   "experience.title": "EXPERIENCE",
@@ -171,5 +171,6 @@ window.locale.en = {
 
   "portfolio.playntrade.title": "PLAY N TRADE",
   "portfolio.playntrade.description": "Video game e-commerce website with a dynamic catalog and integrated secure payment gateway.",
-  "portfolio.playntrade.button": "View Project"
+  "portfolio.playntrade.button": "View Project",
+
 };

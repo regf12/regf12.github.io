@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memes Match — El match-3 más memero</title>
+    <meta
+      name="description"
+      content="Empareja memes, encadena combos, rompe el hielo y activa el HYPE x2. Un match-3 de 6×6 con 15 memes, 3 modos y monedas MC. Juega la demo gratis."
+    />
+    <meta name="theme-color" content="#241533" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="author" content="Rafael Guzmán" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Memes Match" />
+    <meta property="og:title" content="Memes Match — El match-3 más memero" />
+    <meta
+      property="og:description"
+      content="Empareja memes, encadena combos, rompe el hielo y activa el HYPE x2. Demo gratuita, 15 memes y 3 modos."
+    />
+    <meta property="og:image" content="img/brand/memes-match-mark.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Memes Match — El match-3 más memero" />
+    <meta
+      name="twitter:description"
+      content="Empareja memes, encadena combos, rompe el hielo y activa el HYPE x2."
+    />
+    <meta name="twitter:image" content="img/brand/memes-match-mark.png" />
+    <script>
+      if ('IntersectionObserver' in window) {
+        document.documentElement.classList.add('js');
+        window.addEventListener('load', function () {
+          setTimeout(function () {
+            if (!window.MMSound) document.documentElement.classList.remove('js');
+          }, 3000);
+        });
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Memes Match",
+        "description": "Juego de rompecabezas match-3 de 6×6 con memes, combos en cascada, hielo, bombas y modo Hype. Incluye tres modos: Clásico, Frenesí y Caos.",
+        "genre": ["Puzzle", "Match-3", "Casual"],
+        "gamePlatform": ["Android", "iOS"],
+        "applicationCategory": "Game",
+        "operatingSystem": "Android, iOS",
+        "inLanguage": "es",
+        "isAccessibleForFree": true,
+        "author": { "@type": "Person", "name": "Rafael Guzmán" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="img/brand/memes-match-mark.png" />
+    <link rel="preload" href="fonts/bungee-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/landing.css" />
+    <script src="js/site.js" defer></script>
+    <script src="js/landing.js" defer></script>
+  </head>
+  <body data-page="landing">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress__bar" id="landing-progress"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="index.html" aria-label="Memes Match, inicio">
+          <span class="brand__mark" aria-hidden="true">
+            <img src="img/tiles/Tile_1.png" alt="" width="15" height="15" />
+            <img src="img/tiles/Tile_2.png" alt="" width="15" height="15" />
+            <img src="img/tiles/Tile_3.png" alt="" width="15" height="15" />
+            <img src="img/tiles/Tile_5.png" alt="" width="15" height="15" />
+          </span>
+          <span class="brand__text">MEMES <em>MATCH</em></span>
+        </a>
+        <nav aria-label="Navegación principal">
+          <ul class="nav__links">
+            <li><a class="nav__link" href="#como-jugar">Cómo jugar</a></li>
+            <li><a class="nav__link" href="#modos">Modos</a></li>
+            <li><a class="nav__link" href="#demo">Demo</a></li>
+            <li><a class="nav__link" href="#memes">Memes</a></li>
+            <li><a class="nav__link" href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn--primary btn--sm nav__cta" href="#demo">
+          <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8 5v14l11-7z" />
+          </svg>
+          Jugar demo
+        </a>
+        <button
+          class="nav__toggle"
+          type="button"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Abrir menú"
+        >
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <nav aria-label="Navegación móvil">
+        <ul>
+          <li><a href="#como-jugar">Cómo jugar</a></li>
+          <li><a href="#modos">Modos</a></li>
+          <li><a href="#demo">Demo jugable</a></li>
+          <li><a href="#memes">Memes</a></li>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+          <li><a href="privacy-policy.html">Privacidad</a></li>
+          <li><a href="terms-and-conditions.html">Términos</a></li>
+          <li>
+            <a class="btn btn--primary" href="#demo">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+              Jugar demo
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <main id="contenido">
+      <!-- ================= HERO ================= -->
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__spotlight" aria-hidden="true"></div>
+        <div class="hero__glow hero__glow--lime" aria-hidden="true"></div>
+        <div class="hero__glow hero__glow--pink" aria-hidden="true"></div>
+
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <div class="hero__badges">
+              <span class="chip chip--lime"><span class="chip__dot"></span>Match-3 de memes</span>
+              <span class="chip">6 × 6</span>
+              <span class="chip">Sin registro</span>
+            </div>
+
+            <h1 class="hero__title" id="hero-title">
+              <span>EMPAREJA</span>
+              <span class="line-lime">MEMES.</span>
+              <span class="line-ghost">ARMA CAOS.</span>
+            </h1>
+
+            <p class="hero__lead">
+              Tres iguales y explosión de risa. Encadena combos, rompe el hielo, activa el
+              <strong>HYPE x2</strong> y desbloquea los 15 memes más gritones del multiverso.
+            </p>
+
+            <div class="btn-row hero__actions">
+              <a class="btn btn--primary btn--lg" href="#demo">
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+                Jugar la demo
+              </a>
+              <a class="btn btn--ghost btn--lg" href="#memes">Ver los memes</a>
+            </div>
+
+            <div class="hero__note">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <b data-count="3">3</b> modos
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <b data-count="60">60</b> s de frenesí
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <b data-count="15">15</b> memes
+              </span>
+            </div>
+          </div>
+
+          <div class="hero__stage">
+            <div class="combo-bubble" aria-hidden="true">
+              COMBO x4
+              <small>+12 MC</small>
+            </div>
+
+            <div class="sticker sticker--1" aria-hidden="true">
+              <img src="img/memes/ay-miguel.png" alt="" width="38" height="38" />
+              <span>¡AY MIGUEL!<span class="sticker__tag">Combo activo</span></span>
+            </div>
+            <div class="sticker sticker--2" aria-hidden="true">
+              <img src="img/memes/anime-wow-sound-effect.png" alt="" width="38" height="38" />
+              <span>ANIME WOW<span class="sticker__tag">+3 MC</span></span>
+            </div>
+            <div class="sticker sticker--3" aria-hidden="true">
+              <img src="img/memes/amarillo.png" alt="" width="38" height="38" />
+              <span>AMARILLO<span class="sticker__tag">Match x3</span></span>
+            </div>
+
+            <div class="device">
+              <div class="device__bar">
+                <div class="device__score">
+                  <small>Puntos</small>
+                  <b>1.284</b>
+                </div>
+                <div class="device__moves">
+                  <small>Movimientos</small>
+                  <b>24 / 30</b>
+                </div>
+              </div>
+              <div class="board board--hero" id="hero-board" aria-hidden="true"></div>
+              <div class="device__hype">
+                <b>¡HYPE! Ay Miguel x2</b>
+                <span class="hype-meter" aria-hidden="true">
+                  <i class="on"></i><i class="on"></i><i></i>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="scroll-hint" href="#como-jugar">
+          <span class="scroll-hint__mouse" aria-hidden="true"></span>
+          Desliza
+        </a>
+      </section>
+
+      <div class="marquee-clip">
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee__track">
+            <div class="marquee__group">
+              <span class="marquee__item">MATCH 3 = 3 MC</span>
+              <span class="marquee__item">HYPE x2</span>
+              <span class="marquee__item">COMBO EN CASCADA</span>
+              <span class="marquee__item">¡AY MIGUEL!</span>
+              <span class="marquee__item">FRENESÍ 60 s</span>
+              <span class="marquee__item">MODO CAOS</span>
+              <span class="marquee__item">1000 MC = MEME NUEVO</span>
+              <span class="marquee__item">ROMPE EL HIELO</span>
+              <span class="marquee__item">SIN REGISTRO</span>
+            </div>
+            <div class="marquee__group">
+              <span class="marquee__item">MATCH 3 = 3 MC</span>
+              <span class="marquee__item">HYPE x2</span>
+              <span class="marquee__item">COMBO EN CASCADA</span>
+              <span class="marquee__item">¡AY MIGUEL!</span>
+              <span class="marquee__item">FRENESÍ 60 s</span>
+              <span class="marquee__item">MODO CAOS</span>
+              <span class="marquee__item">1000 MC = MEME NUEVO</span>
+              <span class="marquee__item">ROMPE EL HIELO</span>
+              <span class="marquee__item">SIN REGISTRO</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= CÓMO JUGAR ================= -->
+      <section class="section" id="como-jugar" aria-labelledby="como-title">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">Cómo se juega</span>
+            <h2 id="como-title">Fácil de aprender. <em>Imposible de soltar.</em></h2>
+            <p>
+              La fórmula del vicio: intercambia, conecta y deja que las cascadas hagan el resto.
+              Sin tutoriales eternos ni registros.
+            </p>
+          </div>
+
+          <div class="steps">
+            <article class="step-card" style="--accent: var(--lime)" data-reveal>
+              <span class="step-card__num" aria-hidden="true">01</span>
+              <span class="step-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <rect x="3" y="4" width="8" height="8" rx="2" />
+                  <rect x="13" y="12" width="8" height="8" rx="2" />
+                  <path d="M16 4h5v5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="m21 4-6 6" stroke-linecap="round" />
+                  <path d="M8 20H3v-5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="m3 20 6-6" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Intercambia</h3>
+              <p>
+                Toca dos piezas vecinas para cambiarlas de lugar. Si el cambio no forma un match,
+                se deshace y no gastas movimiento.
+              </p>
+              <span class="step-card__tag">Toca y arrastra</span>
+            </article>
+
+            <article class="step-card" style="--accent: var(--yellow)" data-reveal data-delay="100">
+              <span class="step-card__num" aria-hidden="true">02</span>
+              <span class="step-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <rect x="3" y="3" width="6" height="6" rx="1.6" />
+                  <rect x="9" y="9" width="6" height="6" rx="1.6" />
+                  <rect x="15" y="15" width="6" height="6" rx="1.6" />
+                  <path d="M5 15h4M15 5h4" stroke-linecap="round" opacity=".55" />
+                </svg>
+              </span>
+              <h3>Conecta 3+</h3>
+              <p>
+                Alinea tres o más memes iguales en línea. Cuatro piezas valen más que tres, y cinco
+                más que cuatro. El premio crece con el grupo.
+              </p>
+              <span class="step-card__tag">3 piezas = 3 puntos</span>
+            </article>
+
+            <article class="step-card" style="--accent: var(--pink)" data-reveal data-delay="200">
+              <span class="step-card__num" aria-hidden="true">03</span>
+              <span class="step-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <circle cx="12" cy="12" r="8.5" />
+                  <path d="M12 7.5v9M9.5 10h3.7a2 2 0 0 1 0 4H9.5" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Cobra el clout</h3>
+              <p>
+                Al terminar la partida, cada punto se convierte en 1 MC. Acumula monedas, entra a la
+                tienda y ficha un meme nuevo.
+              </p>
+              <span class="step-card__tag">1 punto = 1 MC</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FEATURES ================= -->
+      <section class="section" aria-labelledby="features-title">
+        <div class="section-dots" aria-hidden="true"></div>
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <span class="eyebrow">Dentro del tablero</span>
+            <h2 id="features-title">No es solo juntar tres. <em>Es estrategia memera.</em></h2>
+            <p>
+              Hielo, líneas, bombas y cascadas: cada partida tiene suficientes sorpresas como para
+              arruinar tu productividad.
+            </p>
+          </div>
+
+          <div class="features">
+            <article class="feature feature--4" data-reveal>
+              <div class="feature__art" aria-hidden="true">
+                <div class="ice-art">
+                  <span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+              <span class="feature__kicker">Obstáculo</span>
+              <h3>Rompe el hielo</h3>
+              <p>Los memes congelados no se mueven solos. Haz matches a su lado para liberarlos.</p>
+            </article>
+
+            <article class="feature feature--4" data-reveal data-delay="100">
+              <div class="feature__art" aria-hidden="true">
+                <div class="line-art">
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+              <span class="feature__kicker">Especial</span>
+              <h3>Pieza línea</h3>
+              <p>Despeja una fila o columna completa y abre hueco para la siguiente cascada.</p>
+            </article>
+
+            <article class="feature feature--4" data-reveal data-delay="200">
+              <div class="feature__art" aria-hidden="true">
+                <div class="bomb-art">
+                  <div class="bomb-art__core">3</div>
+                </div>
+              </div>
+              <span class="feature__kicker">Especial</span>
+              <h3>Bomba de clout</h3>
+              <p>Explota en área y arrastra a todo meme que esté cerca. Úsala cuando el tablero se atasque.</p>
+            </article>
+
+            <article class="feature feature--5" data-reveal>
+              <div class="feature__art" aria-hidden="true">
+                <div class="combo-art">x4<small>combo</small></div>
+              </div>
+              <span class="feature__kicker">Cascadas</span>
+              <h3>Combos en cadena</h3>
+              <p>
+                Cada explosión puede provocar otra. El contador de combo sube, el sonido se acelera y
+                el tablero entra en modo fiesta.
+              </p>
+            </article>
+
+            <article class="feature feature--7" data-reveal data-delay="100">
+              <div class="feature__art" aria-hidden="true">
+                <span class="hype-art">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M13 2s.5 4-2.5 6.5S6 13 6 16a6 6 0 0 0 12 0c0-4-3-6-3-6s-.5 2-2 3c0-3-1-7-1-7s-1 3-3 4c1-4 0-8 0-8Z" />
+                  </svg>
+                  x2
+                </span>
+              </div>
+              <span class="feature__kicker">Evento</span>
+              <h3>Modo HYPE</h3>
+              <p>
+                Cada pocos turnos, un meme aleatorio entra en hype durante dos movimientos. Todo lo
+                que conectes con él vale el doble. El momento perfecto para arriesgar.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= MODOS ================= -->
+      <section class="section" id="modos" aria-labelledby="modos-title">
+        <div class="container">
+          <div class="section-head section-head--center" data-reveal>
+            <span class="eyebrow">Elige tu caos</span>
+            <h2 id="modos-title">Tres modos. <em>Cero chill.</em></h2>
+            <p>
+              ¿Prefieres pensar cada jugada o jugar contra el reloj? Todos los modos comparten los
+              memes, el Hype y las ganas de romper tu récord.
+            </p>
+          </div>
+
+          <div class="modes">
+            <article class="mode-card" data-reveal>
+              <div class="mode-card__pattern" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="mode-card__top">
+                <span class="mode-card__tag">Para empezar</span>
+                <span class="mode-card__time">30 MOV</span>
+              </div>
+              <h3>Clásico</h3>
+              <p class="mode-card__meta">Sin reloj</p>
+              <p>
+                30 movimientos para exprimir cada combo. El modo perfecto para calentar dedos,
+                probar memes nuevos y perseguir tu mejor puntaje.
+              </p>
+              <a class="btn btn--ghost btn--sm" href="#demo">Jugar demo</a>
+            </article>
+
+            <article class="mode-card mode-card--frenesi" data-reveal data-delay="100">
+              <div class="mode-card__pattern" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="mode-card__top">
+                <span class="mode-card__tag">Contrarreloj</span>
+                <span class="mode-card__time">60 SEG</span>
+              </div>
+              <h3>Frenesí</h3>
+              <p class="mode-card__meta">Todo o nada</p>
+              <p>
+                Sesenta segundos de cascadas sin pausa. Cada match cuenta y las líneas especiales te
+                regalan +2 s. El dedo no perdona: ideal para presumir reflejos.
+              </p>
+              <a class="btn btn--ghost btn--sm" href="#demo">Jugar demo</a>
+            </article>
+
+            <article class="mode-card mode-card--caos" data-reveal data-delay="200">
+              <div class="mode-card__pattern" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="mode-card__top">
+                <span class="mode-card__tag">Expertos</span>
+                <span class="mode-card__time">40 MOV</span>
+              </div>
+              <h3>Caos</h3>
+              <p class="mode-card__meta">Más especiales</p>
+              <p>
+                40 movimientos con más líneas, bombas e hielo. El tablero se rebela, las cascadas no
+                piden permiso y tú tampoco deberías.
+              </p>
+              <a class="btn btn--ghost btn--sm" href="#demo">Jugar demo</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= DEMO ================= -->
+      <section class="section demo-section" id="demo" aria-labelledby="demo-title">
+        <div class="container">
+          <div class="demo-shell" data-reveal="zoom">
+            <div class="demo-copy">
+              <span class="eyebrow">Demo jugable</span>
+              <h2 id="demo-title">Pruébalo. <em>Ahora.</em></h2>
+              <p>
+                Versión reducida de 6×6 con los 5 memes iniciales. Toca dos piezas vecinas y deja
+                que las cascadas hagan el resto. El sonido se controla con el botón de abajo a la
+                derecha.
+              </p>
+
+              <div class="demo-stats">
+                <div class="stat stat--score">
+                  <small>Puntos</small>
+                  <b data-demo-score>0</b>
+                </div>
+                <div class="stat stat--moves">
+                  <small>Movimientos</small>
+                  <b data-demo-moves>30</b>
+                </div>
+                <div class="stat stat--hype">
+                  <small>Hype</small>
+                  <b data-demo-hype>Sin hype</b>
+                </div>
+              </div>
+
+              <div class="demo-hype-bar">
+                <b>HYPE</b>
+                <span class="hype-meter" id="hype-meter" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                </span>
+                <span>Duplica el meme marcado</span>
+              </div>
+
+              <ul class="demo-legend">
+                <li><i class="l-lime">3</i> Conecta 3 o más</li>
+                <li><i class="l-pink">H</i> Hype x2</li>
+                <li><i class="l-lime">+</i> 1 punto = 1 MC</li>
+                <li><i class="l-cyan">↻</i> Cascadas en cadena</li>
+              </ul>
+
+              <div class="demo-copy__actions">
+                <button class="btn btn--ghost btn--sm" type="button" data-demo-restart>
+                  <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path d="M21 12a9 9 0 1 1-3-6.7" stroke-linecap="round" />
+                    <path d="M21 3v6h-6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  Reiniciar
+                </button>
+                <button class="btn btn--ghost btn--sm" type="button" data-demo-shuffle>Mezclar tablero</button>
+              </div>
+
+              <p class="demo-copy__note">
+                Demo simplificada: el juego completo tiene 3 modos, hielo, bombas, líneas y 15 memes.
+              </p>
+              <noscript>
+                <p class="demo-copy__note">Activa JavaScript para jugar la demo interactiva.</p>
+              </noscript>
+            </div>
+
+            <div class="demo-stage" id="demo-board-wrap">
+              <div class="demo-board">
+                <div
+                  class="board board--demo"
+                  id="demo-board"
+                  role="group"
+                  aria-label="Tablero de demostración de 6 por 6. Selecciona dos piezas vecinas para intercambiarlas."
+                ></div>
+                <div class="demo-toast" id="demo-toast" role="status" aria-live="polite"></div>
+                <div class="demo-overlay" id="demo-overlay">
+                  <div class="demo-overlay__card">
+                    <span class="chip chip--lime">Fin de la demo</span>
+                    <h3>¡Buen match!</h3>
+                    <p>
+                      Ganaste <b data-final-score>0</b> MC en esta partida.<br />
+                      El juego completo guarda tus récords y tu colección.
+                    </p>
+                    <button class="btn btn--primary btn--sm" type="button" data-demo-restart>
+                      Otra partida
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= MEMES ================= -->
+      <section class="section" id="memes" aria-labelledby="memes-title">
+        <div class="container">
+          <div class="gallery-head">
+            <div class="section-head" data-reveal>
+              <span class="eyebrow">La colección</span>
+              <h2 id="memes-title">15 memes. <em>5 de arranque.</em></h2>
+              <p>
+                Toca cualquier tarjeta para verla en grande y escuchar su grito. Los bloqueados se
+                desbloquean en la tienda por 1000 MC o viendo un anuncio recompensado.
+              </p>
+            </div>
+            <div class="filters" role="group" aria-label="Filtrar memes" data-reveal="right">
+              <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+              <button class="filter" type="button" data-filter="unlocked" aria-pressed="false">Desbloqueados</button>
+              <button class="filter" type="button" data-filter="locked" aria-pressed="false">Bloqueados</button>
+            </div>
+          </div>
+
+          <!-- Catálogo sincronizado con memes.json: 5 activos y 10 bloqueados a 1000 MC. -->
+          <div class="meme-grid" data-reveal>
+            <button class="meme-card" type="button" data-meme="algo-anda-mal_160k" data-name="Algo Anda Mal" data-id="1" data-locked="false" data-reveal aria-label="Ver Algo Anda Mal, desbloqueado">
+              <span class="meme-card__media">
+                <img src="img/memes/algo-anda-mal_160k.png" alt="Meme Algo Anda Mal" width="128" height="128" loading="lazy" />
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">Algo Anda Mal</span><span class="meme-card__id">Meme #01</span></span>
+                <span class="meme-card__price">ACTIVO</span>
+              </span>
+            </button>
+
+            <button class="meme-card" type="button" data-meme="amarillo" data-name="Amarillo" data-id="2" data-locked="false" data-reveal aria-label="Ver Amarillo, desbloqueado">
+              <span class="meme-card__media">
+                <img src="img/memes/amarillo.png" alt="Meme Amarillo" width="128" height="128" loading="lazy" />
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">Amarillo</span><span class="meme-card__id">Meme #02</span></span>
+                <span class="meme-card__price">ACTIVO</span>
+              </span>
+            </button>
+
+            <button class="meme-card" type="button" data-meme="anime-wow-sound-effect" data-name="Anime Wow" data-id="3" data-locked="false" data-reveal aria-label="Ver Anime Wow, desbloqueado">
+              <span class="meme-card__media">
+                <img src="img/memes/anime-wow-sound-effect.png" alt="Meme Anime Wow" width="128" height="128" loading="lazy" />
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">Anime Wow</span><span class="meme-card__id">Meme #03</span></span>
+                <span class="meme-card__price">ACTIVO</span>
+              </span>
+            </button>
+
+            <button class="meme-card" type="button" data-meme="ay-miguel" data-name="Ay Miguel" data-id="4" data-locked="false" data-reveal aria-label="Ver Ay Miguel, desbloqueado">
+              <span class="meme-card__media">
+                <img src="img/memes/ay-miguel.png" alt="Meme Ay Miguel" width="128" height="128" loading="lazy" />
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">Ay Miguel</span><span class="meme-card__id">Meme #04</span></span>
+                <span class="meme-card__price">ACTIVO</span>
+              </span>
+            </button>
+
+            <button class="meme-card" type="button" data-meme="bob-esponja-fail-sound" data-name="Bob Fail" data-id="5" data-locked="false" data-reveal aria-label="Ver Bob Fail, desbloqueado">
+              <span class="meme-card__media">
+                <img src="img/memes/bob-esponja-fail-sound.png" alt="Meme Bob Fail" width="128" height="128" loading="lazy" />
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">Bob Fail</span><span class="meme-card__id">Meme #05</span></span>
+                <span class="meme-card__price">ACTIVO</span>
+              </span>
+            </button>
+
+            <button class="meme-card is-locked" type="button" data-meme="cat-laugh-meme-1" data-name="Gato Risueño" data-id="6" data-locked="true" data-reveal aria-label="Ver Gato Risueño, bloqueado, 1000 MC">
+              <span class="meme-card__media">
+                <img src="img/memes/cat-laugh-meme-1.png" alt="Meme Gato Risueño" width="128" height="128" loading="lazy" />
+                <span class="meme-card__lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="10" width="16" height="10" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>Bloqueado</span>
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">Gato Risueño</span><span class="meme-card__id">Meme #06</span></span>
+                <span class="meme-card__price">1000 MC</span>
+              </span>
+            </button>
+
+            <button class="meme-card is-locked" type="button" data-meme="comooo" data-name="Comooo" data-id="7" data-locked="true" data-reveal aria-label="Ver Comooo, bloqueado, 1000 MC">
+              <span class="meme-card__media">
+                <img src="img/memes/comooo.png" alt="Meme Comooo" width="128" height="128" loading="lazy" />
+                <span class="meme-card__lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="10" width="16" height="10" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>Bloqueado</span>
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">Comooo</span><span class="meme-card__id">Meme #07</span></span>
+                <span class="meme-card__price">1000 MC</span>
+              </span>
+            </button>
+
+            <button class="meme-card is-locked" type="button" data-meme="cr7-muchas-gracias-aficion" data-name="CR7 Gracias" data-id="8" data-locked="true" data-reveal aria-label="Ver CR7 Gracias, bloqueado, 1000 MC">
+              <span class="meme-card__media">
+                <img src="img/memes/cr7-muchas-gracias-aficion.png" alt="Meme CR7 Gracias" width="128" height="128" loading="lazy" />
+                <span class="meme-card__lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="10" width="16" height="10" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>Bloqueado</span>
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">CR7 Gracias</span><span class="meme-card__id">Meme #08</span></span>
+                <span class="meme-card__price">1000 MC</span>
+              </span>
+            </button>
+
+            <button class="meme-card is-locked" type="button" data-meme="goofy-laugh-extreme" data-name="Goofy Laugh" data-id="9" data-locked="true" data-reveal aria-label="Ver Goofy Laugh, bloqueado, 1000 MC">
+              <span class="meme-card__media">
+                <img src="img/memes/goofy-laugh-extreme.png" alt="Meme Goofy Laugh" width="128" height="128" loading="lazy" />
+                <span class="meme-card__lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="10" width="16" height="10" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>Bloqueado</span>
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">Goofy Laugh</span><span class="meme-card__id">Meme #09</span></span>
+                <span class="meme-card__price">1000 MC</span>
+              </span>
+            </button>
+
+            <button class="meme-card is-locked" type="button" data-meme="hay-caramba-elgabo" data-name="Hay Caramba" data-id="10" data-locked="true" data-reveal aria-label="Ver Hay Caramba, bloqueado, 1000 MC">
+              <span class="meme-card__media">
+                <img src="img/memes/hay-caramba-elgabo.png" alt="Meme Hay Caramba" width="128" height="128" loading="lazy" />
+                <span class="meme-card__lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="10" width="16" height="10" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>Bloqueado</span>
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">Hay Caramba</span><span class="meme-card__id">Meme #10</span></span>
+                <span class="meme-card__price">1000 MC</span>
+              </span>
+            </button>
+
+            <button class="meme-card is-locked" type="button" data-meme="la-venganza" data-name="La Venganza" data-id="11" data-locked="true" data-reveal aria-label="Ver La Venganza, bloqueado, 1000 MC">
+              <span class="meme-card__media">
+                <img src="img/memes/la-venganza.png" alt="Meme La Venganza" width="128" height="128" loading="lazy" />
+                <span class="meme-card__lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="10" width="16" height="10" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>Bloqueado</span>
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">La Venganza</span><span class="meme-card__id">Meme #11</span></span>
+                <span class="meme-card__price">1000 MC</span>
+              </span>
+            </button>
+
+            <button class="meme-card is-locked" type="button" data-meme="miau-triste" data-name="Miau Triste" data-id="12" data-locked="true" data-reveal aria-label="Ver Miau Triste, bloqueado, 1000 MC">
+              <span class="meme-card__media">
+                <img src="img/memes/miau-triste.png" alt="Meme Miau Triste" width="128" height="128" loading="lazy" />
+                <span class="meme-card__lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="10" width="16" height="10" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>Bloqueado</span>
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">Miau Triste</span><span class="meme-card__id">Meme #12</span></span>
+                <span class="meme-card__price">1000 MC</span>
+              </span>
+            </button>
+
+            <button class="meme-card is-locked" type="button" data-meme="no-creo" data-name="No Creo" data-id="13" data-locked="true" data-reveal aria-label="Ver No Creo, bloqueado, 1000 MC">
+              <span class="meme-card__media">
+                <img src="img/memes/no-creo.png" alt="Meme No Creo" width="128" height="128" loading="lazy" />
+                <span class="meme-card__lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="10" width="16" height="10" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>Bloqueado</span>
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">No Creo</span><span class="meme-card__id">Meme #13</span></span>
+                <span class="meme-card__price">1000 MC</span>
+              </span>
+            </button>
+
+            <button class="meme-card is-locked" type="button" data-meme="no-digas-mamadas-mary-jane" data-name="Mary Jane" data-id="14" data-locked="true" data-reveal aria-label="Ver Mary Jane, bloqueado, 1000 MC">
+              <span class="meme-card__media">
+                <img src="img/memes/no-digas-mamadas-mary-jane.png" alt="Meme Mary Jane" width="128" height="128" loading="lazy" />
+                <span class="meme-card__lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="10" width="16" height="10" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>Bloqueado</span>
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">Mary Jane</span><span class="meme-card__id">Meme #14</span></span>
+                <span class="meme-card__price">1000 MC</span>
+              </span>
+            </button>
+
+            <button class="meme-card is-locked" type="button" data-meme="snore-mimimimimimi" data-name="Dormido" data-id="15" data-locked="true" data-reveal aria-label="Ver Dormido, bloqueado, 1000 MC">
+              <span class="meme-card__media">
+                <img src="img/memes/snore-mimimimimimi.png" alt="Meme Dormido" width="128" height="128" loading="lazy" />
+                <span class="meme-card__lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="10" width="16" height="10" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg>Bloqueado</span>
+                <span class="meme-card__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" /></svg></span>
+              </span>
+              <span class="meme-card__body">
+                <span><span class="meme-card__name">Dormido</span><span class="meme-card__id">Meme #15</span></span>
+                <span class="meme-card__price">1000 MC</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="gallery-foot" data-reveal>
+            <span class="gallery-foot__count">
+              Mostrando <b id="gallery-count">15</b> de 15 memes · <b>5</b> activos y <b>10</b> por desbloquear.
+            </span>
+            <span>Toca un meme para verlo en grande y escuchar su grito.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= MC ================= -->
+      <section class="section" aria-labelledby="mc-title">
+        <div class="container">
+          <div class="wallet" data-reveal>
+            <div class="wallet__visual" aria-hidden="true">
+              <span class="coin-spark coin-spark--1">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 6.4L21 11l-6.4 2.6L12 20l-2.6-6.4L3 11l6.4-2.6z" /></svg>
+              </span>
+              <span class="coin-spark coin-spark--2">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 6.4L21 11l-6.4 2.6L12 20l-2.6-6.4L3 11l6.4-2.6z" /></svg>
+              </span>
+              <span class="coin-spark coin-spark--3">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 6.4L21 11l-6.4 2.6L12 20l-2.6-6.4L3 11l6.4-2.6z" /></svg>
+              </span>
+              <div class="coin-stack"><i></i><i></i><i></i><i></i></div>
+              <div class="coin">1K</div>
+            </div>
+
+            <div class="wallet__copy">
+              <span class="eyebrow">Economía meme</span>
+              <h2 id="mc-title">Cada punto es <em>1 MC</em>.</h2>
+              <p>
+                Nada de monedas mágicas ni muros de pago: juegas, puntúas y cobras. Los MC se
+                acumulan entre partidas y se gastan en la tienda de memes.
+              </p>
+              <ul class="perks">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  <span><b>Match de 3 = 3 MC, de 4 = 6 y de 5 = 9.</b> La fórmula es 3 × (piezas − 2), y el Hype duplica el grupo señalado.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  <span><b>1000 MC desbloquean un meme.</b> Se añade a tu colección y empieza a salir en el tablero.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  <span><b>¿Sin paciencia?</b> Mira un anuncio recompensado y desbloquea ese meme gratis. Los anuncios son opcionales.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                  <span><b>Tu progreso es local.</b> No hay cuenta ni nube: MC, memes y récords viven en tu dispositivo.</span>
+                </li>
+              </ul>
+              <div class="perk-actions">
+                <a class="btn btn--primary btn--sm" href="#memes">Explorar memes</a>
+                <a class="btn btn--ghost btn--sm" href="#demo">Ganar MC en la demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FAQ ================= -->
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="container faq-wrap">
+          <aside class="faq-aside" data-reveal="left">
+            <span class="eyebrow">Dudas memeras</span>
+            <h2 id="faq-title">Preguntas <em>frecuentes</em></h2>
+            <p>
+              Lo que todo el mundo pregunta antes de perder la noción del tiempo. Si te falta algo,
+              escríbenos.
+            </p>
+            <div class="faq-aside__card">
+              <p>¿Sugerencias, bugs o quieres que retiremos un meme?</p>
+              <a class="btn btn--ghost btn--sm" href="mailto:regf.12@gmail.com">regf.12@gmail.com</a>
+            </div>
+          </aside>
+
+          <div class="faq-list" data-reveal="right">
+            <details class="faq-item">
+              <summary>¿Necesito una cuenta para jugar?</summary>
+              <div class="faq-item__body">
+                <p>
+                  No. Memes Match no tiene registro ni inicio de sesión. Tu progreso (MC, memes
+                  desbloqueados, récords y ajuste de sonido) se guarda localmente en tu dispositivo.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>¿Cómo consigo MC y para qué sirven?</summary>
+              <div class="faq-item__body">
+                <p>
+                  Cada punto que haces en una partida se convierte en 1 MC al terminar. Los MC se
+                  acumulan y se gastan en la tienda para desbloquear memes nuevos por 1000 MC.
+                </p>
+                <p>No se compran con dinero real ni se pueden canjear por dinero.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>¿Los memes bloqueados aparecen en el tablero?</summary>
+              <div class="faq-item__body">
+                <p>
+                  No. Solo salen las piezas que ya tienes desbloqueadas. Al fichar un meme nuevo, se
+                  añade al pool y empieza a aparecer en las siguientes partidas.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>¿Cómo funciona el HYPE?</summary>
+              <div class="faq-item__body">
+                <p>
+                  Cada pocos turnos, un meme aleatorio queda marcado en rosa y todo lo que conectes con
+                  él puntúa x2 durante dos movimientos. La barra del HUD te dice cuándo está activo.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>¿Qué pasa si me quedo sin movimientos posibles?</summary>
+              <div class="faq-item__body">
+                <p>
+                  El tablero se mezcla automáticamente para que siempre haya al menos una jugada. No
+                  pierdes la partida por quedarte sin opciones.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>¿El juego es gratis? ¿Hay anuncios?</summary>
+              <div class="faq-item__body">
+                <p>
+                  Sí, es gratis. Los anuncios son recompensados y opcionales: solo se muestran si
+                  eliges ver uno para desbloquear un meme sin gastar MC.
+                </p>
+                <p>
+                  En esta web no hay anuncios; solo en la app móvil, donde se usa Google AdMob. Puedes
+                  leer los detalles en la <a href="privacy-policy.html">política de privacidad</a>.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>¿Funciona sin internet?</summary>
+              <div class="faq-item__body">
+                <p>
+                  Puedes jugar sin conexión, pero los anuncios recompensados necesitan internet. Si no
+                  hay red, simplemente desbloquea con MC.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CTA FINAL ================= -->
+      <section class="section" aria-labelledby="cta-title">
+        <div class="container">
+          <div class="final-cta" data-reveal="zoom">
+            <img class="final-cta__memes final-cta__memes--1" src="img/memes/ay-miguel.png" alt="" width="74" height="74" loading="lazy" />
+            <img class="final-cta__memes final-cta__memes--2" src="img/memes/anime-wow-sound-effect.png" alt="" width="74" height="74" loading="lazy" />
+            <img class="final-cta__memes final-cta__memes--3" src="img/memes/no-creo.png" alt="" width="74" height="74" loading="lazy" />
+            <img class="final-cta__memes final-cta__memes--4" src="img/memes/la-venganza.png" alt="" width="74" height="74" loading="lazy" />
+
+            <span class="final-cta__eyebrow">Tu siguiente obsesión</span>
+            <h2 id="cta-title">¿Listo para romper el tablero?</h2>
+            <p>
+              Abre la demo, encadena tu primer combo y descubre por qué nadie puede jugar solo una
+              partida.
+            </p>
+            <div class="btn-row">
+              <a class="btn btn--dark btn--lg" href="#demo">
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+                Jugar la demo
+              </a>
+              <a class="btn btn--ghost btn--on-lime btn--lg" href="#memes">Elegir mi meme</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="index.html" aria-label="Memes Match, inicio">
+              <span class="brand__mark" aria-hidden="true">
+                <img src="img/tiles/Tile_1.png" alt="" width="15" height="15" />
+                <img src="img/tiles/Tile_2.png" alt="" width="15" height="15" />
+                <img src="img/tiles/Tile_3.png" alt="" width="15" height="15" />
+                <img src="img/tiles/Tile_5.png" alt="" width="15" height="15" />
+              </span>
+              <span class="brand__text">MEMES <em>MATCH</em></span>
+            </a>
+            <p>
+              Un match-3 de 6×6 con memes, combos en cascada y demasiado Hype. Gratis, sin registro y
+              con 15 gritos legendarios por desbloquear.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Juego</h3>
+            <ul>
+              <li><a href="#como-jugar">Cómo jugar</a></li>
+              <li><a href="#modos">Modos</a></li>
+              <li><a href="#demo">Demo jugable</a></li>
+              <li><a href="#memes">Colección de memes</a></li>
+              <li><a href="#faq">Preguntas frecuentes</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Legal</h3>
+            <ul>
+              <li><a href="privacy-policy.html">Política de privacidad</a></li>
+              <li><a href="terms-and-conditions.html">Términos y condiciones</a></li>
+              <li><a href="mailto:regf.12@gmail.com">Contacto</a></li>
+              <li><a href="app-ads.txt">app-ads.txt</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            © <span id="year">2026</span> Memes Match. Los memes, imágenes y audios pertenecen a sus
+            respectivos autores y se usan con fines de entretenimiento y parodia. Si eres titular de
+            alguno y quieres que lo retiremos,
+            <a href="mailto:regf.12@gmail.com">escríbenos</a>.
+          </p>
+          <span class="footer-made">Hecho con <b>GDevelop</b> · Sin registro · Sin paywalls</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="sound-dock">
+      <div class="toast" id="sound-toast" role="status" aria-live="polite"></div>
+      <button
+        class="sound-toggle"
+        type="button"
+        data-sound-toggle
+        aria-pressed="true"
+        aria-label="SONIDO ON. Sonido activado; pulsa para silenciar"
+      >
+        <img class="icon-on" src="img/ui/SoundOnIcon.png" alt="" width="26" height="26" />
+        <img class="icon-off" src="img/ui/SoundOffIcon.png" alt="" width="26" height="26" />
+        <span class="sound-toggle__label" data-sound-label>SONIDO ON</span>
+        <span class="sound-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+
+    <dialog class="meme-dialog" id="meme-dialog" aria-labelledby="meme-dialog-title">
+      <div class="dialog-card">
+        <button class="dialog-card__close" type="button" data-dialog-close aria-label="Cerrar">✕</button>
+        <div class="dialog-card__media">
+          <img id="meme-dialog-img" src="img/memes/amarillo.png" alt="" width="128" height="128" />
+        </div>
+        <div class="dialog-card__body">
+          <span class="chip chip--lime" id="meme-dialog-state">Desbloqueado</span>
+          <h3 id="meme-dialog-title">Meme</h3>
+          <p id="meme-dialog-text"></p>
+          <div class="dialog-card__actions">
+            <button class="btn btn--primary btn--sm" type="button" id="meme-dialog-play">Escuchar sonido</button>
+            <a class="btn btn--ghost btn--sm" href="#demo" data-dialog-demo>Probar la demo</a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>

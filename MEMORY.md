@@ -110,6 +110,10 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | 029-scroll-panel | COMPLETADO | Scroll del panel lateral sin retardo: se quitaron `scroll-behavior: smooth`, jQuery easing y animate; rAF 450 ms, destino con `offsetTop`, offset movil 72 y secciones `fade-in`. Antes 2.300 ms con 900 ms de bloqueo; ahora ~500 ms y destino estable |
 | 030-icono-wordpress | COMPLETADO | WordPress usa el icono de devicon indicado por el humano; `data-resume.js` sincronizado. El sitio lo renderiza como imagen en Frontend y Backend; URL SVG valida |
 | 031-iconos-cdn | COMPLETADO | 20 habilidades usan iconos SVG de Iconify por CDN (sin assets locales): Ajax, Marketing, Landing, AI Agents, testing/QA/API, backups, DNS, SSL, hosting, VoIP, electronica, electrodomesticos, camaras, smart devices, ofimatica, gestion, redes y facturacion. Sitio: 22 imagenes cargadas, 0 rotas |
+| 032-seo-nombre | COMPLETADO | SEO on-page por nombre: title con "Rafael Emilio Guzman | Desarrollador y Full-Stack Developer", H1 con acento, description/keywords con variantes, Person/WebSite JSON-LD (alternateName, alumniOf, knowsLanguage), rel=me y profile meta. Auditoria es/en sin errores |
+| 034-nombre-pdf | COMPLETADO | `render.js` guarda el PDF como "Rafael Guzman CV.pdf" (primer nombre + apellido, sin acentos); `check.js` lo lee con fallback a `cv.pdf` para jobs antiguos; agente y comando entregan el enlace con `%20`. Prueba: 22/22 con nombre y con fallback |
+| 033-proyecto-smartwater | RETIRADO | Landing SmartWater (https://smartwaterbo.com/) como primera tarjeta del portafolio: entrada `smartwater` en los dos datos, miniatura 1120x640 desde `img/SmartWater.png`, locale es/en en JSON y JS, badges Landing pages y Marketing campaigns. Verificado en headless: 9 tarjetas, imagen cargada, textos es/en y consola sin errores. Retirado el 2026-12-07: entrada, locale e imagenes eliminadas |
+| 035-remove-smartwater | COMPLETADO | Retiro de SmartWater del portafolio: eliminada la entrada `awards`, claves `portfolio.smartwater.*` de es/en JSON/JS y las imagenes `project-smartwater.png` y `SmartWater.png`. Portafolio queda en 8 tarjetas, 0 errores |
 
 ## Decisiones
 | Decision | Motivo | Fecha | Reversible |
@@ -144,6 +148,10 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | Scroll del panel lateral sin retardo | El humano reporto retardo de segundos; causa: CSS smooth + jQuery animate + AOS fade-up moviendo el destino; se reemplazo por rAF y offsetTop | 2026-12-07 | Si |
 | Icono de WordPress desde devicon | El humano indico la URL exacta; se reemplazo el icono local `devicons-wordpress` por la imagen de devicon | 2026-12-07 | Si |
 | Iconos genericos por CDN | El humano pidio iconos para 20 habilidades sin almacenarlos en la landing; se uso Iconify MDI por CDN | 2026-12-07 | Si |
+| SEO on-page para el nombre | El humano pidio facilitar busquedas "rafael guzman", "rafael emilio guzman", "rafael desarrollador/developer"; se reforzo title/H1/descripcion/JSON-LD. El ranking externo depende de indexacion y backlinks | 2026-12-07 | Si |
+| PDF generado con el nombre del candidato | El humano pidio que todos los CV generados lleven su nombre, por ejemplo "Rafael Guzman CV.pdf"; se deriva de cv.nombre y se mantiene compatibilidad con cv.pdf | 2026-12-07 | Si |
+| La landing SmartWater figura en el portafolio | El humano aporto la captura y la URL y pidio reflejar el desarrollo; se agrego como proyecto mas reciente con miniatura propia y solo skills de catalogo (Landing pages, Marketing campaigns) para no inventar el stack | 2026-12-07 | Si |
+| SmartWater retirado del portafolio | El humano pidio quitar la pagina de proyectos; se elimino la tarjeta, su locale y sus dos imagenes | 2026-12-07 | Si |
 | Cadena canonica en ingles "Full-stack software developer" | Confirmada por humano el 2026-11-20 (Q1) | 2026-11-20 | Si |
 | Cargos historicos de experiencia quedan fuera de alcance | Humano confirmo mantener RF-09 sin ampliacion (Q2) | 2026-11-20 | No |
 | Verificacion en vivo sin servidor, abriendo HTML directamente | Humano indico "es html no necesita servidor" (Q3); RTA de RH-01 | 2026-11-20 | Si |

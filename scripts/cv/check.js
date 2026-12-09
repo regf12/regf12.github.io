@@ -8,7 +8,7 @@
 
 const {
   readJson, readText, writeText, exists, fail, norm,
-  buildVariants, matches, slugify, MONTHS,
+  buildVariants, matches, slugify, MONTHS, cvPdfName,
 } = require('./lib');
 const { labelsFor, groupLabelsFor } = require('./template');
 const {
@@ -22,13 +22,17 @@ const slug = slugify(slugArg);
 const cvRel = 'jobs/' + slug + '/cv.json';
 const metaRel = 'jobs/' + slug + '/meta.json';
 const htmlRel = 'cv-output/' + slug + '/cv.html';
-const pdfRel = 'cv-output/' + slug + '/cv.pdf';
-for (const rel of [cvRel, metaRel, htmlRel, pdfRel]) {
-  if (!exists(rel)) fail('Falta ' + rel);
-}
+if (!exists(cvRel)) fail('Falta ' + cvRel);
 
 const cvRaw = readText(cvRel);
 const cv = readJson(cvRel);
+const namedPdfRel = 'cv-output/' + slug + '/' + cvPdfName(cv);
+const legacyPdfRel = 'cv-output/' + slug + '/cv.pdf';
+const pdfRel = exists(namedPdfRel) ? namedPdfRel : legacyPdfRel;
+for (const rel of [metaRel, htmlRel, pdfRel]) {
+  if (!exists(rel)) fail('Falta ' + rel);
+}
+
 const meta = readJson(metaRel);
 const defaults = readJson('scripts/cv/defaults.json');
 const html = readText(htmlRel);

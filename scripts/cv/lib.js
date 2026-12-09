@@ -115,6 +115,21 @@ function slugify(value) {
   return norm(value).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || 'cv';
 }
 
+/* Nombre estable del PDF generado: "Rafael Guzman CV.pdf".
+ * Usa el primer nombre y el apellido, sin acentos ni caracteres invalidos. */
+function cvPdfName(cv) {
+  const about = (cv && cv.nombre) || {};
+  const first = String(about.first || '').trim().split(/\s+/)[0];
+  const last = String(about.last || '').trim();
+  const raw = [first, last].filter(Boolean).join(' ') || 'Rafael Guzman';
+  const safe = raw.normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[\\/:*?"<>|]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return (safe || 'Rafael Guzman') + ' CV.pdf';
+}
+
 const MONTHS = {
   en: ['January', 'February', 'March', 'April', 'May', 'June',
     'July', 'August', 'September', 'October', 'November', 'December'],
@@ -158,6 +173,7 @@ module.exports = {
   matches,
   escapeHtml,
   slugify,
+  cvPdfName,
   formatDateParts,
   MONTHS,
   fail,

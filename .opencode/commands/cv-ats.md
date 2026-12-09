@@ -119,7 +119,7 @@ clicables absolutos (sustituye `<raiz>` por la raiz del proyecto):
 
 - [CV JSON](file:///<raiz>/jobs/<slug>/cv.json)
 - [Vista previa](file:///<raiz>/cv-output/<slug>/cv.html)
-- [PDF](file:///<raiz>/cv-output/<slug>/cv.pdf)
+- [PDF](file:///<raiz>/cv-output/<slug>/Rafael%20Guzman%20CV.pdf)
 - [Reporte ATS](file:///<raiz>/cv-output/<slug>/ats-report.md)
 
 Si el navegador del escritorio esta disponible, abre la vista previa o el PDF;
