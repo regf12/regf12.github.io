@@ -280,15 +280,16 @@
     <main class="content-container">
         <div class="page-header">
             <h1>Política de Privacidad</h1>
-            <p style="color: var(--text-muted);">Versión 1.0 (Julio 2026)</p>
+            <p style="color: var(--text-muted);">Versión 1.1 (Diciembre 2026)</p>
         </div>
 
         <div class="summary-card">
             <h3><i data-lucide="check-circle-2" style="color:var(--color-accent)"></i> Resumen Rápido de Privacidad</h3>
             <ul>
-                <li><strong>Audio Local:</strong> Tu voz se procesa en tiempo real para ser transmitida. <strong>Nunca</strong> se guarda, graba ni almacena en servidores externos.</li>
-                <li><strong>Sin Cuentas Obligatorias:</strong> En el modo offline (Radio y QR), no necesitas registrarte ni proveer datos personales.</li>
-                <li><strong>Seguridad de Datos:</strong> Las conexiones en red local son directas de dispositivo a dispositivo (P2P). No pasan por internet.</li>
+                <li><strong>Audio Local:</strong> Tu voz se procesa en tiempo real para ser transmitida. <strong>Nunca</strong> se guarda ni se graba en servidores externos.</li>
+                <li><strong>Sin Cuentas Obligatorias:</strong> No necesitas registrarte ni crear una cuenta para usar LANcall.</li>
+                <li><strong>Seguridad de Datos:</strong> En el modo Radio la voz viaja directamente entre dispositivos de la red local; en el modo online la llamada es P2P con cifrado WebRTC (DTLS-SRTP).</li>
+                <li><strong>Publicidad:</strong> La app muestra anuncios con <strong>Google AdMob</strong> y <strong>Unity LevelPlay</strong>. Estos proveedores pueden recopilar identificadores del dispositivo, interacciones, lista de aplicaciones instaladas, ubicación aproximada derivada de la IP y diagnósticos para publicidad, analítica y prevención de fraude.</li>
                 <li><strong>Identificador de la App:</strong> Esta política aplica al paquete de aplicación <code>com.regf12.lancall</code>.</li>
             </ul>
         </div>
@@ -310,26 +311,57 @@
                     <p class="permission-desc">Permite capturar tu voz en tiempo real. La voz se transmite de inmediato y no se almacena ni graba.</p>
                 </div>
                 <div class="permission-card">
-                    <span class="permission-badge">Cámara</span>
-                    <span class="permission-title">Cámara de Fotos</span>
-                    <p class="permission-desc">Requerido únicamente para escanear el código QR del Anfitrión para emparejamiento rápido P2P.</p>
+                    <span class="permission-badge">Red local</span>
+                    <span class="permission-title">Wi-Fi y hotspot</span>
+                    <p class="permission-desc">Permite descubrir y conectar con otros usuarios en la misma red local (NSD/mDNS) y transmitir la voz por UDP. No se usa para rastrear tu ubicación.</p>
                 </div>
                 <div class="permission-card">
-                    <span class="permission-badge">Ubicación</span>
-                    <span class="permission-title">Ubicación Precisa</span>
-                    <p class="permission-desc">Requerido por Android para descubrimiento de redes locales Wi-Fi Directo / ZeroConf. No rastreamos tu ubicación.</p>
+                    <span class="permission-badge">Bluetooth</span>
+                    <span class="permission-title">Auricular Bluetooth</span>
+                    <p class="permission-desc">Opcional. Permite enrutar el audio al auricular o intercomunicador Bluetooth que elijas en los ajustes.</p>
                 </div>
             </div>
         </div>
 
         <div class="policy-block">
             <h2><i data-lucide="shield" size="20"></i> 3. Datos Recopilados y Propósito</h2>
-            <p>LANcall está diseñada para priorizar la privacidad del usuario. El flujo de audio se transmite por paquetes de red en tiempo real y se descarta de inmediato de la memoria RAM del dispositivo receptor.</p>
+            <p>LANcall no crea cuentas de usuario ni mantiene bases de datos propias con datos personales. El flujo de audio se transmite por paquetes de red en tiempo real y se descarta de inmediato de la memoria del dispositivo receptor: no se graba ni se almacena en servidores del desarrollador.</p>
+
+            <h3 style="margin-top: 24px;">3.1 Publicidad y proveedores terceros</h3>
+            <p>Para sostener el servicio, la app muestra anuncios mediante <strong>Google AdMob</strong> (Google Mobile Ads) y <strong>Unity LevelPlay</strong> (ironSource). Estos SDK de terceros pueden recopilar y compartir con sus redes publicitarias:</p>
+            <ul>
+                <li>Identificadores del dispositivo o de publicidad (Advertising ID, App Set ID).</li>
+                <li>Interacciones con la app y con los anuncios.</li>
+                <li>Información sobre las aplicaciones instaladas en el dispositivo.</li>
+                <li>Ubicación aproximada inferida a partir de la dirección IP.</li>
+                <li>Diagnósticos y registros de fallos de la app y del SDK.</li>
+            </ul>
+            <p>Estos datos se usan para mostrar y medir anuncios, realizar analítica y prevenir fraude, y se comparten con Google, Unity/ironSource y las redes de mediación publicitaria. LANcall no controla el tratamiento que estos proveedores hacen de los datos. Puedes consultar sus políticas en:</p>
+            <ul>
+                <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a> y <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener">divulgación de datos de Google Mobile Ads</a>.</li>
+                <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Política de privacidad de Unity</a> (incluye LevelPlay/ironSource).</li>
+            </ul>
+            <p>Puedes restablecer o eliminar tu identificador de publicidad desde los ajustes de Android (Privacidad → Anuncios).</p>
+
+            <h3 style="margin-top: 24px;">3.2 Intercomunicación</h3>
+            <p>En el modo online, la señalización usa el servicio PeerJS mediante una conexión cifrada (WSS) y un identificador aleatorio de sesión; el audio viaja directamente entre los teléfonos con cifrado WebRTC (DTLS-SRTP). En el modo Radio, la voz se envía por UDP dentro de la red local (Wi-Fi/hotspot) y no se almacena. El alias que configures se usa para identificarte ante los demás usuarios de la red local.</p>
         </div>
 
         <div class="policy-block">
             <h2><i data-lucide="lock" size="20"></i> 4. Seguridad y Derechos del Usuario</h2>
-            <p>Dado que LANcall no recopila ni almacena información personal en servidores centralizados, no poseemos datos que podamos modificar o exportar. Tienes el control total en tu dispositivo.</p>
+            <p>LANcall no mantiene cuentas ni servidores propios con datos personales. Los datos asociados a la publicidad son tratados por Google y Unity/ironSource como terceros independientes, con sus propias políticas de privacidad y mecanismos de eliminación.</p>
+            <p>Puedes ejercer tus derechos de acceso, rectificación o eliminación escribiendo a <strong>soporte@lancall.com</strong>, indicando el paquete de la app (<code>com.regf12.lancall</code>) y tu solicitud. También puedes restablecer o eliminar tu identificador de publicidad y limitar la personalización de anuncios desde los ajustes de Android.</p>
+        </div>
+
+        <div class="policy-block" id="eliminacion-de-datos">
+            <h2><i data-lucide="trash-2" size="20"></i> 5. Eliminación de Datos</h2>
+            <p>LANcall no crea cuentas ni guarda datos personales en servidores propios, por lo que no existen cuentas que eliminar. Si quieres solicitar la eliminación de los datos asociados a tu uso de la app, escríbenos a <strong><a href="mailto:soporte@lancall.com?subject=Eliminaci%C3%B3n%20de%20datos%20-%20LANcall">soporte@lancall.com</a></strong> con el asunto <strong>“Eliminación de datos - LANcall”</strong> e indica el paquete de la aplicación (<code>com.regf12.lancall</code>) y qué datos deseas eliminar. Responderemos en un plazo máximo de 30 días.</p>
+            <p>Para los datos de publicidad gestionados por terceros:</p>
+            <ul>
+                <li><strong>Google AdMob:</strong> puedes restablecer o eliminar tu identificador de publicidad desde <em>Ajustes de Android → Privacidad → Anuncios</em> y consultar las opciones de tu cuenta de Google.</li>
+                <li><strong>Unity LevelPlay / ironSource:</strong> consulta la <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">política de privacidad de Unity</a> para ejercer tus derechos directamente con el proveedor.</li>
+            </ul>
+            <p>Los datos almacenados localmente en tu teléfono (alias, micrófono seleccionado y preferencias) se eliminan al borrar los datos de la app o desinstalarla.</p>
         </div>
     </main>
 
