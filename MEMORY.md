@@ -121,7 +121,7 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | Comunicaciones y registros en espanol | Regla de usuario vigente, ya presente en el AGENTS.md anterior de 2026-07-07 y confirmada por coordinator | 2026-11-20 | No |
 | assets/data-resume.json es la fuente unica de verdad del CV | Decision humana; el AGENTS.md anterior ya la establecia | 2026-11-20 | No |
 | Git de escritura solo con permiso humano explicito | El humano prohibio commits sin permiso el 2026-12-07 tras commits no autorizados; add/commit/push/tag/branch/reset/revert requieren autorizacion por accion y commit/push son permisos separados | 2026-12-07 | No |
-| Presentarse como "desarrollador de software integral" | El humano quiere reemplazar el posicionamiento actual "Full-stack developer" y "Forward Deployment AI Engineer" | 2026-11-20 | Si |
+| Presentarse como "desarrollador de software full-stack" | El humano quiere reemplazar el posicionamiento actual "Full-stack developer" y "Forward Deployment AI Engineer" | 2026-11-20 | Si |
 | Skills agrupadas por area con pocos grupos | Pedido humano. Planner decidio 6 grupos: FRONTEND_CLIENT 32, BACKEND_AI 11, DATABASES 6, DEVOPS_SERVER 28, DESIGN 5, TRANSVERSAL 6. Suma 88, sin poda ni fusion. Registrado en specs/001-optimizacion-interfaz/spec.md | 2026-11-20 | Si |
 | Generacion programatica de CV optimizado para ATS autorizada | El humano la pidio el 2026-11-20 con oferta pegada, modelo de OpenCode, idioma segun oferta, elementos nuevos veraces, playwright-core y carpetas ignoradas | 2026-11-20 | Si |
 | `/cv-ats` acepta imagenes ademas de texto pegado | El humano pregunto si el flujo admite capturas y autorizo adaptar comando y agente el 2026-12-04; transcripcion con el modelo de la sesion, sin OCR ni red, con puerta de suficiencia y cuestionario de completado | 2026-12-04 | Si |
@@ -248,7 +248,7 @@ Regla: T1 y T2 son elegibles sin dependencias y no solapan allowlist; el coordin
 - Q2 RESUELTA 2026-11-20: humano decidio mantener las claves de experiencia como cargos historicos, fuera de alcance por RF-09. No se amplia la spec. Hallazgo `posicionamiento-vs-cargo-historico` queda registrado con 1 ocurrencia sin promocion.
 - Q3 RESUELTA 2026-11-20: humano indico "es html no necesita servidor". QA debe verificar abriendo rafael-emilio-guzman/index.html directamente; si el fetch de locale/* falla por esquema file://, reportar limitacion de entorno (ENTORNO DEFICIENTE), no cambiar la spec.
 - Sincronizacion entre assets/data-resume.json y assets/data-resume.js: resuelta como restriccion operativa (ambos deben actualizarse); la unificacion del consumo no esta autorizada en la spec de interfaz actual.
-- Aplicacion del posicionamiento "desarrollador de software integral" en los datos del CV: requiere una spec autorizada.
+- Aplicacion del posicionamiento "desarrollador de software full-stack" en los datos del CV: requiere una spec autorizada.
 - Mejora general RESUELTA 2026-11-20: humano pidio mejora completa, autorizo spec 002 nueva y delego el orden. Se cierra 001 (T2-T5) y luego se abre 002. Guías modern-web-guidance disponibles como archivos locales, consultables por lectura.
 
 ## Como mantener este archivo

@@ -24,7 +24,7 @@ Sitio estatico de curriculum. Vistas en index.html y rafael-emilio-guzman/index.
 
 ## Preguntas abiertas
 - Agrupacion de skills por area (front, back, design, BD, server, etc.): el humano pidio investigar la mejor opcion con pocos grupos. Sin decidir.
-- Posicionamiento: usar "desarrollador de software integral" en lugar de "Full-stack developer" o "Forward Deployment AI Engineer". Pendiente de aplicar.
+- Posicionamiento: usar "desarrollador de software full-stack" en lugar de "Full-stack developer" o "Forward Deployment AI Engineer". Pendiente de aplicar.
 - Convenciones de Git (ramas, commits, tags y rama base): DESCONOCIDO - requiere confirmacion humana.
 - Sincronizacion entre assets/data-resume.json y assets/data-resume.js: DESCONOCIDO - requiere confirmacion.
 
