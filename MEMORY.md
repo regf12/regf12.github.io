@@ -60,6 +60,8 @@ docs/
 img/
   favicon.ico
   profile.jpg
+  profile-160.webp
+  profile-320.webp
   profile.webp
   profile1.jpg
   project-*.png (10 archivos verificados)
@@ -189,6 +191,7 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | Las URLs largas de certificates se omiten en el PDF ATS | Son ruido para un ATS y desplazaban la ultima entrada de educacion a la pagina 2; el dato permanece intacto en assets/data-resume.json | 2026-11-22 | Si |
 | Endurecimiento de seguridad del sitio | Auditoria 2026-12-29: retirado stack gulp/browser-sync vulnerable, Lucide alojado local en vendor/lucide, iconos remotos fijados a version (devicon 2.18.0, lobehub 1.107.0, dashboard-icons commit), escape HTML y validacion de URLs en js/resume.js, secretos bloqueados en .gitignore y rutas locales saneadas de AGENTS/MEMORY/FINDINGS | 2026-12-29 | Si |
 | Efectos visuales profesionales en la landing | Implementados con mejora progresiva en CSS/JS: tipografia cinetica en el nombre, blur en la navegacion lateral, barra de progreso de lectura y scrollytelling en la linea de tiempo de experiencia. Sin crossfade de retrato (profile1.jpg no corresponde al titular y no se usa), sin vista de despiece 3D del stack ni dialogo de proyecto (retirados por peticion humana). El foco por clic en el menu lateral no deja recuadro; :focus-visible se conserva para teclado. Respeta prefers-reduced-motion, ES/EN y accesibilidad | 2026-12-29 | Si |
+| Accesibilidad y rendimiento movil de la landing | Contraste AA (texto #5f6b76, botones #0c4889, nav lateral .88 blanco, foco visible blanco en sidebar y azul en contenido), alt vacio en iconos decorativos de skills, imagenes de proyecto decorativas y enlaces desambiguados con sr-only; labels ARIA localizadas con claves a11y.* en los 4 locale; skip link y foco en main; scrollspy propio con aria-current; sin opacidad en scrollytelling. Rendimiento: CSS no bloqueante (Google Fonts, Font Awesome, Devicons, AOS), fuentes Font Awesome y devicons subseteadas a woff2 (2.7 KB y 0.4 KB), retrato responsivo profile-160/320.webp (2.9/6 KB, sin descarga en movil), sin jQuery ni Bootstrap JS (navegacion, menu y scrollspy vanilla), sin estilos inline en el DOM. La landing carga js/resume.min.js (12.7 KB, 4.2 KB gzip) generado desde js/resume.js. Axe 0 violaciones, consola limpia | 2026-12-29 | Si |
 
 ## Restricciones
 - No se crearon specs, planes, grafos de tareas, checklists ni codigo de producto durante el bootstrap.

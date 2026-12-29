@@ -20,7 +20,8 @@
   <link rel="me" href="https://github.com/regf12" />
   <link rel="me" href="https://gitlab.com/regf12" />
   <link rel="me" href="https://www.workana.com/freelancer/0be0b6836eb7ace0f5545adc26229f65" />
-  <link rel="preload" as="image" href="../img/profile.webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="../img/profile-160.webp"
+    imagesrcset="../img/profile-160.webp 1x, ../img/profile-320.webp 2x" media="(min-width: 992px)" />
 
   <meta property="og:site_name" content="Rafael Emilio Guzmán" />
   <meta property="og:url" content="https://regf12.github.io/rafael-emilio-guzman/" />
@@ -58,26 +59,46 @@
   <!-- Bootstrap core CSS -->
   <link rel="stylesheet" href="../vendor/bootstrap/css/bootstrap.min.css" />
 
-  <!-- Custom fonts for this template -->
-  <link
-    href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap"
-    rel="stylesheet" />
+  <!-- Custom fonts for this template (carga no bloqueante) -->
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@600;700&family=Open+Sans:wght@400;600&display=swap" />
+  </noscript>
 
-  <!-- Custom fonts and styles -->
-  <link rel="stylesheet" href="../vendor/font-awesome/css/font-awesome.min.css" />
+  <!-- Custom fonts and styles (no bloqueantes) -->
+  <link rel="preload" as="style" href="../vendor/font-awesome/css/font-awesome.min.css"
+    onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript>
+    <link rel="stylesheet" href="../vendor/font-awesome/css/font-awesome.min.css" />
+  </noscript>
 
-  <!-- Devicons (local) -->
-  <link rel="stylesheet" href="../vendor/devicons/css/devicons.min.css" />
+  <!-- Devicons (local, no bloqueante) -->
+  <link rel="stylesheet" href="../vendor/devicons/css/devicons.min.css" media="print"
+    onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet" href="../vendor/devicons/css/devicons.min.css" />
+  </noscript>
 
-  <!-- AOS (Animate On Scroll, local) -->
-  <link rel="stylesheet" href="../vendor/aos/aos.css" />
+  <!-- AOS (Animate On Scroll, local, no bloqueante) -->
+  <link rel="stylesheet" href="../vendor/aos/aos.css" media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet" href="../vendor/aos/aos.css" />
+  </noscript>
 
   <!-- Custom styles for this template -->
   <link rel="stylesheet" href="../css/resume.min.css" />
 
   <style>
     body {
-      visibility: visible
+      visibility: visible;
+      color: #5f6b76
+    }
+
+    .text-secondary {
+      color: #5f6b76 !important
     }
 
     .skip-link {
@@ -95,6 +116,26 @@
 
     .skip-link:focus {
       top: 0;
+      outline: 3px solid #0c4889;
+      outline-offset: 3px
+    }
+
+    #sideNav .nav-link {
+      color: rgba(255, 255, 255, .88)
+    }
+
+    #sideNav .nav-link:hover,
+    #sideNav .nav-link:focus {
+      color: #fff
+    }
+
+    #sideNav .nav-link.active {
+      color: #fff;
+      text-decoration: underline;
+      text-underline-offset: 4px
+    }
+
+    #sideNav :focus-visible {
       outline: 3px solid #fff;
       outline-offset: 2px
     }
@@ -102,6 +143,51 @@
     #sideNav .nav-link:focus:not(:focus-visible) {
       outline: none;
       box-shadow: none
+    }
+
+    #sideNav .navbar-toggler {
+      border-color: rgba(255, 255, 255, .65)
+    }
+
+    .select-lang {
+      width: auto;
+      max-width: 120px;
+      min-height: 32px;
+      padding: 2px 6px;
+      border: 1px solid rgba(255, 255, 255, .65);
+      border-radius: 4px;
+      background-color: transparent;
+      color: #fff;
+      font-weight: 600;
+      text-align: center;
+      cursor: pointer
+    }
+
+    .btn-primary {
+      background-color: #0c4889;
+      border-color: #0c4889
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus,
+    .btn-primary:active {
+      background-color: #09386a;
+      border-color: #09386a
+    }
+
+    .project-skill-badge {
+      font-size: 0.65rem;
+      font-weight: 500;
+      background-color: #eaecf0;
+      color: #475467;
+      border: 1px solid #d0d5dd
+    }
+
+    .experience-skill-badge {
+      font-size: 0.7rem;
+      font-weight: 500;
+      border: 1px solid #e4e7ec;
+      color: #344054
     }
 
     .skill-icon {
@@ -342,56 +428,52 @@
 </head>
 
 <body id="page-top">
-  <a href="#main-content" class="skip-link">Saltar al contenido principal / Skip to main content</a>
+  <a href="#main-content" class="skip-link"><span data-key="a11y.skip">Skip to main content</span></a>
   <div class="scroll-progress" aria-hidden="true"></div>
 
   <!-- menu lateral -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav" role="navigation"
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav" data-a11y="mainNav"
     aria-label="Main navigation">
-    <a class="navbar-brand js-scroll-trigger" href="#page-top" aria-label="Back to top">
+    <a class="navbar-brand js-scroll-trigger" href="#page-top">
       <span class="d-block d-lg-none">Rafael Emilio Guzmán</span>
       <span class="d-none d-lg-block">
-        <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="../img/profile.webp"
-          alt="Rafael Emilio Guzmán" width="200" height="200" fetchpriority="high" />
+        <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="../img/profile-160.webp"
+          srcset="../img/profile-160.webp 1x, ../img/profile-320.webp 2x" sizes="144px"
+          alt="Rafael Emilio Guzmán" width="160" height="160" loading="lazy" decoding="async" />
       </span>
     </a>
     <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
-      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Open navigation menu">
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Open navigation menu"
+      data-a11y="openMenu">
       <span class="navbar-toggler-icon" aria-hidden="true"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav" role="list">
         <li class="nav-item my-1 my-md-0">
-          <a class="nav-link js-scroll-trigger" href="#about" data-key="home.aboutme"
-            aria-label="Go to About me section">About me</a>
+          <a class="nav-link js-scroll-trigger" href="#about" data-key="home.aboutme">About me</a>
         </li>
         <li class="nav-item my-1 my-md-0">
-          <a class="nav-link js-scroll-trigger" href="#experience" data-key="home.experience"
-            aria-label="Go to Experience section">Experience</a>
+          <a class="nav-link js-scroll-trigger" href="#experience" data-key="home.experience">Experience</a>
         </li>
         <li class="nav-item my-1 my-md-0">
-          <a class="nav-link js-scroll-trigger" href="#skills" data-key="home.skills"
-            aria-label="Go to Skills section">Skills</a>
+          <a class="nav-link js-scroll-trigger" href="#skills" data-key="home.skills">Skills</a>
         </li>
         <li class="nav-item my-1 my-md-0">
-          <a class="nav-link js-scroll-trigger" href="#awards" data-key="home.portfolio"
-            aria-label="Go to Portfolio section">Portfolio</a>
+          <a class="nav-link js-scroll-trigger" href="#awards" data-key="home.portfolio">Portfolio</a>
         </li>
         <li class="nav-item my-1 my-md-0">
-          <a class="nav-link js-scroll-trigger" href="#education" data-key="home.education"
-            aria-label="Go to Education section">Education</a>
+          <a class="nav-link js-scroll-trigger" href="#education" data-key="home.education">Education</a>
         </li>
         <li class="nav-item my-1 my-md-0">
           <a id="link-cv" class="nav-link js-scroll-trigger js-cv-link" href="../docs/Rafael Guzman Developer (en).pdf"
-            download="Rafael Guzman Developer (en).pdf" data-key="home.downloadcv" aria-label="Download CV in PDF">
+            download="Rafael Guzman Developer (en).pdf" data-key="home.downloadcv">
             Download CV
           </a>
         </li>
         <li class="nav-item my-1 my-md-0 d-lg-none">
           <div class="w-100 d-flex justify-content-start mt-lg-5 mb-3">
             <select id="select-lang-mobile" class="select-lang form-control-sm bg-transparent text-white text-center"
-              aria-label="Select language"
-              style="width: auto; max-width: 120px; font-weight: 600; opacity: 0.85; cursor: pointer; border-radius: 4px; padding: 2px 6px; outline: none; border: 1px solid rgba(255, 255, 255, 0.4);">
+              aria-label="Select language" data-a11y="language">
               <option value="es" class="text-dark">Español</option>
               <option value="en" class="text-dark">English</option>
             </select>
@@ -401,8 +483,7 @@
     </div>
     <div class="w-100 d-none d-lg-flex justify-content-center mt-lg-5 mb-3">
       <select id="select-lang-desktop" class="select-lang form-control-sm bg-transparent text-white text-center"
-        aria-label="Select language"
-        style="width: auto; max-width: 120px; font-weight: 600; opacity: 0.85; cursor: pointer; border-radius: 4px; padding: 2px 6px; outline: none; border: 1px solid rgba(255, 255, 255, 0.4);">
+        aria-label="Select language" data-a11y="language">
         <option value="es" class="text-dark">Español</option>
         <option value="en" class="text-dark">English</option>
       </select>
@@ -410,7 +491,7 @@
   </nav>
 
   <!-- body -->
-  <main id="main-content" class="container-fluid p-0" role="main">
+  <main id="main-content" class="container-fluid p-0" tabindex="-1">
 
     <noscript>
       <section class="resume-section p-3 p-lg-5">
@@ -425,9 +506,10 @@
     </noscript>
 
     <!-- Acerca de mi -->
-    <section class="resume-section p-3 p-lg-5 d-flex d-column" id="about" data-aos="fade-in">
+    <section class="resume-section p-3 p-lg-5 d-flex d-column" id="about" data-aos="fade-in"
+      aria-labelledby="about-heading">
       <div class="my-auto">
-        <h1 class="mb-0 lang kinetic-name" data-aos="fade-right">
+        <h1 id="about-heading" class="mb-0 lang kinetic-name" data-aos="fade-right">
           <span class="kinetic-line" data-key="home.name">Rafael Emilio</span>
           <span class="kinetic-line text-primary" data-key="home.lastname">Guzmán</span>
         </h1>
@@ -439,7 +521,7 @@
           <div class="" data-key="home.role.integral">Desarrollador de software · Full-stack developer</div>
         </div>
 
-        <ul class="hero-facts" aria-label="Highlights">
+        <ul class="hero-facts" aria-label="Highlights" data-a11y="highlights">
           <li data-key="home.fact.years">8+ years of experience</li>
           <li data-key="home.fact.stack">Full-stack + AI</li>
           <li data-key="home.fact.qa">QA Automation</li>
@@ -459,7 +541,7 @@
         </p>
 
         <!-- links redes y contacto -->
-        <nav aria-label="Social media and contact">
+        <nav aria-label="Social media and contact" data-a11y="socialNav">
           <ul id="about-contacts" class="list-inline list-social-icons mb-0">
           </ul>
         </nav>
@@ -477,9 +559,10 @@
     </section>
 
     <!-- Habilidades -->
-    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="skills" data-aos="fade-in">
+    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="skills" data-aos="fade-in"
+      aria-labelledby="skills-heading">
       <div class="my-auto">
-        <h2 class="mb-5" data-key="skills.title" data-aos="fade-right">SKILLS</h2>
+        <h2 id="skills-heading" class="mb-5" data-key="skills.title" data-aos="fade-right">SKILLS</h2>
 
         <div class="subheading mb-3" data-key="skills.frontend.title">FRONTEND AND CLIENT</div>
         <ul id="skills-frontend" class="list-inline list-icons" role="list" aria-label="Frontend and client skills">
@@ -570,20 +653,14 @@
       </div>
     </footer>
 
-    <!-- Bootstrap core JavaScript -->
-    <script src="../vendor/jquery/jquery.min.js" defer></script>
-    <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
-
-    <!-- Plugin JavaScript -->
-    <!-- Custom scripts for this template -->
-    <!-- <script type="module" src="js/resume.js"></script> -->
+    <!-- Locale, datos y scripts de la landing -->
     <script src="../locale/es.js" defer></script>
     <script src="../locale/en.js" defer></script>
     <script src="../assets/data-resume.js" defer></script>
 
     <!-- AOS (Animate On Scroll, local) -->
     <script src="../vendor/aos/aos.js" defer></script>
-    <script src="../js/resume.js" defer></script>
+    <script src="../js/resume.min.js" defer></script>
 </body>
 
 </html>
