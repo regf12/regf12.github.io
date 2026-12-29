@@ -1,5 +1,7 @@
 'use strict';
 
+const zlib = require('zlib');
+
 /*
  * check.js - Verificacion heuristica ATS.
  * Analiza la capa de texto del HTML que alimenta el PDF, porque es la fuente
@@ -8,7 +10,7 @@
 
 const {
   readJson, readText, writeText, exists, fail, norm,
-  buildVariants, matches, slugify, MONTHS, cvPdfName,
+  buildVariants, matches, literalMatches, slugify, MONTHS, cvPdfName, PAGE_SIZES,
 } = require('./lib');
 const { labelsFor, groupLabelsFor } = require('./template');
 const {
@@ -49,6 +51,45 @@ function stripTags(value) {
     .trim();
 }
 
+/* Comprueba que el PDF tenga capa de texto real, no solo una imagen escaneada:
+ * fuentes embebidas y operadores de texto (Tj/TJ) en los streams. */
+function pdfHasTextLayer(buffer) {
+  const raw = buffer.toString('latin1');
+  if (!/\/Font\b/.test(raw)) return false;
+  let index = 0;
+  let textOperators = 0;
+  while ((index = raw.indexOf('stream', index)) !== -1) {
+    let start = index + 'stream'.length;
+    if (raw[start] === '\r') start += 1;
+    if (raw[start] === '\n') start += 1;
+    const end = raw.indexOf('endstream', start);
+    if (end === -1) break;
+    index = end + 'endstream'.length;
+    const chunk = buffer.subarray(start, end);
+    let data = chunk;
+    try {
+      data = zlib.inflateSync(chunk);
+    } catch (error) {
+      /* Stream sin compresion o con otro filtro: se revisa tal cual. */
+    }
+    if (/\bTj\b|\bTJ\b/.test(data.toString('latin1'))) textOperators += 1;
+  }
+  return textOperators > 0;
+}
+
+/* Lee las cajas de pagina del PDF (MediaBox) para identificar el formato. */
+function pdfPageBoxes(buffer) {
+  const raw = buffer.toString('latin1');
+  const boxes = raw.match(/\/MediaBox\s*\[\s*(-?[\d.]+)\s+(-?[\d.]+)\s+(-?[\d.]+)\s+(-?[\d.]+)\s*\]/g) || [];
+  return boxes.map(box => {
+    const values = box.match(/-?[\d.]+/g).map(Number);
+    return {
+      width: Math.abs(values[2] - values[0]),
+      height: Math.abs(values[3] - values[1]),
+    };
+  });
+}
+
 const text = stripTags(html);
 const textNorm = norm(text);
 const checks = [];
@@ -64,23 +105,71 @@ const headings = [
   labels.headings.skills,
   labels.headings.experience,
   labels.headings.education,
+  labels.headings.languages,
 ];
 for (const heading of headings) {
   add('heading:' + heading, text.includes(heading), 'Encabezado estandar presente');
 }
+
+/* Ubicacion, zona horaria y modalidad deben estar visibles en la parte
+ * superior, antes del resumen, porque los reclutadores filtran por pais,
+ * zona horaria y modalidad. */
+const fields = labels.fields || {};
+const datosCabecera = [
+  [fields.location, cv.ubicacion],
+  [fields.timezone, cv.zona_horaria],
+  [fields.availability, cv.modalidad],
+];
+const cabeceraOK = datosCabecera.every(par => par[0] && par[1] && text.includes(par[1]));
+const indiceCabecera = fields.location ? text.indexOf(fields.location) : -1;
+const indiceResumen = text.indexOf(labels.headings.summary);
+add('ubicacion-disponibilidad', cabeceraOK && indiceCabecera >= 0 && indiceResumen > indiceCabecera,
+  cabeceraOK ? 'Ubicacion, zona horaria y modalidad presentes en la cabecera' : 'Falta ubicacion, zona horaria o modalidad');
+
+/* La seccion Idiomas debe existir y declarar cada idioma con su nivel. */
+const idiomas = Array.isArray(cv.idiomas) ? cv.idiomas : [];
+const idiomasOK = idiomas.length > 0 && text.includes(labels.headings.languages)
+  && idiomas.every(item => item.nombre && text.includes(item.nombre)
+    && (!item.nivel || text.includes(item.nivel)));
+add('idiomas-visibles', idiomasOK,
+  idiomasOK ? idiomas.length + ' idiomas con nivel visible' : 'Falta la seccion Idiomas o algun nivel');
 
 add('single-column', !/column-count|display\s*:\s*grid|display\s*:\s*flex|<table/i.test(html),
   'Sin tablas, grid ni columnas para maquetar');
 add('no-images', !/<img|\.png|\.jpg|\.svg|fa fa-/i.test(html), 'Sin imagenes ni iconos como contenido');
 add('text-layer', stripTags(html).length > 400, 'Capa de texto suficiente');
 add('pdf-signature', pdf.slice(0, 5).toString() === '%PDF-', 'Cabecera PDF valida');
+add('pdf-extension', /\.pdf$/i.test(pdfRel), 'Extension PDF: ' + pdfRel.split('/').pop());
 add('pdf-size', pdf.length > 8000, 'PDF mayor que 8 KB (' + pdf.length + ' bytes)');
+const MAX_PDF_BYTES = 4 * 1024 * 1024;
+add('pdf-max-size', pdf.length <= MAX_PDF_BYTES,
+  'PDF de ' + (pdf.length / 1024 / 1024).toFixed(2) + ' MB (maximo 4 MB)');
+add('pdf-text-layer', pdfHasTextLayer(pdf), 'PDF con fuentes y texto seleccionable');
 const pageCount = (pdf.toString('latin1').match(/\/Type\s*\/Page\b/g) || []).length;
-add('pdf-pages', pageCount === 1, 'Paginas: ' + pageCount + ' (objetivo: 1 pagina A4)');
+add('pdf-pages', pageCount === 1, 'Paginas: ' + pageCount + ' (objetivo: 1 pagina carta u oficio)');
+
+/* El formato debe ser carta u oficio y coincidir con el que render.js declaro
+ * en cv.html tras detectar la cantidad de contenido. */
+const boxes = pdfPageBoxes(pdf);
+const firstBox = boxes[0];
+const declaredPage = (html.match(/<meta\s+name="cv-page-size"\s+content="([^"]+)"/i) || [])[1] || '';
+const declaredSize = PAGE_SIZES[declaredPage] || null;
+const matchedSize = firstBox
+  ? Object.values(PAGE_SIZES).find(size => Math.abs(firstBox.width - size.widthPt) <= 2
+    && Math.abs(firstBox.height - size.heightPt) <= 2)
+  : null;
+const pageSizeOK = !!matchedSize && !!declaredSize && matchedSize.id === declaredSize.id;
+add('pdf-page-size', pageSizeOK,
+  firstBox
+    ? 'Formato PDF: ' + (matchedSize ? matchedSize.label : 'desconocido')
+      + ' (' + firstBox.width.toFixed(0) + ' x ' + firstBox.height.toFixed(0) + ' pt)'
+      + '; declarado en cv.html: ' + (declaredSize ? declaredSize.label : (declaredPage || 'ninguno'))
+    : 'No se pudo leer el MediaBox del PDF');
 
 /* Etiquetas visibles: solo las definidas por la plantilla, mas las de contacto. */
 const allowedLabels = new Set([]
-  .concat(Object.values(labels.areas || {}), Object.values(groupLabelsFor(cv.idioma || meta.idioma, cv.enfoque === 'comercial' ? 'comercial' : 'tecnico')), [labels.technologies],
+  .concat(Object.values(labels.areas || {}), Object.values(groupLabelsFor(cv.idioma || meta.idioma, cv.enfoque === 'comercial' ? 'comercial' : 'tecnico')),
+    Object.values(labels.fields || {}), [labels.technologies],
     (cv.contacto || []).map(c => c.display || c.label)));
 const visibleLabels = (html.match(/<b>([\s\S]*?)<\/b>/g) || [])
   .map(b => b.replace(/<\/?b>/g, '').replace(/:$/, '').trim());
@@ -157,6 +246,70 @@ add('fechas-idioma', fechasOK,
   'es=' + mesesEs.length + ' en=' + mesesEn.length
   + (fechasIncorrectas.length ? ';Incorrectas=' + fechasIncorrectas.join(', ') : ''));
 
+/* Cada puesto con fechas debe declarar mes y anio de inicio y fin. Las
+ * entradas sin fecha (proyectos propios) se permiten, como maximo una, al final. */
+const mesesCv = cv.idioma === 'es' ? MONTHS.es : MONTHS.en;
+function parseDate(value) {
+  if (!value) return null;
+  const text = String(value).trim();
+  if (/^(Actualidad|Present)$/i.test(text)) return Infinity;
+  const pattern = new RegExp('^(' + mesesCv.join('|') + ')\\s+(\\d{4})$', 'i');
+  const match = text.match(pattern);
+  if (!match) return NaN;
+  const month = mesesCv.findIndex(name => name.toLowerCase() === match[1].toLowerCase());
+  return month >= 0 ? Number(match[2]) * 12 + month : NaN;
+}
+const erroresFecha = [];
+let sinFechas = 0;
+const esIndependiente = job => /independiente|autodidacta/i.test(job.id + ' ' + job.rol);
+for (const job of cv.experiencia || []) {
+  if (!job.desde && !job.hasta) {
+    if (esIndependiente(job)) {
+      sinFechas += 1;
+    } else {
+      erroresFecha.push(job.id + ' sin fechas');
+    }
+    continue;
+  }
+  for (const campo of ['desde', 'hasta']) {
+    const valor = job[campo];
+    if (!valor) {
+      erroresFecha.push(job.id + '.' + campo + ' vacio');
+      continue;
+    }
+    const fecha = parseDate(valor);
+    if (fecha === null || Number.isNaN(fecha)) {
+      erroresFecha.push(job.id + '.' + campo + '="' + valor + '"');
+    }
+  }
+}
+add('fechas-mes-anio', erroresFecha.length === 0,
+  erroresFecha.length
+    ? 'Fechas sin mes/anio: ' + erroresFecha.join(', ')
+    : (cv.experiencia || []).length - sinFechas + ' puestos con mes y anio; sin fecha=' + sinFechas);
+
+/* Orden cronologico inverso: de la fecha de fin mas reciente a la mas antigua;
+ * las entradas sin fecha quedan al final. */
+let anterior = null;
+let sinFechaVista = false;
+const desorden = [];
+for (const job of cv.experiencia || []) {
+  const fin = parseDate(job.hasta);
+  const inicio = parseDate(job.desde);
+  const valor = fin !== null && !Number.isNaN(fin)
+    ? fin
+    : (inicio !== null && !Number.isNaN(inicio) ? inicio : null);
+  if (valor === null) {
+    sinFechaVista = true;
+    continue;
+  }
+  if (sinFechaVista) desorden.push(job.id + ' con fecha despues de una entrada sin fecha');
+  if (anterior !== null && valor > anterior) desorden.push(job.id + ' rompe el orden');
+  anterior = valor;
+}
+add('orden-cronologico-inverso', desorden.length === 0,
+  desorden.length ? desorden.join('; ') : 'Experiencias de la mas reciente a la mas antigua');
+
 const vistos = new Set();
 const keywords = [].concat((meta.must_haves || []), (meta.keywords || [])).filter(k => {
   const n = norm(k);
@@ -169,6 +322,10 @@ const keywords = [].concat((meta.must_haves || []), (meta.keywords || [])).filte
 const cvTexto = [
   cv.titular,
   cv.resumen && cv.resumen.texto,
+  cv.ubicacion,
+  cv.zona_horaria,
+  cv.modalidad,
+  (cv.idiomas || []).map(i => i.nombre + ' ' + (i.nivel || '')).join(' '),
   (cv.habilidades || []).map(h => h.titulo).join(' '),
   (cv.experiencia || []).map(e => e.rol + ' ' + (e.empresa || '') + ' '
     + (e.bullets || []).map(b => b.texto).join(' ') + ' ' + (e.skills || []).join(' ')).join(' '),
@@ -183,6 +340,42 @@ for (const keyword of keywords) {
 }
 const coverage = keywords.length ? Math.round(found.length / keywords.length * 100) : 0;
 add('keyword-coverage', coverage >= 70, coverage + '% (' + found.length + '/' + keywords.length + ')');
+
+/* Los ATS de RecluIT comparan la cadena literal de la oferta contra el CV.
+ * Se mide por separado de la cobertura con sinonimos, para no dar por cubierta
+ * una keyword que solo aparece como variante. Las excepciones autorizadas por
+ * el humano se excluyen y quedan listadas en el reporte. */
+const excepciones = Array.isArray(cv.cobertura && cv.cobertura.excepciones_ats)
+  ? cv.cobertura.excepciones_ats
+  : [];
+const excepcionesNorm = new Set(excepciones.map(e => norm(e.keyword)));
+const keywordsEstrictas = keywords.filter(k => !excepcionesNorm.has(norm(k)));
+const literales = keywordsEstrictas.filter(k => literalMatches(cvTexto, k));
+const missingLiteral = keywordsEstrictas.filter(k => !literalMatches(cvTexto, k));
+const coberturaLiteral = keywordsEstrictas.length
+  ? Math.round(literales.length / keywordsEstrictas.length * 100)
+  : 100;
+add('keywords-literal', coberturaLiteral >= 90,
+  coberturaLiteral + '% (' + literales.length + '/' + keywordsEstrictas.length + ')'
+  + (missingLiteral.length ? ';Sin literal=' + missingLiteral.join(', ') : ''));
+
+/* Los must_haves son requisitos obligatorios del filtro: o aparecen literal o
+ * existe una excepcion humana con motivo. No se pueden maquillar. */
+const mustHaves = (cv.cobertura && cv.cobertura.must_haves) || meta.must_haves || [];
+const mustFaltantes = mustHaves.filter(k => !excepcionesNorm.has(norm(k)) && !literalMatches(cvTexto, k));
+add('must-haves', mustFaltantes.length === 0,
+  mustFaltantes.length
+    ? 'Requisitos obligatorios sin evidencia literal: ' + mustFaltantes.join(', ')
+    : mustHaves.length + ' requisitos obligatorios cubiertos');
+
+const keywordNorm = new Set(keywords.map(norm));
+const excepcionesInvalidas = excepciones.filter(e => !e.keyword || !e.motivo
+  || !keywordNorm.has(norm(e.keyword)));
+add('excepciones-ats', excepcionesInvalidas.length === 0
+  && excepciones.length === excepcionesNorm.size,
+  excepcionesInvalidas.length
+    ? 'Excepciones sin keyword declarada o sin motivo'
+    : excepciones.length + ' excepciones autorizadas y auditables');
 
 const pendientes = camposPropuestosPendientes(cv);
 const contados = contarCamposPropuestos(cv);
@@ -207,19 +400,29 @@ const lines = [
 ].concat(checks.map(c => '| ' + c.id + ' | ' + (c.ok ? 'OK' : 'FALLO') + ' | ' + c.detail + ' |'));
 lines.push('', '## Keywords cubiertas', '', found.length ? found.map(k => '- ' + k).join('\n') : '- Ninguna');
 lines.push('', '## Keywords ausentes', '', missing.length ? missing.map(k => '- ' + k).join('\n') : '- Ninguna');
+lines.push('', '## Requisitos obligatorios', '',
+  mustHaves.length ? mustHaves.map(k => '- ' + k + (mustFaltantes.includes(k) ? ' (AUSENTE)' : '')).join('\n') : '- Ninguno');
+lines.push('', '## Excepciones ATS autorizadas', '',
+  excepciones.length ? excepciones.map(e => '- ' + e.keyword + ': ' + e.motivo).join('\n') : '- Ninguna');
 lines.push('', '## Orden de las puertas', '',
   '1. Puerta ATS automatica: este reporte debe quedar al 100% antes de mostrar el PDF.',
-  '   Incluye ids descriptivos, experiencias concretas, fechas en el idioma del CV,',
-  '   campos propuestos aprobados y una sola pagina A4.',
+  '   Incluye ubicacion, zona horaria y modalidad; seccion Idiomas; encabezados estandar;',
+  '   una sola columna; pdf de 4 MB como maximo con texto seleccionable; formato carta u oficio; ids descriptivos;',
+  '   experiencias concretas; fechas mes/anio en el idioma del CV; orden cronologico inverso;',
+  '   keywords literales al 90% o mas; must_haves cubiertos o con excepcion autorizada;',
+  '   campos propuestos aprobados y una sola pagina en formato carta u oficio segun el contenido.',
   '2. Puerta humana de coherencia: revisar datos reales, idioma, contactos, habilidades blandas con su etiqueta del idioma,',
   '   fechas, que ninguna experiencia use texto generico y que el PDF sea legible.',
   'Si falla una comprobacion, corregir desde meta.json o la plantilla y repetir la aprobacion.', '');
 lines.push('', '## Nota metodologica', '',
-  'El texto se extrae de la capa HTML que genera el PDF, no del PDF mediante un parser externo.',
+  'El texto se extrae de la capa HTML que genera el PDF y se inspecciona el PDF para',
+  'confirmar fuentes embebidas y operadores de texto; no se usa un lector de PDF externo.',
   'Esta verificacion es heuristica: ningun resultado garantiza la decision de un ATS concreto.', '');
 writeText('cv-output/' + slug + '/ats-report.md', lines.join('\n'));
 
 console.log('CHECK slug=' + slug + ' OK=' + passed + '/' + checks.length + ' COVERAGE=' + coverage + '%');
+console.log('LITERAL=' + coberturaLiteral + '% MUST_HAVES_FALTANTES='
+  + (mustFaltantes.join(',') || 'none'));
 console.log('REPORT=cv-output/' + slug + '/ats-report.md');
 if (passed !== checks.length) {
   console.log('FALLOS=' + checks.filter(c => !c.ok).map(c => c.id).join(','));

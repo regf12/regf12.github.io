@@ -1,30 +1,45 @@
 # Memoria del proyecto - Portfolio Rafael Emilio Guzman
 
 ## Raiz del proyecto
-- Ruta absoluta: E:\Development\Personal\regf12.github.io
+- Ruta: directorio de trabajo del repositorio (no se publica la ruta local del equipo)
 - Resuelta desde: ruta proporcionada por el usuario (coordinator), confirmada contra el directorio real
-- Resuelta el: 2026-11-20
+- Resuelta el: 2026-11-20; ruta local saneada el 2026-12-29 por auditoria de seguridad
 
 ## Identidad
 - Que es: portfolio y curriculum estatico de Rafael Emilio Guzman (repo regf12.github.io), con vistas en index.html y rafael-emilio-guzman/index.html. Basado en la solicitud inicial y en package.json.
 - Que no es: no es un proyecto con framework JS ni con specs SDD+ activas; el bootstrap no creo ninguna spec.
-- Stack: verificado en package.json. JavaScript vanilla, Bootstrap 4 beta, jQuery 3, Popper.js 1, devicons y simple-line-icons. gulp 3 y browser-sync 2.18.13 como herramientas. Script serve: npx serve static -p 2000. Sin framework JS.
+- Stack: verificado en package.json. JavaScript vanilla, Bootstrap 4 beta, jQuery 3, Popper.js 1, devicons y simple-line-icons. Stack legado gulp 3 / browser-sync retirado el 2026-12-29 por vulnerabilidades de dependencias. Script serve: npx serve static -p 2000. Sin framework JS.
 - Estructura: sitio estatico con vistas HTML, datos en assets/, estilos CSS y SCSS, scripts JS, locales es/en, imagenes, apps de ejemplo, PDF de CV en docs/ y librerias en vendor/.
 
 ## Arbol del proyecto
-Raiz: E:\Development\Personal\regf12.github.io
-Fecha de captura: 2026-11-20
+Raiz: directorio de trabajo del repositorio
+Fecha de captura: 2026-12-29
 
 ```
+404.html
 AGENTS.md
 CHANGELOG.md
 LICENSE
 README.md
 app-ads.txt
-gulpfile.js
 index.html
 package.json
+short-links.json
 sitemap.xml
+redirect/
+  index.html
+scripts/
+  cv/
+    build.js
+    check.js
+    lib.js
+    render.js
+    template.js
+  short-links/
+    validate.js
+templates/
+  cv/
+    cv.html
 apps/
   gestion-de-gastos/
     index.html
@@ -50,6 +65,7 @@ img/
 js/
   resume.js
   resume.min.js
+  short-links.js
 locale/
   en.js
   en.json
@@ -71,6 +87,8 @@ vendor/
   font-awesome/
   jquery-easing/
   jquery/
+  lucide/
+    lucide.min.js
   simple-line-icons/
 ```
 Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, coverage). Arbol construido con lecturas reales de directorios y glob.
@@ -114,6 +132,7 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | 034-nombre-pdf | COMPLETADO | `render.js` guarda el PDF como "Rafael Guzman CV.pdf" (primer nombre + apellido, sin acentos); `check.js` lo lee con fallback a `cv.pdf` para jobs antiguos; agente y comando entregan el enlace con `%20`. Prueba: 22/22 con nombre y con fallback |
 | 033-proyecto-smartwater | RETIRADO | Landing SmartWater (https://smartwaterbo.com/) como primera tarjeta del portafolio: entrada `smartwater` en los dos datos, miniatura 1120x640 desde `img/SmartWater.png`, locale es/en en JSON y JS, badges Landing pages y Marketing campaigns. Verificado en headless: 9 tarjetas, imagen cargada, textos es/en y consola sin errores. Retirado el 2026-12-07: entrada, locale e imagenes eliminadas |
 | 035-remove-smartwater | COMPLETADO | Retiro de SmartWater del portafolio: eliminada la entrada `awards`, claves `portfolio.smartwater.*` de es/en JSON/JS y las imagenes `project-smartwater.png` y `SmartWater.png`. Portafolio queda en 8 tarjetas, 0 errores |
+| 036-cv-recluit-ats | IMPLEMENTADO | Compatibilidad ATS RecluIT: cabecera con Venezuela / America/Caracas (UTC-4) / Remoto, seccion Idiomas (Espanol nativo, Ingles A2), encabezados estandar, PDF <= 4 MB con texto seleccionable, keywords literales >= 90%, must_haves bloqueantes con excepcion auditada, fechas mes/anio y orden cronologico inverso. Java anadido (Independiente). Check sube a 33 comprobaciones. Pendiente humano: fechas de Acristo, Cesticom, Full Sites, Xiomex y Workana |
 
 ## Decisiones
 | Decision | Motivo | Fecha | Reversible |
@@ -153,6 +172,10 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | La landing SmartWater figura en el portafolio | El humano aporto la captura y la URL y pidio reflejar el desarrollo; se agrego como proyecto mas reciente con miniatura propia y solo skills de catalogo (Landing pages, Marketing campaigns) para no inventar el stack | 2026-12-07 | Si |
 | SmartWater retirado del portafolio | El humano pidio quitar la pagina de proyectos; se elimino la tarjeta, su locale y sus dos imagenes | 2026-12-07 | Si |
 | Cadena canonica en ingles "Full-stack software developer" | Confirmada por humano el 2026-11-20 (Q1) | 2026-11-20 | Si |
+| Los datos de ubicacion y disponibilidad se muestran en la cabecera del CV | El humano confirmo el 2026-12-10: Venezuela, America/Caracas (UTC-4), modalidad Remoto y Ingles A2 (coherente con el curso A2 English for Developers de 2025) | 2026-12-10 | Si |
+| Java forma parte del catalogo de habilidades | El humano lo declaro el 2026-12-10 y indico que lo uso en Independiente / Autodidacta; se agrego a `BACKEND_AI`/desarrollo con `experiences: ["independiente"]` y los dos datos sincronizados | 2026-12-10 | Si |
+| La puerta ATS bloquea must_haves sin evidencia | El humano eligio el 2026-12-10 bloquear el PDF y pedir decision humana; la excepcion se registra en `meta.excepciones_ats` con keyword y motivo, y queda visible en el reporte | 2026-12-10 | Si |
+| Reglas ATS de RecluIT en el generador | Encabezados estandar, cabecera con pais/zona/modalidad/idiomas, PDF <= 4 MB con texto seleccionable, keywords literales >= 90%, fechas mes/anio y orden cronologico inverso; se documenta en la spec 036 | 2026-12-10 | Si |
 | Cargos historicos de experiencia quedan fuera de alcance | Humano confirmo mantener RF-09 sin ampliacion (Q2) | 2026-11-20 | No |
 | Verificacion en vivo sin servidor, abriendo HTML directamente | Humano indico "es html no necesita servidor" (Q3); RTA de RH-01 | 2026-11-20 | Si |
 | Alcance actual: interfaz + generador ATS local | El humano amplio el alcance el 2026-11-20; ATS ya no esta diferido | 2026-11-20 | Si |
@@ -163,6 +186,7 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | 7 grupos finales y 91 skills en la spec 002 | Humano pidio 7o grupo de automatizaciones e IA sacando IA de BACKEND_AI, agregar Make/Activepieces/n8n/Zapier y WordPress. Confirmo: mover 5 actuales (AI Agents, Google AI Studio API, OpenAI API, Activepieces, Make), WordPress a FRONTEND_CLIENT, agregar n8n y Zapier. Conteos: FRONTEND_CLIENT 33, BACKEND_AI 7, DATABASES 6, DEVOPS_SERVER 27, DESIGN 5, TRANSVERSAL 6, AUTOMATION_AI 7 | 2026-11-20 | Si |
 | Icono AWS se corrige a clase local devicons-aws | Humano reporto icono AWS roto. planner diseno pasar de URL wordmark rota a `devicons-aws` en ambos datos, con hoja local vendor/devicons/css/devicons.min.css enlazada en T3. Sin dependencia de CDN | 2026-11-20 | Si |
 | Las URLs largas de certificates se omiten en el PDF ATS | Son ruido para un ATS y desplazaban la ultima entrada de educacion a la pagina 2; el dato permanece intacto en assets/data-resume.json | 2026-11-22 | Si |
+| Endurecimiento de seguridad del sitio | Auditoria 2026-12-29: retirado stack gulp/browser-sync vulnerable, Lucide alojado local en vendor/lucide, iconos remotos fijados a version (devicon 2.18.0, lobehub 1.107.0, dashboard-icons commit), escape HTML y validacion de URLs en js/resume.js, secretos bloqueados en .gitignore y rutas locales saneadas de AGENTS/MEMORY/FINDINGS | 2026-12-29 | Si |
 
 ## Restricciones
 - No se crearon specs, planes, grafos de tareas, checklists ni codigo de producto durante el bootstrap.
@@ -177,7 +201,7 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 - Datos verificados: rafael-emilio-guzman/index.html carga assets/data-resume.js (linea 374) y js/resume.js (linea 375). js/resume.js (lineas 374-389) usa window.resumeData si existe y solo hace fetch de assets/data-resume.json como fallback. Por tanto datos-resume.js es la fuente efectiva en la vista real; data-resume.json es la fuente unica declarada por decision humana pero no se consume directamente cuando el .js esta presente. Los primeros 20 fragmentos de ambos archivos coinciden.
 - Todo cambio de datos del CV debe sincronizar data-resume.json y data-resume.js mientras no se unifique el consumo.
 - Azkait: meta.json sigue aprobado (puerta 1), pero cv.json fue restaurado a "aprobado": false y con todos los campos propuestos pendientes. El diagnostico temporal alcanzo 22/22 y una pagina A4 sin entrenar la puerta humana 2; no se entrega PDF como aprobado.
-- modern-web-guidance recomienda ejecutar `npx -y modern-web-guidance@latest` (search/retrieve). Coordinator no tiene bash; el shell pwsh esta denegado en su sesion (hallazgo `shell-pwsh-access-denied`), pero la skill esta instalada y sus guias son archivos Markdown locales legibles en C:\Users\regf1\.agents\skills\modern-web-guidance\guides\ (17 categorias). Coordinator consulta las guias por lectura directa sin inventar IDs ni citas. No se usa legacy-scan: la mejora es una actualizacion concreta, no un scan abierto.
+- modern-web-guidance recomienda ejecutar `npx -y modern-web-guidance@latest` (search/retrieve). Coordinator no tiene bash; el shell pwsh esta denegado en su sesion (hallazgo `shell-pwsh-access-denied`), pero la skill esta instalada y sus guias son archivos Markdown locales legibles en el directorio local de skills del usuario (`modern-web-guidance/guides/`, 17 categorias). Coordinator consulta las guias por lectura directa sin inventar IDs ni citas. No se usa legacy-scan: la mejora es una actualizacion concreta, no un scan abierto.
 - Mejora general autorizada el 2026-11-20 como spec 002 nueva, con alcance completo. No se amplia la spec 001 ni su RF-09. Orden decidido por coordinator: cerrar 001 (T2-T5) y despues abrir 002. tanto la implementacion de 002 como la divulgacion final deben incluir la seccion "Modern Web Guidance" con los IDs consultados.
 - T1 cerro el 2026-11-20: los 3 veredictos APROBADO y supervisor BIEN. Coordinator sincronizo plan.md de T1 a VALIDATED, el grafo de la spec y las 5 MT de T1 a COMPLETADO. improvement post-supervisor devolvio CUMPLE sin hallazgos nuevos ni informe (no aplicaba).
 - Pre-vuelo T2 LISTO. Coordinator paso T2 a IN_PROGRESS. Supervisor observo que specs/001-optimizacion-interfaz/plan.md:6 tiene Estado: PENDING mientras MEMORY.md marca la spec EN PROGRESO; coordinator no puede corregirlo: plan.md general es propiedad de planner y la edicion devolvio Permission denied. Fuera de allowlist, no bloquea T2; la fuente de verdad de estado sigue siendo MEMORY.md y el grafo.
@@ -243,6 +267,7 @@ Regla: T1 y T2 elegibles sin dependencias y sin solape de allowlist; coordinator
 Regla: T1 y T2 son elegibles sin dependencias y no solapan allowlist; el coordinator solo invoca una tarea a la vez. Verificacion sin servidor, abriendo rafael-emilio-guzman/index.html.
 
 ## Preguntas abiertas
+- Fechas de Acristo, Cesticom, Full Sites, Xiomex y Workana: DESCONOCIDO - el humano debe declarar mes y anio de inicio y fin. Sin ellas, `check.js` bloquea los CV que incluyan esos puestos (spec 036).
 - Convenciones de Git (ramas, commits, tags y rama base): bloquea cualquier operacion de version-control.
 - Q1 RESUELTA 2026-11-20: humano confirmo "Full-stack software developer" como cadena canonica en ingles; es la canonical definitiva de RF-01/RF-02.
 - Q2 RESUELTA 2026-11-20: humano decidio mantener las claves de experiencia como cargos historicos, fuera de alcance por RF-09. No se amplia la spec. Hallazgo `posicionamiento-vs-cargo-historico` queda registrado con 1 ocurrencia sin promocion.

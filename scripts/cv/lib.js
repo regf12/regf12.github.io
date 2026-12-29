@@ -102,6 +102,17 @@ function matches(text, variants) {
   return countMatches(text, variants) > 0;
 }
 
+/* Coincidencia literal: el termino aparece como palabra o frase exacta dentro
+ * del texto (sin depender de sinonimos). Sirve para los ATS que comparan la
+ * cadena de la oferta contra la del CV. */
+function literalMatches(text, keyword) {
+  const t = norm(text);
+  const k = norm(keyword);
+  if (!t || !k) return false;
+  const escaped = k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp('(^|[^a-z0-9])' + escaped + '([^a-z0-9]|$)').test(t);
+}
+
 function escapeHtml(value) {
   return String(value == null ? '' : value)
     .replace(/&/g, '&amp;')
@@ -128,6 +139,19 @@ function cvPdfName(cv) {
     .replace(/\s+/g, ' ')
     .trim();
   return (safe || 'Rafael Guzman') + ' CV.pdf';
+}
+
+/* Formatos de pagina admitidos para el CV. Carta es el formato base; oficio
+ * (8.5 x 13 in, estandar en Venezuela) se usa solo cuando el contenido no cabe
+ * en una pagina carta. */
+const PAGE_SIZES = {
+  carta: { id: 'carta', label: 'Carta', css: '8.5in 11in', widthPt: 612, heightPt: 792 },
+  oficio: { id: 'oficio', label: 'Oficio', css: '8.5in 13in', widthPt: 612, heightPt: 936 },
+};
+
+function pageSizeFor(name) {
+  const key = String(name || 'carta').trim().toLowerCase();
+  return PAGE_SIZES[key] || PAGE_SIZES.carta;
 }
 
 const MONTHS = {
@@ -171,10 +195,13 @@ module.exports = {
   buildVariants,
   countMatches,
   matches,
+  literalMatches,
   escapeHtml,
   slugify,
   cvPdfName,
   formatDateParts,
+  PAGE_SIZES,
+  pageSizeFor,
   MONTHS,
   fail,
 };

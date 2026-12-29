@@ -1,7 +1,7 @@
 'use strict';
 
 const fs = require('fs');
-const { escapeHtml: esc, resolveRel, fail } = require('./lib');
+const { escapeHtml: esc, resolveRel, fail, pageSizeFor } = require('./lib');
 
 /* Etiquetas del CV por idioma. El cuerpo y los encabezados siguen el idioma
  * de la oferta; no se mezclan secciones en ingles con contenido en espanol. */
@@ -10,9 +10,15 @@ const LABELS = {
     headings: {
       contact: 'Contact',
       summary: 'Professional Summary',
-      skills: 'Skills',
-      experience: 'Experience',
+      skills: 'Technical Skills',
+      experience: 'Work Experience',
       education: 'Education',
+      languages: 'Languages',
+    },
+    fields: {
+      location: 'Location',
+      timezone: 'Time zone',
+      availability: 'Availability',
     },
     groups: {
       FRONTEND_CLIENT: 'Frontend and Client',
@@ -38,9 +44,15 @@ const LABELS = {
     headings: {
       contact: 'Contacto',
       summary: 'Resumen Profesional',
-      skills: 'Habilidades',
-      experience: 'Experiencia',
+      skills: 'Habilidades Técnicas',
+      experience: 'Experiencia Laboral',
       education: 'Educación',
+      languages: 'Idiomas',
+    },
+    fields: {
+      location: 'Ubicación',
+      timezone: 'Zona horaria',
+      availability: 'Disponibilidad',
     },
     groups: {
       FRONTEND_CLIENT: 'Frontend y Cliente',
@@ -82,6 +94,7 @@ function labelsFor(idioma, enfoque) {
     headings: base.headings,
     groups: Object.assign({}, base.groups, COMERCIAL_GROUPS[lang]),
     areas: base.areas,
+    fields: base.fields,
     technologies: base.technologies,
   };
 }
@@ -108,6 +121,24 @@ function buildContact(items, lineas) {
   return grupos.filter(grupo => grupo.length)
     .map(grupo => '<div class="contact-line">' + grupo.map(span).join(' | ') + '</div>')
     .join('\n');
+}
+
+function buildLocation(cv) {
+  const labels = labelsFor(cv.idioma || 'en', cv.enfoque).fields;
+  const parts = [
+    [labels.location, cv.ubicacion],
+    [labels.timezone, cv.zona_horaria],
+    [labels.availability, cv.modalidad],
+  ].filter(par => par[1])
+    .map(par => '<span><b>' + esc(par[0]) + ':</b> ' + esc(par[1]) + '</span>');
+  return parts.length ? '<p class="location">' + parts.join(' | ') + '</p>' : '';
+}
+
+function buildLanguages(items) {
+  return (items || [])
+    .filter(item => item && (item.nombre || item.name))
+    .map(item => esc(item.nombre || item.name) + ': ' + esc(item.nivel || item.level || ''))
+    .join(' | ');
 }
 
 function buildSkills(skills, idioma, enfoque, areas) {
@@ -164,26 +195,32 @@ function buildEducation(items) {
   }).join('\n');
 }
 
-function renderHtml(cv) {
+function renderHtml(cv, options) {
   const templatePath = resolveRel('templates/cv/cv.html');
   let html = fs.readFileSync(templatePath, 'utf8');
   const idioma = cv.idioma || 'en';
   const enfoque = cv.enfoque === 'comercial' ? 'comercial' : 'tecnico';
   const labels = labelsFor(idioma, enfoque);
+  const page = pageSizeFor(options && options.pageSize);
   const vars = {
     LANG: idioma,
+    PAGE_SIZE_CSS: page.css,
+    PAGE_SIZE_ID: page.id,
     NAME: esc([(cv.nombre || {}).first, (cv.nombre || {}).last].filter(Boolean).join(' ')),
     HEADLINE: esc(cv.titular),
     H_CONTACT: esc(labels.headings.contact),
+    LOCATION: buildLocation(cv),
     H_SUMMARY: esc(labels.headings.summary),
     H_SKILLS: esc(labels.headings.skills),
     H_EXPERIENCE: esc(labels.headings.experience),
     H_EDUCATION: esc(labels.headings.education),
+    H_LANGUAGES: esc(labels.headings.languages),
     CONTACT: buildContact(cv.contacto, cv.contacto_lineas),
     SUMMARY: esc(cv.resumen && cv.resumen.texto),
     SKILLS: buildSkills(cv.habilidades, idioma, enfoque, cv.areas_incluidas),
     EXPERIENCE: buildExperience(cv.experiencia, idioma, enfoque),
     EDUCATION: buildEducation(cv.educacion),
+    LANGUAGES: buildLanguages(cv.idiomas),
     FOOTNOTE: cv.footnote ? '<p class="footnote">' + esc(cv.footnote) + '</p>' : '',
   };
   for (const key of Object.keys(vars)) {

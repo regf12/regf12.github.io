@@ -49,7 +49,24 @@
         "icon": "fa-globe"
       }
     ],
-    "qa_years": "1-2"
+    "qa_years": "1-2",
+    "location": "Venezuela",
+    "timezone": "America/Caracas (UTC-4)",
+    "availability": "Remoto",
+    "languages": [
+      {
+        "name": "Español",
+        "name_en": "Spanish",
+        "level": "Nativo",
+        "level_en": "Native"
+      },
+      {
+        "name": "Inglés",
+        "name_en": "English",
+        "level": "A2 · Elemental",
+        "level_en": "A2 · Elementary"
+      }
+    ]
   },
   "skills": [
     {
@@ -57,7 +74,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/html5/html5-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -76,7 +93,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/css3/css3-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -95,7 +112,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/javascript/javascript-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -117,7 +134,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/typescript/typescript-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -133,7 +150,7 @@
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/php/php-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -146,11 +163,24 @@
       ]
     },
     {
+      "title": "Java",
+      "type": [
+        "BACKEND_AI"
+      ],
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/java/java-original.svg",
+      "area": [
+        "desarrollo"
+      ],
+      "experiences": [
+        "independiente"
+      ]
+    },
+    {
       "title": "Python",
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/python/python-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -165,7 +195,7 @@
       "type": [
         "DATABASES"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/azuresqldatabase/azuresqldatabase-original.svg",
       "area": [
         "datos"
       ],
@@ -185,7 +215,7 @@
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/nodejs/nodejs-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -207,7 +237,7 @@
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/postman/postman-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -229,7 +259,7 @@
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/graphql/graphql-plain.svg",
       "area": [
         "desarrollo"
       ],
@@ -259,7 +289,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/jquery/jquery-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -275,7 +305,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/sass/sass-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -296,7 +326,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/less/less-plain-wordmark.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/less/less-plain-wordmark.svg",
       "area": [
         "desarrollo"
       ],
@@ -319,7 +349,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/bootstrap/bootstrap-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -338,7 +368,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bulma/bulma-plain.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/bulma/bulma-plain.svg",
       "area": [
         "desarrollo"
       ],
@@ -351,7 +381,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuetify/vuetify-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/vuetify/vuetify-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -366,7 +396,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quasar/quasar-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/quasar/quasar-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -380,7 +410,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/npm/npm-original-wordmark.svg",
       "area": [
         "desarrollo"
       ],
@@ -403,7 +433,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/react/react-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -421,7 +451,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/react/react-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -441,7 +471,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/react/react-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -454,7 +484,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/expo/expo-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -467,7 +497,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/angularjs/angularjs-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -480,7 +510,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/redux/redux-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -501,7 +531,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/vuejs/vuejs-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -521,7 +551,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuxt/nuxt-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/nuxt/nuxt-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -537,7 +567,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/materialui/materialui-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -554,7 +584,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/tailwindcss/tailwindcss-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -570,7 +600,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/apache/apache-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -589,7 +619,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/babel/babel-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/babel/babel-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -606,7 +636,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/dart/dart-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -622,7 +652,7 @@
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/express/express-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -635,7 +665,7 @@
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/nestjs/nestjs-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -671,7 +701,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/flutter/flutter-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -684,7 +714,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/apple/apple-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -697,7 +727,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/android/android-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -710,7 +740,7 @@
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/socketio/socketio-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -725,7 +755,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/gradle/gradle-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -741,7 +771,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/kotlin/kotlin-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -755,7 +785,7 @@
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/laravel/laravel-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -772,7 +802,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/markdown/markdown-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/markdown/markdown-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -796,7 +826,7 @@
       "type": [
         "DATABASES"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/mongodb/mongodb-original.svg",
       "area": [
         "datos"
       ],
@@ -811,7 +841,7 @@
       "type": [
         "DATABASES"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/mysql/mysql-original.svg",
       "area": [
         "datos"
       ],
@@ -825,7 +855,7 @@
       "type": [
         "DATABASES"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/postgresql/postgresql-original.svg",
       "area": [
         "datos"
       ],
@@ -844,7 +874,7 @@
       "type": [
         "DATABASES"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/redis/redis-original.svg",
       "area": [
         "datos"
       ],
@@ -857,7 +887,7 @@
       "type": [
         "DATABASES"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/supabase/supabase-original.svg",
       "area": [
         "datos"
       ],
@@ -870,7 +900,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/nextjs/nextjs-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -888,7 +918,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/nginx/nginx-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -901,7 +931,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webpack/webpack-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/webpack/webpack-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -918,7 +948,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/composer/composer-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -934,7 +964,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vite/vite-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/vite/vite-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -980,7 +1010,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/git/git-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1003,7 +1033,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/gitlab/gitlab-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1017,7 +1047,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ssh/ssh-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/ssh/ssh-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1030,7 +1060,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-plain.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/trello/trello-plain.svg",
       "area": [
         "desarrollo"
       ],
@@ -1054,7 +1084,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/jira/jira-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1069,7 +1099,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/slack/slack-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/slack/slack-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1085,7 +1115,7 @@
       "type": [
         "DESIGN"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gimp/gimp-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/gimp/gimp-original.svg",
       "area": [
         "diseno"
       ],
@@ -1100,7 +1130,7 @@
       "type": [
         "DESIGN"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/inkscape/inkscape-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/inkscape/inkscape-original.svg",
       "area": [
         "diseno"
       ],
@@ -1115,7 +1145,7 @@
       "type": [
         "DESIGN"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-plain.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/illustrator/illustrator-plain.svg",
       "area": [
         "diseno"
       ],
@@ -1130,7 +1160,7 @@
       "type": [
         "DESIGN"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xd/xd-plain.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/xd/xd-plain.svg",
       "area": [
         "diseno"
       ],
@@ -1145,7 +1175,7 @@
       "type": [
         "DESIGN"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-plain.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/photoshop/photoshop-plain.svg",
       "area": [
         "diseno"
       ],
@@ -1158,7 +1188,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codepen/codepen-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/codepen/codepen-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1182,7 +1212,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vim/vim-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/vim/vim-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1206,7 +1236,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/atom/atom-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/atom/atom-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1230,7 +1260,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/vscode/vscode-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1254,7 +1284,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/androidstudio/androidstudio-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1270,7 +1300,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xcode/xcode-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/xcode/xcode-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1286,7 +1316,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/bash/bash-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1299,7 +1329,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/putty/putty-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/putty/putty-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1315,7 +1345,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/docker/docker-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1328,7 +1358,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/filezilla/filezilla-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/filezilla/filezilla-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1341,7 +1371,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/unity/unity-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1354,7 +1384,7 @@
       "type": [
         "AUTOMATION_AI"
       ],
-      "icon": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/make.svg",
+      "icon": "https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/make.svg",
       "area": [
         "automatizacion"
       ],
@@ -1367,7 +1397,7 @@
       "type": [
         "AUTOMATION_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/activepieces.png",
+      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/png/activepieces.png",
       "area": [
         "automatizacion"
       ],
@@ -1380,7 +1410,7 @@
       "type": [
         "AUTOMATION_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/google-gemini.png",
+      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/png/google-gemini.png",
       "area": [
         "automatizacion"
       ],
@@ -1404,7 +1434,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/google-sheets.png",
+      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/png/google-sheets.png",
       "area": [
         "desarrollo",
         "datos"
@@ -1442,7 +1472,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/cronicle.png",
+      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/png/cronicle.png",
       "area": [
         "desarrollo"
       ],
@@ -1457,7 +1487,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/netlify/netlify-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1470,7 +1500,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/vercel/vercel-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1483,7 +1513,7 @@
       "type": [
         "AUTOMATION_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/openai.png",
+      "icon": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons@a3b1928ca23eb004d33577c7473474aeb0d58bef/png/openai.png",
       "area": [
         "automatizacion"
       ],
@@ -1673,7 +1703,7 @@
         "FRONTEND_CLIENT",
         "BACKEND_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/wordpress/wordpress-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1705,7 +1735,7 @@
       "type": [
         "DATABASES"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg",
       "area": [
         "datos"
       ],
@@ -1724,7 +1754,7 @@
       "type": [
         "DEVOPS_SERVER"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cpanel/cpanel-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/cpanel/cpanel-original.svg",
       "area": [
         "desarrollo"
       ],
@@ -1926,7 +1956,7 @@
         "soporte"
       ],
       "experiences": [
-        "workana"
+        "independiente"
       ]
     },
     {
@@ -1940,7 +1970,7 @@
         "soporte"
       ],
       "experiences": [
-        "workana"
+        "independiente"
       ]
     },
     {
@@ -2006,7 +2036,7 @@
         "desarrollo"
       ],
       "experiences": [
-        "workana"
+        "independiente"
       ]
     },
     {
@@ -2050,7 +2080,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/playwright/playwright-original.svg",
       "area": [
         "qa"
       ],
@@ -2066,7 +2096,7 @@
       "type": [
         "FRONTEND_CLIENT"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cypressio/cypressio-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/cypressio/cypressio-original.svg",
       "area": [
         "qa"
       ],
@@ -2082,7 +2112,7 @@
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/postman/postman-original.svg",
       "area": [
         "qa"
       ],
@@ -2097,7 +2127,7 @@
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/jest/jest-plain.svg",
       "area": [
         "qa"
       ],
@@ -2113,7 +2143,7 @@
       "type": [
         "BACKEND_AI"
       ],
-      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@2.18.0/icons/pytest/pytest-original.svg",
       "area": [
         "qa"
       ],
@@ -2380,8 +2410,14 @@
         "Provided continuous engineering support and maintenance for the trading platform, ensuring API performance, database persistence, and system scalability.",
         "Implemented and debugged real-time bidirectional data flows utilizing WebSockets (Socket.io) integrated with the React frontend."
       ],
-      "date_start": null,
-      "date_end": null,
+      "date_start": {
+        "month": "December",
+        "year": "2024"
+      },
+      "date_end": {
+        "month": "March",
+        "year": "2025"
+      },
       "freelance": true,
       "skills": [
         "Vue.js",
@@ -2411,8 +2447,14 @@
         "Contributed to the development of the budget and construction materials management platform for US construction firms.",
         "Implemented features such as automatic calculations, an interactive AI assistant, customized report generation, and analytical dashboards."
       ],
-      "date_start": null,
-      "date_end": null,
+      "date_start": {
+        "month": "March",
+        "year": "2024"
+      },
+      "date_end": {
+        "month": "November",
+        "year": "2024"
+      },
       "freelance": true,
       "skills": [
         "Vue.js",
@@ -2439,7 +2481,10 @@
         "Managed WordPress sites and built landing pages for marketing campaigns.",
         "Collaborated with commercial, marketing and customer service teams."
       ],
-      "date_start": null,
+      "date_start": {
+        "month": "January",
+        "year": "2020"
+      },
       "date_end": null,
       "freelance": true,
       "skills": [
@@ -2565,8 +2610,14 @@
         "Optimized dynamic interactive components in React.js and styling with Bootstrap/Sass, guaranteeing 100% responsiveness on mobile devices.",
         "Collaborated under agile frameworks (Scrum), achieving 100% on-time sprint deliveries with high software quality."
       ],
-      "date_start": null,
-      "date_end": null,
+      "date_start": {
+        "month": "December",
+        "year": "2020"
+      },
+      "date_end": {
+        "month": "December",
+        "year": "2021"
+      },
       "freelance": true,
       "skills": [
         "Vue.js",
@@ -2601,8 +2652,14 @@
         "Designed and built multiple custom e-commerce platforms, achieving an average 20% conversion rate increase through optimized UX/UI design.",
         "Led relational database administration and optimized integrated technical SEO, improving page speed scores by 30%."
       ],
-      "date_start": null,
-      "date_end": null,
+      "date_start": {
+        "month": "November",
+        "year": "2019"
+      },
+      "date_end": {
+        "month": "April",
+        "year": "2021"
+      },
       "freelance": true,
       "skills": [
         "Vue.js",

@@ -3,8 +3,8 @@
 ## Nombre del proyecto
 Portfolio personal de Rafael Emilio Guzman (repo regf12.github.io).
 
-## Raiz absoluta
-- Ruta: E:\Development\Personal\regf12.github.io
+## Raiz del proyecto
+- Ruta: directorio de trabajo del repositorio (no se publica la ruta local del equipo).
 - Fuente persistente: MEMORY.md (raiz, arbol, estado, decisiones y reglas de versionado).
 
 ## Descripcion
@@ -12,7 +12,7 @@ Sitio estatico de curriculum. Vistas en index.html y rafael-emilio-guzman/index.
 
 ## Stack
 - Verificado en package.json: JavaScript vanilla, Bootstrap 4 beta, jQuery 3, Popper.js 1, devicons y simple-line-icons. Sin framework JS.
-- Herramientas: gulp 3, browser-sync 2.18.13 y script serve (npx serve static -p 2000).
+- Herramientas: script serve (npx serve static -p 2000). El stack legado gulp 3 / browser-sync se retiro el 2026-12-29 por vulnerabilidades de dependencias.
 
 ## Restricciones
 - Comunicaciones y registros en espanol, sin excepciones.
@@ -29,7 +29,7 @@ Sitio estatico de curriculum. Vistas en index.html y rafael-emilio-guzman/index.
 - Sincronizacion entre assets/data-resume.json y assets/data-resume.js: DESCONOCIDO - requiere confirmacion.
 
 ## Metodo SDD+ y ubicacion real
-- Skill obligatoria sdd+, verificada en E:\Development\Personal\.opencode\skills\sdd+. Cada agente la invoca antes de actuar en cada turno.
+- Skill obligatoria sdd+, instalada en el directorio de skills de OpenCode (sdd+). Cada agente la invoca antes de actuar en cada turno.
 - Comandos confirmados en la skill: /sdd-init, /sdd-spec, /sdd-plan, /sdd-implement, /sdd-validate, /sdd-status, /sdd-migrate, /sdd-version.
 - No se inventan rutas, comandos, skills ni agentes.
 

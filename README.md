@@ -87,4 +87,37 @@ Passionate about the convergence of classic Full-Stack development and AI engine
 
 <br>
 
+## Acortador de URLs
+
+Los enlaces cortos se definen en `short-links.json` como un objeto `codigo -> URL`:
+
+```json
+{
+  "regf": "https://regf12.github.io/rafael-emilio-guzman/",
+  "dsa5d5asd1": "https://regf12.github.io/rafael-emilio-guzman/"
+}
+```
+
+La clave es el codigo del enlace corto. La URL destino puede ser absoluta
+(`https://...`), relativa a la raiz del sitio (`/rafael-emilio-guzman/#proyectos`)
+o relativa sin barra inicial (`rafael-emilio-guzman/`). Solo se admiten destinos
+`http` o `https`.
+
+La redireccion es dinamica y no crea carpetas por cada codigo. Formas de entrar:
+
+- `https://regf12.github.io/redirect` o `https://regf12.github.io/redirect/`:
+  usa `redirect/index.html` y resuelve el codigo `regf` del indice.
+- `https://regf12.github.io/redirect/?c=<codigo>` o
+  `https://regf12.github.io/redirect/#<codigo>`: usa `redirect/index.html` para
+  cualquier codigo y responde con estado HTTP 200.
+- `https://regf12.github.io/<codigo>` y
+  `https://regf12.github.io/redirect/<codigo>`: los resuelve `404.html` leyendo
+  `short-links.json`; no requiere carpetas, pero el servidor responde HTTP 404
+  aunque el navegador redirige.
+
+Despues de editar `short-links.json`, ejecuta `npm run short-links:check` para
+validar codigos y URLs.
+
+<br>
+
 [![BuyMeACoffee](https://img.shields.io/badge/Buy_Me_A_Coffee-Support_my_work-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white&labelColor=101010)](https://www.buymeacoffee.com/regf12)

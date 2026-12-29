@@ -4,6 +4,24 @@ let locale = {
   en: window.locale?.en || null,
 };
 
+function escapeHtml(value) {
+  return String(value == null ? '' : value).replace(/[&<>"']/g, char => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  }[char]));
+}
+
+function safeUrl(value) {
+  const raw = String(value == null ? '' : value).trim();
+  if (!raw) return '';
+  if (/^(?:https?:|mailto:)/i.test(raw)) return raw;
+  if (/^[a-z][a-z0-9+.-]*:/i.test(raw)) return '';
+  return raw;
+}
+
 /* ------------------------------------------------------------------------ */
 
 (function ($) {
@@ -144,10 +162,10 @@ function renderAbout(about) {
 
       return `
         <li class="list-inline-item">
-          <a href="${contact.link}" target="_blank" rel="noopener noreferrer" aria-label="${ariaLabel}">
+          <a href="${escapeHtml(safeUrl(contact.link))}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(ariaLabel)}">
             <span class="fa-stack fa-lg" aria-hidden="true">
               <i class="fa fa-circle fa-stack-2x"></i>
-              <i class="fa ${contact.icon} fa-stack-1x fa-inverse"></i>
+              <i class="fa ${escapeHtml(contact.icon)} fa-stack-1x fa-inverse"></i>
             </span>
           </a>
         </li>
@@ -217,11 +235,13 @@ function renderSkills(skills) {
       return;
     }
 
+    const skillTitle = escapeHtml(skill.title);
+
     if (tipos.includes('TRANSVERSAL')) {
       htmlByType.TRANSVERSAL += `
         <li>
           <i class="fa-li fa fa-check"></i>
-          <span data-key="skills.softskills${softIndex}">${skill.title}</span>
+          <span data-key="skills.softskills${softIndex}">${skillTitle}</span>
         </li>
       `;
       softIndex++;
@@ -230,17 +250,17 @@ function renderSkills(skills) {
 
     let imgOrIcon = '';
     if (skill.icon.startsWith('http')) {
-      imgOrIcon = `<img src="${skill.icon}" class="skill-icon" alt="${skill.title}" loading="lazy" decoding="async" width="56" height="56" />`;
+      imgOrIcon = `<img src="${escapeHtml(safeUrl(skill.icon))}" class="skill-icon" alt="${skillTitle}" loading="lazy" decoding="async" width="56" height="56" />`;
     } else if (skill.icon.startsWith('devicons-')) {
       imgOrIcon = `
         <div class="skill-icon d-flex align-items-center justify-content-center" style="height: 56px; margin: 10px 0;">
-          <i class="${skill.icon} fa-3x text-secondary" aria-hidden="true"></i>
+          <i class="${escapeHtml(skill.icon)} fa-3x text-secondary" aria-hidden="true"></i>
         </div>
       `;
     } else {
       imgOrIcon = `
         <div class="skill-icon d-flex align-items-center justify-content-center" style="height: 56px; margin: 10px 0;">
-          <i class="fa ${skill.icon} fa-3x text-secondary" aria-hidden="true"></i>
+          <i class="fa ${escapeHtml(skill.icon)} fa-3x text-secondary" aria-hidden="true"></i>
         </div>
       `;
     }
@@ -251,7 +271,7 @@ function renderSkills(skills) {
       htmlByType.QA += `
         <li class="col-3 col-sm-2 col-md-2 col-lg-1 list-inline-item skill-item flex justify-content-end" data-aos="zoom-in"${delayAttr}>
           ${imgOrIcon}
-          <div class="skill-name" title="${skill.title}">${skill.title}</div>
+          <div class="skill-name" title="${skillTitle}">${skillTitle}</div>
         </li>
       `;
       delayByType.QA += 50;
@@ -265,7 +285,7 @@ function renderSkills(skills) {
       htmlByType[type] += `
         <li class="col-3 col-sm-2 col-md-2 col-lg-1 list-inline-item skill-item flex justify-content-end" data-aos="zoom-in"${delayAttr}>
           ${imgOrIcon}
-          <div class="skill-name" title="${skill.title}">${skill.title}</div>
+          <div class="skill-name" title="${skillTitle}">${skillTitle}</div>
         </li>
       `;
       delayByType[type] += 50;
@@ -289,27 +309,31 @@ function renderPortfolio(awards) {
     delay += 100;
     if (delay > 600) delay = 100;
 
+    const projectId = escapeHtml(project.id);
+    const projectTitle = escapeHtml(project.title);
+    const projectDescription = escapeHtml(project.description);
+
     // Generar badges de habilidades asociadas
     const skillsBadges = project.skills ? project.skills.map(skill =>
-      `<span class="badge badge-secondary mr-1 mb-1" style="font-size: 0.65rem; font-weight: 500; background-color: #eaecf0; color: #475467; border: 1px solid #d0d5dd;">${skill}</span>`
+      `<span class="badge badge-secondary mr-1 mb-1" style="font-size: 0.65rem; font-weight: 500; background-color: #eaecf0; color: #475467; border: 1px solid #d0d5dd;">${escapeHtml(skill)}</span>`
     ).join('') : '';
 
     return `
       <div class="col-md-6 col-lg-4 mb-4" data-aos="zoom-in"${delayAttr} role="listitem">
         <article class="card h-100 shadow-sm border-0 project-card bg-light">
-          <img src="${project.image}" class="card-img-top" alt="Screenshot of ${project.title}"
+          <img src="${escapeHtml(safeUrl(project.image))}" class="card-img-top" alt="Screenshot of ${projectTitle}"
             loading="lazy" decoding="async" width="300" height="200">
           <div class="card-body d-flex flex-column justify-content-between">
             <div class="">
-              <h3 class="card-title font-weight-bold h5" data-key="portfolio.${project.id}.title">${project.title}</h3>
-              <p class="card-text small text-secondary" data-key="portfolio.${project.id}.description">${project.description}</p>
+              <h3 class="card-title font-weight-bold h5" data-key="portfolio.${projectId}.title">${projectTitle}</h3>
+              <p class="card-text small text-secondary" data-key="portfolio.${projectId}.description">${projectDescription}</p>
               <div class="project-skills mt-2 mb-3">
                 ${skillsBadges}
               </div>
             </div>
             <div class="mt-auto">
-              <a href="${project.link}" class="btn btn-primary btn-sm rounded-pill px-3" target="_blank"
-                rel="noopener noreferrer" aria-label="View project ${project.title}" data-key="portfolio.${project.id}.button">View Project</a>
+              <a href="${escapeHtml(safeUrl(project.link))}" class="btn btn-primary btn-sm rounded-pill px-3" target="_blank"
+                rel="noopener noreferrer" aria-label="View project ${projectTitle}" data-key="portfolio.${projectId}.button">View Project</a>
             </div>
           </div>
         </article>
@@ -323,6 +347,10 @@ function renderExperience(experiences) {
   if (!experienceContainer || !experiences) return;
 
   experienceContainer.innerHTML = experiences.map(exp => {
+    const expId = escapeHtml(exp.id);
+    const expRole = escapeHtml(exp.role);
+    const expBusiness = escapeHtml(exp.bussiness);
+
     // Formatear fechas de manera que dependan de data-key de traducción
     let dateHtml = '';
     if (exp.freelance) {
@@ -331,30 +359,30 @@ function renderExperience(experiences) {
       const startMonthKey = `month.${exp.date_start.month.toLowerCase()}`;
       const endMonthKey = `month.${exp.date_end.month.toLowerCase()}`;
       dateHtml = `
-        <span data-key="${startMonthKey}">${exp.date_start.month}</span> ${exp.date_start.year} -
-        <span data-key="${endMonthKey}">${exp.date_end.month}</span> ${exp.date_end.year}
+        <span data-key="${escapeHtml(startMonthKey)}">${escapeHtml(exp.date_start.month)}</span> ${escapeHtml(exp.date_start.year)} -
+        <span data-key="${escapeHtml(endMonthKey)}">${escapeHtml(exp.date_end.month)}</span> ${escapeHtml(exp.date_end.year)}
       `;
     }
 
     // Párrafos de descripción
     const descHtml = exp.description.map((line, idx) => {
       const dataKey = `experience.${exp.id}.text${idx + 1}`;
-      return `• <span data-key="${dataKey}">${line}</span>`;
+      return `• <span data-key="${escapeHtml(dataKey)}">${escapeHtml(line)}</span>`;
     }).join('<br />');
 
     // Badges de habilidades asociadas
     const skillsBadges = exp.skills ? exp.skills.map(skill =>
-      `<span class="badge badge-light mr-1 mb-1" style="font-size: 0.7rem; font-weight: 500; border: 1px solid #e4e7ec; color: #344054;">${skill}</span>`
+      `<span class="badge badge-light mr-1 mb-1" style="font-size: 0.7rem; font-weight: 500; border: 1px solid #e4e7ec; color: #344054;">${escapeHtml(skill)}</span>`
     ).join('') : '';
 
     return `
       <div class="resume-item d-flex flex-column mt-4 flex-md-row mb-5">
         <div class="resume-content mr-auto">
-          <h3 class="mb-0" data-key="experience.${exp.id}.role">${exp.role}</h3>
+          <h3 class="mb-0" data-key="experience.${expId}.role">${expRole}</h3>
           <div class="subheading mb-3">
             ${exp.link
-              ? `<a href="${exp.link}" target="_blank" rel="noopener noreferrer" class="subheading" data-key="experience.${exp.id}.business">${exp.bussiness}</a>`
-              : `<span data-key="experience.${exp.id}.business">${exp.bussiness}</span>`}
+              ? `<a href="${escapeHtml(safeUrl(exp.link))}" target="_blank" rel="noopener noreferrer" class="subheading" data-key="experience.${expId}.business">${expBusiness}</a>`
+              : `<span data-key="experience.${expId}.business">${expBusiness}</span>`}
           </div>
           <p>${descHtml}</p>
           <div class="experience-skills mt-3">
@@ -375,11 +403,12 @@ function renderEducation(educationList) {
 
   educationContainer.innerHTML = educationList.map((edu, index) => {
     const hrHtml = index > 0 ? `<hr class="w-100 my-4" />` : '';
+    const eduId = escapeHtml(edu.id);
 
     let dateHtml = '';
     if (edu.date_end) {
       const monthKey = `month.${edu.date_end.month.toLowerCase()}`;
-      dateHtml = `<span data-key="${monthKey}">${edu.date_end.month}</span> ${edu.date_end.year}`;
+      dateHtml = `<span data-key="${escapeHtml(monthKey)}">${escapeHtml(edu.date_end.month)}</span> ${escapeHtml(edu.date_end.year)}`;
     }
 
     let descHtml = '';
@@ -387,9 +416,9 @@ function renderEducation(educationList) {
       descHtml = edu.description.map(line => {
         if (line.includes('Certificate:')) {
           const url = line.replace('Certificate:', '').trim();
-          return `<p class="mb-0 mt-2"><a href="${url}" target="_blank" rel="noopener noreferrer" data-key="education.certificate">Certificate</a></p>`;
+          return `<p class="mb-0 mt-2"><a href="${escapeHtml(safeUrl(url))}" target="_blank" rel="noopener noreferrer" data-key="education.certificate">Certificate</a></p>`;
         }
-        return `<p class="mb-0">${line}</p>`;
+        return `<p class="mb-0">${escapeHtml(line)}</p>`;
       }).join('');
     }
 
@@ -397,10 +426,10 @@ function renderEducation(educationList) {
       ${hrHtml}
       <div class="resume-item d-flex flex-column mt-4 flex-md-row">
         <div class="resume-content mr-auto">
-          <h3 class="mb-0" data-key="education.${edu.id}.title">${edu.title}</h3>
-          <div class="subheading mb-3" data-key="education.${edu.id}.university">${edu.university}</div>
+          <h3 class="mb-0" data-key="education.${eduId}.title">${escapeHtml(edu.title)}</h3>
+          <div class="subheading mb-3" data-key="education.${eduId}.university">${escapeHtml(edu.university)}</div>
           <div>
-            <span data-key="education.${edu.id}.type">${edu.career}</span>
+            <span data-key="education.${eduId}.type">${escapeHtml(edu.career)}</span>
           </div>
           ${descHtml}
         </div>

@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8" />
 <title>{{NAME}} - {{HEADLINE}}</title>
+<meta name="cv-page-size" content="{{PAGE_SIZE_ID}}" />
 <style>
-@page { size: A4; margin: 0.28in; }
+@page { size: {{PAGE_SIZE_CSS}}; margin: 0.28in; }
 * { box-sizing: border-box; }
 body {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 8.2pt;
-  line-height: 1.08;
+  line-height: 1.06;
   color: #000;
   margin: 0;
   padding: 0;
@@ -19,26 +20,28 @@ h2 {
   font-size: 9pt;
   line-height: 1;
   text-transform: uppercase;
-  margin: 10pt 0 2pt 0;
+  margin: 7pt 0 2pt 0;
   padding: 0 0 1pt 0;
   border-bottom: 0.5px solid #000;
   color: #000;
 }
 h3 { font-size: 8.2pt; line-height: 1.05; margin: 0; color: #000; }
 p { margin: 0 0 1.5pt 0; }
-.headline { font-size: 8.8pt; font-weight: bold; margin: 0 0 10pt 0; }
+.headline { font-size: 8.8pt; font-weight: bold; margin: 0 0 8pt 0; }
 .contact { font-size: 7.6pt; margin: 0 0 2pt 0; }
+.location { font-size: 7.6pt; margin: 0 0 2pt 0; }
 .contact span { display: inline; }
 .contact a { color: inherit; text-decoration: none; }
-.contact-line { margin: 0 0 3pt 0; }
-.job { margin: 0 0 9pt 0; }
+.contact-line { margin: 0 0 2pt 0; }
+.job { margin: 0 0 6pt 0; }
 .job-head { font-weight: bold; }
 .job-meta { font-size: 7.6pt; }
 ul { margin: 0; padding: 0 0 0 12pt; }
 li { margin: 0; }
 .skills-line { margin: 0 0 1pt 0; }
 .skills-line b { font-weight: bold; }
-.edu { margin: 0 0 9pt 0; }
+.languages-line { margin: 0 0 1pt 0; }
+.edu { margin: 0 0 6pt 0; }
 .footnote { font-size: 7pt; color: #444; margin-top: 4pt; }
 </style>
 </head>
@@ -46,6 +49,7 @@ li { margin: 0; }
 <h1>{{NAME}}</h1>
 <p class="headline">{{HEADLINE}}</p>
 <h2>{{H_CONTACT}}</h2>
+{{LOCATION}}
 <div class="contact">{{CONTACT}}</div>
 
 <h2>{{H_SUMMARY}}</h2>
@@ -59,6 +63,9 @@ li { margin: 0; }
 
 <h2>{{H_EDUCATION}}</h2>
 {{EDUCATION}}
+
+<h2>{{H_LANGUAGES}}</h2>
+{{LANGUAGES}}
 
 {{FOOTNOTE}}
 </body>

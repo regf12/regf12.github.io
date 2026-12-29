@@ -79,38 +79,64 @@ cuestionario numerado como respaldo y dilo.
   agregan siempre.
 
 Toda oferta hereda automaticamente los ajustes comunes de
-`scripts/cv/defaults.json` y `templates/cv/cv.html`: PDF en una pagina A4,
-resumen y descripciones concisas, 7 experiencias (1-2 con enfoque comercial),
+`scripts/cv/defaults.json` y `templates/cv/cv.html`: PDF en una pagina, en
+formato carta u oficio segun la cantidad de contenido, resumen y descripciones
+concisas, 7 experiencias (1-2 con enfoque comercial),
 2 bullets por rol, 35 skills
 mas las 8 habilidades blandas en Skills, hasta 4 entradas de educacion, contacto
 en 3 lineas (Email/Phone/Telegram, LinkedIn/Workana y
-GitHub/GitLab/Portfolio) con el telefono como enlace de WhatsApp, y espaciado
+GitHub/GitLab/Portfolio) con el telefono como enlace de WhatsApp, cabecera con
+Venezuela / America/Caracas (UTC-4) / Remoto, seccion Idiomas (Espanol nativo,
+Ingles A2) y espaciado
 uniforme entre secciones. Las lineas de los certificates largos se omiten en el
 PDF para conservar una sola pagina; el dato sigue intacto en la fuente. No vuelvas a pedir esos valores en `meta.json`:
 solo sobreescribelos si la oferta requiere algo distinto.
 
 ## Configuracion del PDF (no repetir en cada oferta)
 
-- `templates/cv/cv.html`: `@page { size: A4; margin: 0.28in; }`, cuerpo 8.2pt,
-  interlineado 1.08, secciones con margen superior 10pt y linea inferior,
-  experiencias y educacion con 9pt entre entradas, una sola columna, sin
-  tablas, grid ni imagenes.
-- `scripts/cv/render.js`: `format: 'A4'` y `preferCSSPageSize: true` con
-  `playwright-core` sobre Edge/Chrome local; no descarga navegadores, no usa red
-  ni credenciales.
-- `scripts/cv/check.js`: verifica la capa de texto, los encabezados y etiquetas
-  en el idioma del CV, la cobertura de keywords, exige una pagina A4, comprueba
-  que las fechas usen los meses del idioma del cuerpo y revisa ids genericos en
-  `meta.json`, defaults y `cv.json`, ademas de experiencias sin descripcion
-  concreta.
+- `templates/cv/cv.html`: `@page { size: {{PAGE_SIZE_CSS}}; margin: 0.28in; }`
+  con `carta` (8.5 x 11 in) u `oficio` (8.5 x 13 in), cuerpo 8.2pt,
+  interlineado 1.06, secciones con margen superior 7pt y linea inferior,
+  experiencias y educacion con 6pt entre entradas, una sola columna, sin
+  tablas, grid ni imagenes. Incluye cabecera de ubicacion/zona horaria/
+  modalidad, seccion de Idiomas y meta `cv-page-size`.
+- `scripts/cv/render.js`: detecta la cantidad de contenido y elige el formato:
+  intenta primero carta y cambia a oficio solo si el contenido se desborda; si
+  no cabe ni en oficio, falla y hay que reducir contenido. Usa
+  `preferCSSPageSize: true` con `playwright-core` sobre Edge/Chrome local; no
+  descarga navegadores, no usa red ni credenciales. Imprime `PAGE=carta` u
+  `PAGE=oficio`.
+- `scripts/cv/check.js`: 34 comprobaciones. Verifica la capa de texto, los
+  encabezados y etiquetas en el idioma del CV, ubicacion/zona horaria/
+  modalidad, Idiomas con nivel, cobertura literal de keywords >= 90%,
+  must_haves cubiertos o con excepcion, fechas mes/anio, orden cronologico
+  inverso, PDF <= 4 MB con texto seleccionable, una pagina en formato carta u
+  oficio coherente con `cv.html`, ids genericos en `meta.json`, defaults y
+  `cv.json`, y experiencias sin descripcion concreta.
 - `scripts/cv/defaults.json`: resumen conciso, 35 skills + 8 blandas,
   2 bullets por rol, 7 experiencias, hasta 4 de educacion, contacto en 3 filas.
 
-Objetivo: el PDF sale en **una pagina A4**. Las URLs largas de certificates no
+Objetivo: el PDF sale en **una pagina**, en formato **carta** si el contenido
+cabe o **oficio** si necesita mas altura. Las URLs largas de certificates no
 se imprimen porque no aportan al ATS y desplazan el ultimo bloque a la pagina 2.
-Si una oferta nueva excede el espacio, ajusta la presentacion en
-`templates/cv/cv.html` o reduce contenido desde `meta.json` con aprobacion
-humana; no edites el PDF ni el reporte a mano.
+Si una oferta nueva excede el espacio de una pagina oficio, reduce contenido
+desde `meta.json` con aprobacion humana; no edites el PDF ni el reporte a mano.
+
+## ATS de RecluIT
+
+La plataforma acepta PDF o DOCX de 4 MB como maximo y filtra por palabras clave
+tecnicas, formato legible y requisitos obligatorios. El generador cumple:
+
+- PDF de una pagina en carta u oficio segun el contenido, texto seleccionable,
+  sin imagenes ni escaneos.
+- Una sola columna, encabezados estandar: Resumen Profesional, Habilidades
+  Tecnicas, Experiencia Laboral, Educacion e Idiomas (o sus equivalentes en
+  ingles: Professional Summary, Technical Skills, Work Experience, Education,
+  Languages).
+- Ubicacion, zona horaria, nivel de ingles y modalidad visibles en la cabecera.
+- Experiencia en orden cronologico inverso con mes y anio de inicio y fin.
+- Keywords literales de la oferta; los must_haves deben estar cubiertos o
+  contar con una excepcion autorizada por el humano en `excepciones_ats`.
 
 ## Entrega
 
@@ -146,12 +172,16 @@ si no, dilo. No entregues solo rutas relativas.
 ## Reglas de calidad (orden obligatorio)
 
 1. **Puerta ATS primero.** `check.js` debe terminar al 100% antes de mostrar o
-   entregar el PDF. Hoy exige 22 comprobaciones: encabezados y etiquetas en el
-   idioma del CV, una sola columna, sin imagenes, capa de texto, firma y tamano
-   PDF, una pagina A4, sin claves internas visibles, contacto en 3 filas sin
-   duplicados, habilidades blandas visibles, ids descriptivos, experiencias
-   descritas, email/telefono/URL, fechas en el idioma del cuerpo, cobertura de
-   keywords >= 70% y campos propuestos aprobados y contados.
+   entregar el PDF. Hoy exige 34 comprobaciones: encabezados y etiquetas en el
+   idioma del CV, una sola columna, sin imagenes, capa de texto, firma, extension
+   y tamano PDF (maximo 4 MB), texto seleccionable, una pagina carta u oficio
+   coherente con `cv.html`, sin claves
+   internas visibles, ubicacion/zona horaria/modalidad, Idiomas con nivel,
+   contacto en 3 filas sin duplicados, habilidades blandas visibles, ids
+   descriptivos, experiencias descritas, email/telefono/URL, fechas mes/anio en
+   el idioma del cuerpo, orden cronologico inverso, cobertura de keywords >= 70%,
+   keywords literales >= 90%, must_haves cubiertos o con excepcion autorizada y
+   campos propuestos aprobados y contados.
 2. **Nunca exponer terminos internos.** No dejar salir al PDF claves como
    `TRANSVERSAL`, `FRONTEND_CLIENT`, `BACKEND_AI`, `DEVOPS_SERVER`,
    `source_index` ni etiquetas de otro idioma. Las etiquetas visibles permitidas
@@ -178,7 +208,7 @@ si no, dilo. No entregues solo rutas relativas.
    revisa: datos reales contra `assets/data-resume.json`, titular coherente con
    la oferta, contactos completos (WhatsApp y Portfolio incluidos), habilidades
    blandas con su etiqueta del idioma, que ninguna experiencia parezca relleno, fechas sin
-   contradicciones, idioma del cuerpo y legibilidad en una pagina A4. El titular
+   contradicciones, idioma del cuerpo y legibilidad en una pagina carta u oficio. El titular
    propuesto lleva `titular_origen` y `titular_aprobado` y cuenta como otro campo
    propuesto; `campos_propuestos` se calcula, nunca se edita a mano.
 6. **Si algo falla**, volver a `meta.json` o a la plantilla, pedir nueva

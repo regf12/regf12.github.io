@@ -47,9 +47,9 @@
 ## Detalle de hallazgos
 | Fecha | Spec | Tarea | Origen | Tipo | Severidad | Evidencia |
 |---|---|---|---|---|---|---|
-| 2026-11-20 | null | null | initializer | permiso_inadecuado | media | Permission denied: edit para skills/sdd+/backups/backup-2026-11-20/AGENTS.md y E:/Development/Personal/.opencode/skills/sdd+/backups/backup-2026-11-20/AGENTS.md |
+| 2026-11-20 | null | null | initializer | permiso_inadecuado | media | Permission denied: edit para skills/sdd+/backups/backup-2026-11-20/AGENTS.md y `<opencode-skills>/sdd+/backups/backup-2026-11-20/AGENTS.md` |
 | 2026-11-20 | 001 | null | planner | cobertura | media | locale/es.json:28, locale/en.json:29; spec.md RF-09/Q2 |
-| 2026-11-20 | 001 | T1 | implementer | entorno | media | failed to spawn C:\Users\regf1\AppData\Local\Microsoft\WindowsApps\pwsh.exe: Access is denied (os error 5) |
+| 2026-11-20 | 001 | T1 | implementer | entorno | media | failed to spawn pwsh.exe (ruta local eliminada): Access is denied (os error 5) |
 | 2026-11-20 | 001 | T1 | improvement | inconsistencia_agente_skill | media | agent/implementer.md:41-43 prescribe explorer; :61 lo prohibe; no existe agent/explorer.md; changes.md:7-8,19-20 |
 | 2026-11-20 | 001 | T1 | improvement | inconsistencia_agente_skill | baja | command/sdd-implement.md:99 vs skills/sdd+/SKILL.md flujo paso 4 y maquina de estados |
 | 2026-11-20 | 001 | T1 | reviewer | inconsistencia_agente_skill | baja | spec.md:248 vs assets/data-resume.json:470; changes.md:51-52 |

@@ -14,7 +14,7 @@
 
 const {
   readJson, writeJson, writeText, exists, fail, norm, tokens,
-  buildVariants, countMatches, matches, slugify, formatDateParts,
+  buildVariants, countMatches, matches, literalMatches, slugify, formatDateParts,
 } = require('./lib');
 const { renderHtml } = require('./template');
 const {
@@ -44,6 +44,27 @@ if (idioma !== 'es' && idioma !== 'en') {
 const locale = readJson('locale/' + idioma + '.json');
 const data = readJson('assets/data-resume.json');
 
+/* Cabecera ATS: ubicacion, zona horaria, modalidad e idiomas. La fuente es
+ * assets/data-resume.json#about y meta.json puede sobreescribir cada dato. */
+const acercaDe = data.about || {};
+const ubicacion = String(meta.ubicacion || acercaDe.location || '').trim();
+const zonaHoraria = String(meta.zona_horaria || acercaDe.timezone || '').trim();
+const modalidad = String(meta.modalidad || acercaDe.availability || '').trim();
+const idiomasFuente = Array.isArray(meta.idiomas) && meta.idiomas.length
+  ? meta.idiomas
+  : (acercaDe.languages || []);
+const idiomas = idiomasFuente.map((item, i) => {
+  const objeto = item && typeof item === 'object';
+  return {
+    nombre: String(objeto ? (idioma === 'es' ? item.name : (item.name_en || item.name)) : item).trim(),
+    nivel: String(objeto ? (idioma === 'es' ? item.level : (item.level_en || item.level)) : '').trim(),
+    origen: 'copiado',
+    source: Array.isArray(meta.idiomas) && meta.idiomas.length
+      ? 'meta.idiomas[' + i + ']'
+      : 'assets/data-resume.json#about.languages[' + i + ']',
+  };
+}).filter(item => item.nombre);
+
 const vistos = new Set();
 const keywords = [].concat(meta.must_haves || [], meta.keywords || []).filter(k => {
   const n = norm(k);
@@ -52,6 +73,25 @@ const keywords = [].concat(meta.must_haves || [], meta.keywords || []).filter(k 
   return true;
 });
 const variants = buildVariants(keywords, meta.sinonimos_adicionales || {});
+
+/* Requisitos obligatorios y excepciones autorizadas por el humano. Una
+ * excepcion solo puede referirse a una keyword declarada y debe llevar motivo;
+ * queda escrita en cv.json y en el reporte ATS para que sea auditable. */
+const mustHaves = [].concat(meta.must_haves || []).filter(Boolean);
+const mustNorm = new Set(mustHaves.map(norm));
+const keywordNorm = new Set(keywords.map(norm));
+const excepcionesAts = (Array.isArray(meta.excepciones_ats) ? meta.excepciones_ats : []).map((item, i) => {
+  const objeto = item && typeof item === 'object' ? item : { keyword: item };
+  const keyword = String(objeto.keyword || '').trim();
+  const motivo = String(objeto.motivo || '').trim();
+  if (!keyword) fail('meta.excepciones_ats[' + i + '] debe declarar keyword.');
+  if (!keywordNorm.has(norm(keyword))) {
+    fail('meta.excepciones_ats[' + i + ']: "' + keyword + '" no esta declarada en must_haves ni keywords.');
+  }
+  if (!motivo) fail('meta.excepciones_ats[' + i + '] debe declarar motivo.');
+  return { keyword, motivo };
+});
+const excepcionesNorm = new Set(excepcionesAts.map(e => norm(e.keyword)));
 const maxSkills = Number(cfg.max_skills) > 0 ? Number(cfg.max_skills) : 35;
 const maxBullets = Number(cfg.max_bullets_por_rol) > 0 ? Number(cfg.max_bullets_por_rol) : 2;
 const enfoque = cfg.enfoque === 'comercial' ? 'comercial' : 'tecnico';
@@ -290,14 +330,17 @@ const experiencia = (data.experience || []).map((job, i) => {
   })).sort((a, b) => b.score - a.score || a.title.localeCompare(b.title))
     .slice(0, 10)
     .map(s => s.title);
+  const desde = formatDateParts(job.date_start, idioma);
+  const hasta = formatDateParts(job.date_end, idioma)
+    || (desde ? (idioma === 'es' ? 'Actualidad' : 'Present') : '');
   return {
     id: job.id,
     rol,
     rol_source: locale[roleKey] ? 'locale/' + idioma + '.json#' + roleKey : 'assets/data-resume.json#experience[' + i + '].role',
     empresa,
     empresa_source: locale[businessKey] ? 'locale/' + idioma + '.json#' + businessKey : 'assets/data-resume.json#experience[' + i + '].bussiness',
-    desde: formatDateParts(job.date_start, idioma),
-    hasta: formatDateParts(job.date_end, idioma),
+    desde,
+    hasta,
     bullets,
     skills,
     score: countMatches(jobText, variants),
@@ -365,6 +408,8 @@ const educacion = (data.education || []).slice(0, maxEducacion).map((item, i) =>
 /* Cobertura: keywords de la oferta que no aparecen en el CV generado. */
 const cvTexto = [
   titular, resumen.texto,
+  ubicacion, zonaHoraria, modalidad,
+  idiomas.map(i => i.nombre + ' ' + i.nivel).join(' '),
   habilidades.map(h => h.titulo).join(' '),
   experiencia.map(e => e.rol + ' ' + (e.empresa || '') + ' '
     + e.bullets.map(b => b.texto).join(' ') + ' ' + e.skills.join(' ')).join(' '),
@@ -378,7 +423,17 @@ for (const keyword of keywords) {
   const found = matches(cvTexto, match);
   (found ? cubiertas : noCubiertas).push(keyword);
 }
-noCubiertas.forEach(k => gaps.push('Keyword de la oferta no cubierta: ' + k));
+const noCubiertasSinExcepcion = noCubiertas.filter(k => !excepcionesNorm.has(norm(k)));
+const mustHavesNoCubiertas = mustHaves.filter(k => !excepcionesNorm.has(norm(k))
+  && !literalMatches(cvTexto, k));
+for (const k of noCubiertasSinExcepcion) {
+  gaps.push((mustNorm.has(norm(k)) ? 'Requisito obligatorio no cubierto: ' : 'Keyword de la oferta no cubierta: ') + k);
+}
+for (const k of mustHavesNoCubiertas) {
+  if (!noCubiertasSinExcepcion.some(item => norm(item) === norm(k))) {
+    gaps.push('Requisito obligatorio sin coincidencia literal: ' + k);
+  }
+}
 
 const cv = {
   esquema: 'cv-ats-v1',
@@ -391,6 +446,10 @@ const cv = {
     first: data.about.first_name,
     last: data.about.last_name,
   },
+  ubicacion,
+  zona_horaria: zonaHoraria,
+  modalidad,
+  idiomas,
   titular,
   titular_source: titularSource,
   titular_origen: titularEsPropuesto ? 'propuesto' : 'locale',
@@ -405,6 +464,9 @@ const cv = {
     total: keywords.length,
     cubiertas,
     no_cubiertas: noCubiertas,
+    must_haves: mustHaves,
+    must_haves_no_cubiertas: mustHavesNoCubiertas,
+    excepciones_ats: excepcionesAts,
   },
   gaps,
   campos_propuestos: 0,
