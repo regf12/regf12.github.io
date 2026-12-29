@@ -172,5 +172,4 @@ window.locale.en = {
   "portfolio.playntrade.title": "PLAY N TRADE",
   "portfolio.playntrade.description": "Video game e-commerce website with a dynamic catalog and integrated secure payment gateway.",
   "portfolio.playntrade.button": "View Project",
-
 };

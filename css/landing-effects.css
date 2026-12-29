@@ -1,0 +1,183 @@
+/* Efectos visuales profesionales de la landing (mejora progresiva) */
+
+/* 1. Barra de progreso de lectura con animacion guiada por scroll */
+.scroll-progress {
+  display: none;
+}
+
+@supports ((animation-timeline: scroll()) and (animation-range: 0% 100%)) {
+  .scroll-progress {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    z-index: 2050;
+    background: linear-gradient(90deg, #0c4889, #3b82f6);
+    transform-origin: 0 50%;
+    transform: scaleX(0);
+    pointer-events: none;
+    animation: landing-scroll-progress linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0% 100%;
+  }
+
+  @keyframes landing-scroll-progress {
+    from {
+      transform: scaleX(0);
+    }
+
+    to {
+      transform: scaleX(1);
+    }
+  }
+}
+
+@media (min-width: 992px) {
+  @supports ((animation-timeline: scroll()) and (animation-range: 0% 100%)) {
+    .scroll-progress {
+      left: 17rem;
+    }
+  }
+}
+
+/* 2. Desenfoque de fondo en la navegacion lateral */
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  #sideNav.bg-primary {
+    background-color: rgba(12, 72, 137, 0.9) !important;
+    background-image: radial-gradient(circle at 20% 0%, rgba(255, 255, 255, 0.16), transparent 45%);
+    -webkit-backdrop-filter: blur(14px) saturate(1.25);
+    backdrop-filter: blur(14px) saturate(1.25);
+  }
+}
+
+/* 3. Tipografia cinetica del nombre en el hero */
+.kinetic-name {
+  --kinetic-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.kinetic-name .kinetic-word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding-bottom: 0.06em;
+  margin-bottom: -0.06em;
+}
+
+.kinetic-name .kinetic-word-inner {
+  display: inline-block;
+}
+
+.kinetic-name.kinetic-ready .kinetic-word-inner {
+  animation: kinetic-word-rise 0.85s var(--kinetic-ease) both;
+}
+
+.kinetic-name.kinetic-ready .kinetic-word:nth-child(2) .kinetic-word-inner {
+  animation-delay: 0.08s;
+}
+
+.kinetic-name.kinetic-ready .kinetic-line:nth-child(2) .kinetic-word-inner {
+  animation-delay: 0.14s;
+}
+
+.kinetic-name.kinetic-ready .kinetic-line:nth-child(2) .kinetic-word:nth-child(2) .kinetic-word-inner {
+  animation-delay: 0.22s;
+}
+
+@keyframes kinetic-word-rise {
+  from {
+    transform: translate3d(0, 115%, 0);
+    opacity: 0.001;
+  }
+
+  to {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+/* 4. Scrollytelling en la linea de tiempo de experiencia */
+.experience-timeline {
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .experience-timeline {
+    padding-left: 2.25rem;
+  }
+
+  .experience-timeline::before {
+    content: "";
+    position: absolute;
+    top: 0.4rem;
+    bottom: 0.4rem;
+    left: 0.5rem;
+    width: 2px;
+    border-radius: 2px;
+    /* background: linear-gradient(180deg, #0c4889 0%, rgba(12, 72, 137, 0.16) 100%); */
+  }
+
+  .experience-timeline .resume-item {
+    position: relative;
+  }
+
+  .experience-timeline .resume-item::before {
+    content: "";
+    position: absolute;
+    top: 0.55rem;
+    left: -2.0625rem;
+    width: 0.75rem;
+    height: 0.75rem;
+    border: 3px solid #0c4889;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(12, 72, 137, 0.1);
+  }
+}
+
+@supports ((animation-timeline: view()) and (animation-range: entry)) {
+  @media (prefers-reduced-motion: no-preference) {
+    .experience-timeline .resume-item {
+      animation: timeline-item-enter linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
+
+    @keyframes timeline-item-enter {
+      from {
+        opacity: 0.35;
+        transform: translate3d(0, 18px, 0);
+      }
+
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+      }
+    }
+  }
+}
+
+/* 5. Respeto a prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+
+  .scroll-progress {
+    display: none !important;
+  }
+
+  .kinetic-name .kinetic-word {
+    overflow: visible;
+  }
+
+  .kinetic-name.kinetic-ready .kinetic-word-inner {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  .experience-timeline .resume-item {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

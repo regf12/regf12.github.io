@@ -99,9 +99,9 @@
       outline-offset: 2px
     }
 
-    a:focus {
-      outline: 3px solid #0c4889;
-      outline-offset: 2px
+    #sideNav .nav-link:focus:not(:focus-visible) {
+      outline: none;
+      box-shadow: none
     }
 
     .skill-icon {
@@ -124,15 +124,33 @@
       justify-content: center;
       text-align: center;
       padding: .25rem;
-      flex: 0 0 auto
+      flex: 0 0 auto;
+      min-width: 0
     }
 
     .list-icons {
-      display: flex;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: .5rem 0;
       list-style: none;
       padding: 0;
       margin: 0
+    }
+
+    .list-icons > .skill-item {
+      margin-right: 0
+    }
+
+    @media (min-width: 576px) {
+      .list-icons {
+        grid-template-columns: repeat(6, minmax(0, 1fr))
+      }
+    }
+
+    @media (min-width: 992px) {
+      .list-icons {
+        grid-template-columns: repeat(12, minmax(0, 1fr))
+      }
     }
 
     .skill-name {
@@ -248,11 +266,15 @@
       letter-spacing: .01em
     }
 
+    .resume-section:last-of-type {
+      border-bottom: 0
+    }
+
     .site-footer {
-      border-top: 1px solid #dee2e6;
-      background: #f8f9fa;
+      border-top: 0;
+      background: linear-gradient(180deg, #fff 0%, #f8f9fa 45%, #eef2f6 100%);
       color: #495057;
-      padding: 1.5rem 1rem;
+      padding: 2.5rem 1rem 1.5rem;
       text-align: center
     }
 
@@ -267,6 +289,7 @@
       transform: none !important
     }
   </style>
+  <link rel="stylesheet" href="../css/landing-effects.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -320,6 +343,7 @@
 
 <body id="page-top">
   <a href="#main-content" class="skip-link">Saltar al contenido principal / Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <!-- menu lateral -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav" role="navigation"
@@ -403,9 +427,9 @@
     <!-- Acerca de mi -->
     <section class="resume-section p-3 p-lg-5 d-flex d-column" id="about" data-aos="fade-in">
       <div class="my-auto">
-        <h1 class="mb-0 lang" data-aos="fade-right">
-          <span data-key="home.name">Rafael Emilio</span>
-          <span class="text-primary" data-key="home.lastname">Guzmán</span>
+        <h1 class="mb-0 lang kinetic-name" data-aos="fade-right">
+          <span class="kinetic-line" data-key="home.name">Rafael Emilio</span>
+          <span class="kinetic-line text-primary" data-key="home.lastname">Guzmán</span>
         </h1>
 
         <div class="subheading mt-3 mb-5 d-flex flex-column flex-md-row">
@@ -447,7 +471,7 @@
       aria-labelledby="experience-heading">
       <div class="my-auto">
         <h2 id="experience-heading" class="mb-5" data-key="experience.title" data-aos="fade-right">EXPERIENCE</h2>
-        <div id="experience-list">
+        <div id="experience-list" class="experience-timeline">
         </div>
       </div>
     </section>

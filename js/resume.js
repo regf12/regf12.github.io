@@ -23,6 +23,14 @@ function safeUrl(value) {
 }
 
 /* ------------------------------------------------------------------------ */
+// Efectos visuales de la landing (mejora progresiva)
+/* ------------------------------------------------------------------------ */
+
+function prefersReducedMotion() {
+  return Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+}
+
+/* ------------------------------------------------------------------------ */
 
 (function ($) {
   "use strict"; // Start of use strict
@@ -88,9 +96,52 @@ function getLang() {
     let elementos = document.querySelectorAll('[data-key]');
 
     actualizarTextos(locale[lang], elementos);
+    initKineticName();
   } catch (error) {
     // 
   }
+}
+
+function initKineticName() {
+  const name = document.querySelector('.kinetic-name');
+  if (!name) return;
+  const lines = name.querySelectorAll('[data-key]');
+
+  if (prefersReducedMotion()) {
+    name.classList.remove('kinetic-ready');
+    lines.forEach(line => {
+      if (line.querySelector('.kinetic-word')) {
+        line.textContent = line.dataset.rawText || line.textContent;
+      }
+    });
+    return;
+  }
+
+  name.classList.remove('kinetic-ready');
+  lines.forEach(line => {
+    const hasWords = Boolean(line.querySelector('.kinetic-word'));
+    const text = (hasWords ? line.dataset.rawText : line.textContent).replace(/\s+/g, ' ').trim();
+    if (!text) return;
+    line.dataset.rawText = text;
+    line.textContent = '';
+
+    const words = text.split(' ');
+    words.forEach((word, index) => {
+      const outer = document.createElement('span');
+      outer.className = 'kinetic-word';
+      const inner = document.createElement('span');
+      inner.className = 'kinetic-word-inner';
+      inner.textContent = word;
+      outer.appendChild(inner);
+      line.appendChild(outer);
+      if (index < words.length - 1) {
+        line.appendChild(document.createTextNode(' '));
+      }
+    });
+  });
+
+  void name.offsetWidth;
+  name.classList.add('kinetic-ready');
 }
 
 function actualizarTextos(json, elementos) {
@@ -269,7 +320,7 @@ function renderSkills(skills) {
       const delay = delayByType.QA;
       const delayAttr = delay > 0 ? ` data-aos-delay="${delay}"` : '';
       htmlByType.QA += `
-        <li class="col-3 col-sm-2 col-md-2 col-lg-1 list-inline-item skill-item flex justify-content-end" data-aos="zoom-in"${delayAttr}>
+        <li class="list-inline-item skill-item" data-aos="zoom-in"${delayAttr}>
           ${imgOrIcon}
           <div class="skill-name" title="${skillTitle}">${skillTitle}</div>
         </li>
@@ -283,7 +334,7 @@ function renderSkills(skills) {
       const delay = delayByType[type];
       const delayAttr = delay > 0 ? ` data-aos-delay="${delay}"` : '';
       htmlByType[type] += `
-        <li class="col-3 col-sm-2 col-md-2 col-lg-1 list-inline-item skill-item flex justify-content-end" data-aos="zoom-in"${delayAttr}>
+        <li class="list-inline-item skill-item" data-aos="zoom-in"${delayAttr}>
           ${imgOrIcon}
           <div class="skill-name" title="${skillTitle}">${skillTitle}</div>
         </li>
@@ -302,7 +353,6 @@ function renderSkills(skills) {
 function renderPortfolio(awards) {
   const portfolioContainer = document.getElementById('portfolio-list');
   if (!portfolioContainer || !awards) return;
-
   let delay = 100;
   portfolioContainer.innerHTML = awards.map(project => {
     const delayAttr = ` data-aos-delay="${delay}"`;

@@ -51,6 +51,7 @@ assets/
   data-resume.js
   data-resume.json
 css/
+  landing-effects.css
   resume.css
   resume.min.css
 docs/
@@ -187,6 +188,7 @@ Excluidos: .git y directorios generados ruidosos (node_modules, dist, build, cov
 | Icono AWS se corrige a clase local devicons-aws | Humano reporto icono AWS roto. planner diseno pasar de URL wordmark rota a `devicons-aws` en ambos datos, con hoja local vendor/devicons/css/devicons.min.css enlazada en T3. Sin dependencia de CDN | 2026-11-20 | Si |
 | Las URLs largas de certificates se omiten en el PDF ATS | Son ruido para un ATS y desplazaban la ultima entrada de educacion a la pagina 2; el dato permanece intacto en assets/data-resume.json | 2026-11-22 | Si |
 | Endurecimiento de seguridad del sitio | Auditoria 2026-12-29: retirado stack gulp/browser-sync vulnerable, Lucide alojado local en vendor/lucide, iconos remotos fijados a version (devicon 2.18.0, lobehub 1.107.0, dashboard-icons commit), escape HTML y validacion de URLs en js/resume.js, secretos bloqueados en .gitignore y rutas locales saneadas de AGENTS/MEMORY/FINDINGS | 2026-12-29 | Si |
+| Efectos visuales profesionales en la landing | Implementados con mejora progresiva en CSS/JS: tipografia cinetica en el nombre, blur en la navegacion lateral, barra de progreso de lectura y scrollytelling en la linea de tiempo de experiencia. Sin crossfade de retrato (profile1.jpg no corresponde al titular y no se usa), sin vista de despiece 3D del stack ni dialogo de proyecto (retirados por peticion humana). El foco por clic en el menu lateral no deja recuadro; :focus-visible se conserva para teclado. Respeta prefers-reduced-motion, ES/EN y accesibilidad | 2026-12-29 | Si |
 
 ## Restricciones
 - No se crearon specs, planes, grafos de tareas, checklists ni codigo de producto durante el bootstrap.
@@ -275,6 +277,7 @@ Regla: T1 y T2 son elegibles sin dependencias y no solapan allowlist; el coordin
 - Sincronizacion entre assets/data-resume.json y assets/data-resume.js: resuelta como restriccion operativa (ambos deben actualizarse); la unificacion del consumo no esta autorizada en la spec de interfaz actual.
 - Aplicacion del posicionamiento "desarrollador de software full-stack" en los datos del CV: requiere una spec autorizada.
 - Mejora general RESUELTA 2026-11-20: humano pidio mejora completa, autorizo spec 002 nueva y delego el orden. Se cierra 001 (T2-T5) y luego se abre 002. Guías modern-web-guidance disponibles como archivos locales, consultables por lectura.
+- Migracion completa de la landing del CV a Tailwind CSS (sin estilos inline): pendiente de definir version, compilacion y retiro de Bootstrap/jQuery.
 
 ## Como mantener este archivo
 - Lee la raiz del proyecto antes de operar.
